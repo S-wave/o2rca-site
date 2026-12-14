@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>O²RCA — a pocket signals multitool built on a repurposed phone</title>
+<meta name="description" content="O²RCA turns a bare Samsung Galaxy A51 into a Flipper-Zero-class pocket multitool for signals and tinkering: a from-scratch native-C Linux UI, an ESP32-S3 radio over USB-C, and a strict receive-only stance." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='black'/%3E%3Crect x='6' y='12' width='14' height='8' rx='4' fill='none' stroke='white' stroke-width='2'/%3E%3Ctext x='21' y='12' font-family='monospace' font-size='8' fill='white'%3E2%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ───────────────────────── NAV ───────────────────────── -->
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="O squared RCA, home">
+    <span class="mark" aria-hidden="true">
+      <span class="mark-pill"></span>
+    </span>
+    <span class="wordmark">O<sup>2</sup>RCA</span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#what">What</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#ui">The UI</a>
+    <a href="#sensing">Sensing</a>
+    <a href="#safety">Safety</a>
+  </nav>
+</header>
+
+<!-- ───────────────────────── HERO ───────────────────────── -->
+<main>
+<section class="hero">
+  <div class="hero-grid">
+    <p class="kicker">A native operating system for signals &amp; tinkering</p>
+    <h1 class="hero-title"><span class="wordmark-xl">O<sup>2</sup>RCA</span></h1>
+    <p class="hero-statement">A phone, taken back to first principles.</p>
+    <p class="hero-sub">
+      O²RCA is an independent operating system built from the boot image up — no Android, no
+      toolkit, nothing borrowed between the code and the glass. It turns an ordinary handset into a
+      precision instrument for signals, radios and protocols — and, as it's built today, it
+      <strong>listens rather than transmits.</strong>
+    </p>
+    <div class="hero-cta">
+      <a class="btn" href="#what">Explore the system</a>
+      <a class="btn ghost" href="#safety">The principle</a>
+    </div>
+    <ul class="spec-row" aria-label="At a glance">
+      <li><span class="n">01</span><span>Native C · musl · static aarch64</span></li>
+      <li><span class="n">02</span><span>GPU-drawn metro interface</span></li>
+      <li><span class="n">03</span><span>Open ESP32‑S3 radio over USB‑C</span></li>
+      <li><span class="n">04</span><span>Receive-only, by design</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────────────────────── WHAT IT IS ───────────────────────── -->
+<section class="band" id="what">
+  <div class="sec-head">
+    <span class="sec-index">01</span>
+    <h2>The system</h2>
+  </div>
+  <div class="prose two-col">
+    <p class="lead">
+      O²RCA is not an app you install. It is the whole system — a complete, self-contained OS that
+      takes the place of the phone's stock software and answers to no app store, no account and no
+      cloud.
+    </p>
+    <p>
+      Underneath, the phone boots an Alpine AArch64 userspace on its own Samsung kernel, mounts the
+      system read-only, and hands control to a supervisor running the shell, the GPU renderer, an
+      audio worker and a serial console as separate processes. Above it sits an interface written
+      entirely by hand in C — drawn straight to the framebuffer through the Mali GPU. No Android.
+      No browser. No framework.
+    </p>
+    <p>
+      What you get is a sharp, monochrome environment in the spirit of a
+      <strong>Flipper‑Zero‑class multitool</strong>: a terminal, a GPU lab, a device panel, haptics
+      — and the reason it exists, a suite of native <strong>signal tools</strong>. An instrument for
+      people who want to understand how their own radios, buses and protocols actually behave.
+    </p>
+  </div>
+</section>
+
+<!-- ───────────────────────── HARDWARE ───────────────────────── -->
+<section class="band alt" id="hardware">
+  <div class="sec-head">
+    <span class="sec-index">02</span>
+    <h2>The hardware</h2>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <header><span class="card-no">A</span><h3>The phone</h3></header>
+      <p class="card-k">Samsung Galaxy A51 · SM‑A515F</p>
+      <p>
+        Exynos 9611, Mali‑G72. A thoroughly ordinary mid‑range handset — which is the point. A
+        glass slab of radios, sensors, a GPU and a battery, bought second‑hand, re‑tasked instead
+        of landfilled. The stock OS is gone; the silicon stays.
+      </p>
+    </article>
+
+    <article class="card">
+      <header><span class="card-no">B</span><h3>The expansion radio</h3></header>
+      <p class="card-k">ESP32‑S3 · USB‑C OTG</p>
+      <p>
+        A phone's Wi‑Fi chip is locked down — its firmware refuses promiscuous / monitor capture.
+        So O²RCA hangs an <strong>external ESP32‑S3</strong> off the USB‑C port in OTG host mode:
+        an open, programmable 2.4&nbsp;GHz radio that <em>can</em> listen. The phone hosts it as a
+        single serial device; one port, cleanly owned by whichever side is using it.
+      </p>
+      <p class="card-note">
+        Bending the phone's <em>own</em> radios to listen this way is a matter of time, not a dead
+        end — the external ESP simply gets us there today.
+      </p>
+    </article>
+
+    <article class="card">
+      <header><span class="card-no">C</span><h3>The link</h3></header>
+      <p class="card-k">One cable · one port · OTG</p>
+      <p>
+        No dongles, no soldering to the mainboard. The expansion rides the same USB‑C the phone
+        charges from. In the shell it shows up as an <strong>EXPANSION</strong> tile — plug in the
+        radio and the sensing tools light up.
+      </p>
+    </article>
+  </div>
+</section>
+
+<!-- ───────────────────────── THE UI ───────────────────────── -->
+<section class="band" id="ui">
+  <div class="sec-head">
+    <span class="sec-index">03</span>
+    <h2>The interface</h2>
+  </div>
+  <div class="prose two-col">
+    <p class="lead">
+      Every pixel is hand‑drawn. The shell — internally the <strong>"metro"</strong> UI — is a
+      single native‑C program, statically compiled for aarch64/musl and rendered through the phone's
+      GPU. No Android, no browser, no runtime between the code and the glass.
+    </p>
+    <p>
+      The home screen is a clock and two doors: <span class="mono">apps</span> and
+      <span class="mono">power</span>. Apps opens a tile grid — numbered cards you slide through —
+      for the terminal, settings, a GPU lab, the device panel, haptics and the signal tools. It's
+      deliberately stark: big type, hairline rules, pure black and white, motion that feels like
+      hardware rather than a web page.
+    </p>
+  </div>
+</section>
+
+<!-- ───────────────────────── SENSING ───────────────────────── -->
+<section class="band alt" id="sensing">
+  <div class="sec-head">
+    <span class="sec-index">04</span>
+    <h2>Passive sensing</h2>
+  </div>
+  <div class="prose two-col">
+    <p class="lead">
+      The signal tools are native GUI views — not a terminal dump. They turn the raw stream from the
+      expansion radio into something you can actually read: lists, live meters, moving charts.
+    </p>
+    <p>
+      <strong>Wi‑Fi survey</strong> walks the 2.4&nbsp;GHz band and lists what it hears — SSIDs,
+      BSSIDs and signal strength — purely by listening. A <strong>signal tracker</strong> locks onto
+      one source and plots its RSSI second‑by‑second, so you can tell <em>warmer</em> from
+      <em>colder</em> as you move. It's the "find the signal" game: scan, select, locate.
+    </p>
+  </div>
+</section>
+
+<!-- ───────────────────────── SAFETY / ETHICS ───────────────────────── -->
+<section class="band safety" id="safety">
+  <div class="sec-head">
+    <span class="sec-index">05</span>
+    <h2>Built to listen</h2>
+  </div>
+
+  <div class="safety-lead">
+    <p class="lead">
+      O²RCA is a <strong>defensive, educational and tinkering</strong> tool. As it stands today, it
+      <strong>receives</strong> — it reads the air and shows you what's there, and does not transmit
+      back.
+    </p>
+  </div>
+
+  <div class="rules">
+    <div class="rule no">
+      <span class="rule-tag">as built</span>
+      <ul>
+        <li>No RF transmit or injection</li>
+        <li>No deauth or jamming</li>
+        <li>No frame forging or spoofing</li>
+        <li>No firmware‑signature bypass</li>
+      </ul>
+    </div>
+    <div class="rule yes">
+      <span class="rule-tag">the intent</span>
+      <ul>
+        <li>Passive receive</li>
+        <li>Understand your own airspace</li>
+        <li>Learn how radios &amp; protocols work</li>
+        <li>Build, measure, tinker — openly</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="safety-note">
+    That's a description of how O²RCA is built right now and the direction it's aimed — not a promise
+    about every future build. It's a hobbyist's instrument: open hardware and open code, and where it
+    goes next is up to whoever holds it. The ask is simple — use it only on networks and devices you
+    own or are authorised to inspect, in line with your local laws, and in the spirit it's built: to
+    understand, not to interfere.
+  </p>
+</section>
+</main>
+
+<!-- ───────────────────────── FOOTER ───────────────────────── -->
+<footer class="foot">
+  <div class="foot-brand">
+    <span class="wordmark">O<sup>2</sup>RCA</span>
+    <p>A repurposed phone, a hand‑written OS, an open radio — and a promise to only ever listen.</p>
+  </div>
+  <div class="foot-meta mono">
+    <span>Galaxy A51 · ESP32‑S3</span>
+    <span>native C / musl / aarch64</span>
+    <span>rx‑only · defensive · educational</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
