@@ -164,7 +164,7 @@ a { color: inherit; text-decoration: none; }
   font-family: var(--font-display);
   text-transform: uppercase;
   font-weight: 400;
-  font-size: clamp(52px, 12.5vw, 170px);
+  font-size: clamp(46px, 8vw, 104px);
   letter-spacing: 0.01em;
   line-height: 0.9;
   display: inline-block;
