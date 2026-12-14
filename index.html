@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>O²RCA — a pocket signals multitool built on a repurposed phone</title>
-<meta name="description" content="O²RCA turns a bare Samsung Galaxy A51 into a Flipper-Zero-class pocket multitool for signals and tinkering: a from-scratch native-C Linux UI, an ESP32-S3 radio over USB-C, and a strict receive-only stance." />
+<meta name="description" content="O²RCA turns a bare Samsung Galaxy A51 into a Flipper-Zero-class pocket multitool for signals and tinkering: a from-scratch native-C Linux UI, and an open ESP32-S3 radio over USB-C." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='black'/%3E%3Crect x='6' y='12' width='14' height='8' rx='4' fill='none' stroke='white' stroke-width='2'/%3E%3Ctext x='21' y='12' font-family='monospace' font-size='8' fill='white'%3E2%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="styles.css" />
 </head>
@@ -39,8 +39,7 @@
     <p class="hero-sub">
       O²RCA is an independent operating system built from the boot image up — no Android, no
       toolkit, nothing borrowed between the code and the glass. It turns an ordinary handset into a
-      precision instrument for signals, radios and protocols — and, as it's built today, it
-      <strong>listens rather than transmits.</strong>
+      precision instrument for signals, radios and protocols.
     </p>
     <div class="hero-cta">
       <a class="btn" href="#what">Explore the system</a>
@@ -50,7 +49,7 @@
       <li><span class="n">01</span><span>Native C · musl · static aarch64</span></li>
       <li><span class="n">02</span><span>GPU-drawn metro interface</span></li>
       <li><span class="n">03</span><span>Open ESP32‑S3 radio over USB‑C</span></li>
-      <li><span class="n">04</span><span>Receive-only, by design</span></li>
+      <li><span class="n">04</span><span>Receive-side today, more to come</span></li>
     </ul>
   </div>
 </section>
@@ -174,44 +173,20 @@
 <section class="band safety" id="safety">
   <div class="sec-head">
     <span class="sec-index">05</span>
-    <h2>Built to listen</h2>
+    <h2>Where it stands</h2>
   </div>
 
   <div class="safety-lead">
     <p class="lead">
-      O²RCA is a <strong>defensive, educational and tinkering</strong> tool. As it stands today, it
-      <strong>receives</strong> — it reads the air and shows you what's there, and does not transmit
-      back.
+      Today, O²RCA works on the <strong>receive</strong> side — it reads the air and shows you
+      what's there. That's the current build, not a ceiling: transmit features and lower-level
+      firmware work may arrive in future updates.
     </p>
   </div>
 
-  <div class="rules">
-    <div class="rule no">
-      <span class="rule-tag">as built</span>
-      <ul>
-        <li>No RF transmit or injection</li>
-        <li>No deauth or jamming</li>
-        <li>No frame forging or spoofing</li>
-        <li>No firmware‑signature bypass</li>
-      </ul>
-    </div>
-    <div class="rule yes">
-      <span class="rule-tag">the intent</span>
-      <ul>
-        <li>Passive receive</li>
-        <li>Understand your own airspace</li>
-        <li>Learn how radios &amp; protocols work</li>
-        <li>Build, measure, tinker — openly</li>
-      </ul>
-    </div>
-  </div>
-
   <p class="safety-note">
-    That's a description of how O²RCA is built right now and the direction it's aimed — not a promise
-    about every future build. It's a hobbyist's instrument: open hardware and open code, and where it
-    goes next is up to whoever holds it. The ask is simple — use it only on networks and devices you
-    own or are authorised to inspect, in line with your local laws, and in the spirit it's built: to
-    understand, not to interfere.
+    Whatever it can do, use it on networks and devices you own or are authorised to test, and within
+    your local laws.
   </p>
 </section>
 </main>
