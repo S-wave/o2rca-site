@@ -111,13 +111,16 @@ a { color: inherit; text-decoration: none; }
   border-bottom: 1px solid var(--line-soft);
 }
 .brand { display: flex; align-items: center; gap: 12px; font-size: 19px; }
-.mark { display: inline-flex; }
-.mark-pill {
-  width: 30px; height: 15px;
-  border: 2px solid var(--ink);
-  border-radius: 10px;
-  display: inline-block;
+/* O² mark: Orca "O" with the 2 stacked above its right end (matches the icons) */
+.mark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--font-display);
+  line-height: 0.8;
 }
+.mark-2 { font-size: 12px; margin-bottom: 2px; }
+.mark-o { font-size: 26px; }
 .nav-links {
   display: flex;
   gap: 26px;
