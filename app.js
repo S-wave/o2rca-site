@@ -38,4 +38,17 @@
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+
+  // Discord: the server widget hands out a fresh, inviter-less invite (it rotates daily),
+  // so swap it into the Discord links. Without it they stay on Discord's widget page.
+  var discordLinks = document.querySelectorAll("a[data-discord]");
+  if (discordLinks.length && window.fetch) {
+    fetch("https://discord.com/api/guilds/1582377158905561100/widget.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.instant_invite) return;
+        discordLinks.forEach(function (a) { a.href = d.instant_invite; });
+      })
+      .catch(function () {});
+  }
 })();
