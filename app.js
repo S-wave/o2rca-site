@@ -1,11 +1,10 @@
-/* O²RCA site — minimal, dependency-free interactions. */
+/* O²RCA site: minimal, dependency-free interactions. */
 (function () {
   "use strict";
 
-  // Scroll-reveal for sections and hero children.
+  // Scroll-reveal for section content (the hero stays visible from the first paint).
   var targets = [];
-  document.querySelectorAll(".band").forEach(function (el) { targets.push(el); });
-  document.querySelectorAll(".hero-grid > *").forEach(function (el) { targets.push(el); });
+  document.querySelectorAll(".section > .wrap").forEach(function (el) { targets.push(el); });
   targets.forEach(function (el) { el.setAttribute("data-reveal", ""); });
 
   if ("IntersectionObserver" in window) {
@@ -33,7 +32,7 @@
     var current = null;
     sections.forEach(function (s) { if (s.offsetTop <= y) current = s.id; });
     Object.keys(links).forEach(function (id) {
-      links[id].style.color = (id === current) ? "var(--ink)" : "";
+      links[id].classList.toggle("active", id === current);
     });
   }
   window.addEventListener("scroll", onScroll, { passive: true });
