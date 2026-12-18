@@ -102,6 +102,7 @@ h1, h2, h3, p { margin: 0; }
 .notice p { font-size: 14px; line-height: 1.45; color: var(--ink-2); }
 .notice strong { color: var(--ink); font-weight: 500; }
 .notice-dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--ink-3); transform: translateY(-1px); }
+.notice-dot.is-live { background: var(--ink); box-shadow: 0 0 0 3px rgba(244, 244, 243, 0.15); }
 
 /* ---------- shared type ---------- */
 .eyebrow {
@@ -139,6 +140,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .hero-sub { color: var(--ink-2); max-width: 34em; margin-bottom: 28px; }
 .hero-cta { display: grid; gap: 10px; }
 .hero-art { display: none; }
+.hero-device { margin-top: 18px; font-size: 14px; color: var(--ink-3); }
 
 .highlights {
   list-style: none;
@@ -165,7 +167,16 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .spec-list div { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); }
 .spec-list dt { color: var(--ink-3); font-size: 14px; }
 .spec-list dd { margin: 0; font-size: 15px; }
+.spec-text { font-size: 15px; color: var(--ink-2) !important; }
 .note { margin-top: 24px; font-size: 15px; color: var(--ink-3) !important; }
+
+/* status: working / next */
+.status-grid { display: grid; gap: 28px; margin-bottom: 28px; }
+.status-grid h3 { font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
+.status-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.status-list li { padding: 12px 0 12px 22px; border-bottom: 1px solid var(--line); position: relative; font-size: 16px; }
+.status-list li::before { content: ""; position: absolute; left: 2px; top: 21px; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--ink-2); }
+.status-grid > div:first-child .status-list li::before { background: var(--ink); border-color: var(--ink); }
 
 /* feature list */
 .feature-list { margin: 0; display: grid; border-top: 1px solid var(--line); }
@@ -207,6 +218,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
   .hero-cta, .community-cta { display: flex; flex-wrap: wrap; }
   .highlights { grid-template-columns: 1fr 1fr; column-gap: 32px; }
   .feature-list { grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  .status-grid { grid-template-columns: 1fr 1fr; column-gap: 40px; }
 }
 
 /* ============================================================
