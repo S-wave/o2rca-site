@@ -38,6 +38,20 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  // Hero phone: cross-fade through real screenshots (skipped for reduced motion).
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll("[data-cycle]").forEach(function (box) {
+    var imgs = box.querySelectorAll("img");
+    if (imgs.length < 2 || reduce) return;
+    var i = 0;
+    setInterval(function () {
+      if (document.hidden) return;
+      imgs[i].classList.remove("on");
+      i = (i + 1) % imgs.length;
+      imgs[i].classList.add("on");
+    }, 3200);
+  });
+
   // Discord: the server widget hands out a fresh, inviter-less invite (it rotates daily),
   // so swap it into the Discord links. Without it they stay on Discord's widget page.
   var discordLinks = document.querySelectorAll("a[data-discord]");

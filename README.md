@@ -1,8 +1,9 @@
 # O²RCA — project site
 
-Static showcase/documentation site for **O²RCA**, an independent, hand-built native-C
-operating system that turns a repurposed Samsung Galaxy A51 into a pocket instrument for
-signals and tinkering, paired with an open ESP32-S3 radio over USB-C.
+Static showcase site for **O²RCA**, an independent, hand-built native-C OS for phones,
+running today on the Samsung Galaxy S9+. Every screenshot in `shots/` is a real frame
+captured from the phone (shell frames via the shell's own frame dump, desktop frames via
+Spectacle). Nearby networks' names are pixelated.
 
 Plain HTML/CSS/JS — no build step, no dependencies. Typography is the device's own system
 font set: **Orca** (display) and **Exo 2** (text), self-hosted in `fonts/`.
@@ -28,8 +29,9 @@ Pages to serve files as-is. Enable Pages on the `main` branch (root) in the repo
 |------|---------|
 | `index.html` | The single-page site |
 | `styles.css` | All styling (monochrome "metro" theme) |
-| `app.js` | Scroll-reveal + active-nav, no dependencies |
+| `app.js` | Scroll-reveal, active nav, hero screenshot cross-fade, no dependencies |
 | `fonts/` | Orca + Exo 2 (with their OFL / Befonts licenses) |
+| `shots/` | Real screenshots from the S9+ (WebP), plus `og.png` for link previews |
 | `CNAME` | Custom domain for GitHub Pages |
 
 ## Licenses

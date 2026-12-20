@@ -4,14 +4,16 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#050505" />
-<title>O²RCA: an independent OS that turns a phone into a pocket signals instrument</title>
-<meta name="description" content="O²RCA is a hand-written native OS for phones. It boots straight into its own GPU-drawn interface and turns the hardware into a pocket instrument for signals, radios and tinkering." />
+<title>O²RCA: a radio instrument that looks like a phone</title>
+<meta name="description" content="O²RCA is a hand-written OS for phones. On the outside it is a calm, Metro-style phone. Underneath it puts the phone's own radios to work: Wi-Fi monitor mode, device hunting, Bluetooth, serial and more." />
 <meta property="og:title" content="O²RCA" />
-<meta property="og:description" content="An independent, hand-built OS that turns a phone into a pocket instrument for signals, radios and tinkering." />
-<meta property="og:image" content="https://o2rca.xyz/icon-512.png" />
+<meta property="og:description" content="A hand-written phone OS with a radio instrument underneath. Running today on the Galaxy S9+." />
+<meta property="og:image" content="https://o2rca.xyz/shots/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/svg+xml" href="icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -23,9 +25,12 @@
       <span class="wordmark">O<sup>2</sup>RCA</span>
     </a>
     <nav class="nav-links" aria-label="Sections">
-      <a href="#system">System</a>
-      <a href="#features">Features</a>
-      <a href="#devices">Devices</a>
+      <a href="#new">New</a>
+      <a href="#face">Phone</a>
+      <a href="#calls">Calls</a>
+      <a href="#tools">Tools</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#desktop">Desktop</a>
       <a href="#status">Status</a>
     </nav>
     <div class="nav-actions">
@@ -35,175 +40,299 @@
   </div>
 </header>
 
-<div class="notice" role="status">
-  <div class="wrap notice-inner">
-    <span class="notice-dot is-live" aria-hidden="true"></span>
-    <p><strong>Back in development.</strong> O²RCA now runs on mainline Linux, starting with the Galaxy S9+.</p>
-  </div>
-</div>
-
 <main id="top">
 
+  <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Independent mobile OS</p>
+        <p class="eyebrow">Independent mobile OS · Galaxy S9+</p>
         <h1 class="hero-title"><span class="wordmark">O<sup>2</sup>RCA</span></h1>
-        <p class="hero-tagline">Your phone, rebuilt from the boot image up.</p>
+        <p class="hero-tagline">It looks like a phone.<br /><span class="dim">It listens like a radio.</span></p>
         <p class="hero-sub">
-          O²RCA is a hand-written native OS for phones. It boots straight into its own interface
-          and turns the hardware you already have into a pocket instrument for signals, radios
-          and tinkering.
+          A hand-written OS that boots straight into its own GPU-drawn interface. On the outside,
+          a calm black-and-white phone. Underneath, the phone's own Wi-Fi, Bluetooth and USB,
+          put to work as a pocket instrument.
         </p>
         <div class="hero-cta">
-          <a class="btn" href="#system">Explore O²RCA</a>
-          <a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Join the Discord</a>
+          <a class="btn" href="#face">See it running</a>
+          <a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Follow the build</a>
         </div>
-        <p class="hero-device">Currently running on the Samsung Galaxy S9+.</p>
+        <p class="hero-note">Every screen on this page is a real frame, captured from the phone's own display.</p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <img src="logo.svg" alt="" />
+
+      <div class="hero-stage" aria-label="O²RCA on the Galaxy S9+">
+        <div class="phone phone-hero" data-cycle>
+          <img src="shots/apps.webp" alt="The O²RCA app list: black and white Metro tiles" width="720" height="1480" class="on" />
+          <img src="shots/home.webp" alt="The O²RCA home screen: clock and date" width="720" height="1480" />
+          <img src="shots/terminal.webp" alt="The terminal running top" width="720" height="1480" />
+          <img src="shots/lock.webp" alt="The O²RCA lock screen with a large clock" width="720" height="1480" />
+                    <img src="shots/desktop-phone.webp" alt="KDE Plasma running on the phone screen" width="720" height="1480" />
+        </div>
       </div>
     </div>
 
     <div class="wrap">
-      <ul class="highlights">
-        <li>
-          <h3>Native, top to bottom</h3>
-          <p>A shell written in C, drawn by the GPU, on a mainline Linux base.</p>
-        </li>
-        <li>
-          <h3>Up in seconds</h3>
-          <p>Boots straight into O²RCA. No launcher, no app store, no account.</p>
-        </li>
-        <li>
-          <h3>The phone's own radios</h3>
-          <p>Wi-Fi monitor mode on the phone's built-in chip, no add-on needed.</p>
-        </li>
-        <li>
-          <h3>A desktop on demand</h3>
-          <p>One tap starts a full desktop, on the phone or on an external monitor.</p>
-        </li>
+      <ul class="facts">
+        <li><b>C</b><span>Shell written from scratch, drawn by the GPU</span></li>
+        <li><b>0</b><span>Launchers, app stores or accounts in the way</span></li>
+        <li><b>2.4 + 5</b><span>GHz monitor mode on the phone's own Wi-Fi chip</span></li>
+        <li><b>1 tap</b><span>From pocket phone to full Linux desktop</span></li>
       </ul>
     </div>
   </section>
 
-  <section class="section" id="system">
+  <!-- ============ IDENTITY ============ -->
+  <section class="section disguise" id="face">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">The idea</p>
+        <h2>A friendly face, on purpose.</h2>
+        <p class="lead">
+          A Flipper Zero looks like a little pet. O²RCA looks like a plain phone.
+          The everyday phone is the cover, and the tools sit one tap underneath it.
+        </p>
+      </div>
+
+      <div class="split">
+        <figure class="split-side">
+          <div class="phone"><img src="shots/lock.webp" alt="The lock screen: clock, date and battery, nothing else" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><span class="tag">What people see</span>A quiet lock screen, a clock and a passcode. Nothing to look twice at.</figcaption>
+        </figure>
+        <figure class="split-side">
+          <div class="phone"><img src="shots/wifitools.webp" alt="Wi-Fi tools: find the signal" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><span class="tag">What it does</span>Networks, the devices on them, and the signal to walk towards.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT'S NEW ============ -->
+  <section class="section section-alt" id="new">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Since the last update · 18 December</p>
+        <h2>What changed.</h2>
+        <p class="lead">On 18 December the site said "back in development". Here is what got built since, all of it running on the S9+ today, plus two pieces still in progress.</p>
+      </div>
+
+      <div class="changes">
+        <div class="change-group">
+          <h3>The shell</h3>
+          <ul>
+            <li><b>Home-screen folders.</b> Group tiles into folders, and hold a tile to pick it up and move it.</li>
+            <li><b>Metro motion everywhere.</b> A 3D turnstile between screens, rows that swing in one after another, buttons that tilt toward your finger, a keyboard that slides in. It lives in the GPU renderer, so every app gets it for free.</li>
+            <li><b>Smoother drawing.</b> Exactly one frame per screen refresh, with no double pacing.</li>
+            <li><b>A new terminal.</b> xterm-compatible, so nano, vim, htop and other full-screen programs work. 3000 lines of scrollback you can drag through, text size on A− / A+, a PASTE key, a real bash login shell, and a clean restart when the shell exits.</li>
+            <li><b>Pop-ups that own the screen.</b> While a pop-up is open, nothing behind it reacts to touch.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Desktop mode</h3>
+          <ul>
+            <li><b>KDE Plasma replaces GNOME.</b> Lighter, and themed to match the shell: black and white, Metro squares, white accents, the O²RCA mark on the wallpaper.</li>
+            <li><b>A monitor asks first.</b> Plugging one in offers the desktop instead of jumping into it, and the phone becomes the trackpad.</li>
+            <li><b>The GPU runs flat out.</b> While the desktop is open the GPU holds its top clock, and backs off by itself if it gets hot.</li>
+            <li><b>Security tools in the menu.</b> About 80 tools from BlackArch, the Arch Linux counterpart to Kali's toolset: nmap, Wireshark, aircrack-ng, Kismet, bettercap, hashcat and more, grouped in the desktop's app menu.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Phone</h3>
+          <ul>
+            <li><b>Real phone calls.</b> Calls go through the S9+'s own Samsung modem, with voice routed through the phone's audio DSP. A new call screen handles incoming, dialing, active and held calls, with slide-to-answer, mute, speaker and a keypad.</li>
+            <li><b>A phone app.</b> Dial, watch the line, and see the cell towers around you.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Radios</h3>
+          <ul>
+            <li><b>Monitor mode on the S9+'s own chip.</b> A patched brcmfmac driver and Samsung's own firmware put the built-in Wi-Fi in monitor mode. No dongle.</li>
+            <li><b>Client locator, ported.</b> Networks, then the devices on a network, then hunt one down by signal.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Keeping it up</h3>
+          <ul>
+            <li><b>No more lost graphics memory.</b> Every shell restart used to leak about 50 MB. Fixed.</li>
+            <li><b>A guard for the black screen.</b> If the panel stalls after leaving the desktop, a watchdog wakes it.</li>
+            <li><b>Self-repair after GPU faults.</b> If the GPU drops the shell's textures, the shell rebuilds them on the next frame.</li>
+            <li><b>A combo that always works.</b> Volume up, volume down and Bixby together restart the shell, whatever state it is in.</li>
+            <li><b>Sound fixed.</b> UI sounds and audio come back reliably after a desktop session.</li>
+          </ul>
+        </div>
+
+        <div class="change-group wip">
+          <h3>In progress</h3>
+          <ul>
+            <li><b>Wireless desktop over Miracast.</b> Wi-Fi Direct and hardware 1080p H.264 encoding already work. The part that sends to the TV is being written.</li>
+            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOME + MOTION ============ -->
+  <section class="section feature" id="home">
+    <div class="wrap feature-grid">
+      <div class="feature-copy">
+        <p class="eyebrow">Home</p>
+        <h2>Metro, rebuilt in black and white.</h2>
+        <p class="lead">Live tiles, folders and a full app list, in a strict two-tone grid that stays legible in sunlight.</p>
+        <ul class="ticks">
+          <li>Hold a tile to pick it up and move it</li>
+          <li>Folders that open in place, right on the grid</li>
+          <li>A 3D turnstile between screens, rows that swing in, buttons that tilt toward your finger</li>
+          <li>Rotates with the phone, keypads included</li>
+        </ul>
+      </div>
+      <div class="feature-shots duo">
+        <div class="phone"><img src="shots/apps.webp" alt="The app list: Desktop, Local AI, a folder, Flipper Zero, Wi-Fi lab and Bluetooth lab tiles" loading="lazy" width="720" height="1480" /></div>
+        <div class="phone"><img src="shots/folder.webp" alt="An open folder of tiles" loading="lazy" width="720" height="1480" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALLS ============ -->
+  <section class="section section-alt feature" id="calls">
     <div class="wrap narrow">
-      <p class="eyebrow">System</p>
+      <div class="feature-copy">
+        <p class="eyebrow">Calls</p>
+        <h2>It is still a phone.</h2>
+        <p class="lead">Real calls over the S9+'s own Samsung modem, not an app on top of someone else's OS.</p>
+        <ul class="ticks">
+          <li>Samsung's modem driver and boot daemon bring up the radio</li>
+          <li>Voice runs through the phone's own audio DSP</li>
+          <li>A Metro call screen: slide to answer, mute, speaker, keypad, hold</li>
+          <li>A phone app that also shows the line and the towers nearby</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOOLS ============ -->
+  <section class="section" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Tools</p>
+        <h2>The radios you already carry.</h2>
+        <p class="lead">Where the phone's own chip can do the job, O²RCA makes it do the job, down to patched drivers and the vendor's own firmware. No dongle for hardware the phone already has.</p>
+      </div>
+
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/wifi.webp" alt="Wi-Fi lab after a survey: 15 networks found, names pixelated" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Wi-Fi lab</b>Survey every network in range, sort by signal, watch it change, export to CSV. Network names are pixelated here; they're the neighbours'.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/wifitools.webp" alt="Wi-Fi tools: scan, select, locate" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Find the signal</b>Scan, pick one, and walk towards it. Networks first, then the devices on them, then hunt one down with a live meter and sound.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/folder.webp" alt="A folder holding terminal, Marauder, files, NFC, GPU lab and settings" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>And the rest</b>Marauder, NFC, a Flipper tile, USB serial, a recorder, a keychain and an expansion port for radios a phone doesn't have.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TERMINAL ============ -->
+  <section class="section section-alt feature" id="terminal">
+    <div class="wrap feature-grid flip">
+      <div class="feature-copy">
+        <p class="eyebrow">Terminal</p>
+        <h2>A real terminal, not a toy.</h2>
+        <p class="lead">xterm-compatible, so full-screen programs just work: nano, vim, htop, ssh.</p>
+        <ul class="ticks">
+          <li>3000 lines of scrollback, dragged with a finger</li>
+          <li>Text size on A− / A+, and a PASTE key</li>
+          <li>A real bash login shell, restarted cleanly when it exits</li>
+          <li>Plug in a USB keyboard and keep typing</li>
+        </ul>
+      </div>
+      <div class="feature-shots">
+        <div class="phone"><img src="shots/terminal.webp" alt="The O²RCA terminal running top, with the on-screen keyboard" loading="lazy" width="720" height="1480" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DESKTOP ============ -->
+  <section class="section desktop" id="desktop">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">Desktop</p>
+        <h2>Plug in a monitor. Get a computer.</h2>
+        <p class="lead">One tap on the Desktop tile starts a full KDE Plasma desktop, themed to match. It runs on an external monitor over USB-C, or on the phone's own screen.</p>
+      </div>
+      <div class="monitor">
+        <img src="shots/desktop.webp" alt="KDE Plasma from the phone: a terminal with the phone's specs and the file manager, over the O²RCA wallpaper" loading="lazy" width="1600" height="778" />
+      </div>
+      <div class="desk-gallery">
+        <figure>
+          <div class="phone"><img src="shots/desktop-phone.webp" alt="The same Plasma desktop on the phone's own screen, in portrait" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>No monitor? No problem.</b>The same desktop runs on the phone's own screen, sized for a thumb.</figcaption>
+        </figure>
+        <figure>
+          <div class="screen"><img src="shots/desktop-clean.webp" alt="The O²RCA Plasma theme: black Metro squares and the O²RCA mark" loading="lazy" width="1600" height="778" /></div>
+          <figcaption><b>Themed to match.</b>Black and white, Metro squares, the O²RCA mark. Window borders, panel and lock screen all follow the shell.</figcaption>
+        </figure>
+      </div>
+      <ul class="desk-points">
+        <li><h3>Phone as trackpad</h3><p>The phone turns into a multi-touch trackpad and keyboard for the big screen.</p></li>
+        <li><h3>Same drivers, both sides</h3><p>Shell and desktop share DRM, PipeWire and the modem, so sound and radios work in both.</p></li>
+        <li><h3>Back in a press</h3><p>Leave the desktop and O²RCA is there again, with the desktop waiting in the background.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ UNDER THE HOOD ============ -->
+  <section class="section section-alt" id="system">
+    <div class="wrap narrow">
+      <p class="eyebrow">Under the hood</p>
       <h2>The whole system, not an app.</h2>
-      <p class="lead">
-        O²RCA replaces the phone's stock software. The phone boots straight into O²RCA's own
-        interface, written in C and drawn by the GPU, with nothing in between.
-      </p>
-      <p>
-        Underneath sits a mainline Linux base. O²RCA talks to the hardware through the same
-        standard services a desktop uses: DRM for the display, PipeWire for sound, oFono for the
-        modem. That is what lets a full desktop share the phone with the O²RCA interface, using
-        the same drivers.
-      </p>
-      <p>
-        Radios come first. Where a phone's own chip can do the job, O²RCA makes it do the job,
-        down to patching drivers and loading the vendor's own firmware.
-      </p>
+      <p class="lead">O²RCA replaces the phone's stock software. Power on, and its own interface comes up, written in C and drawn with OpenGL ES straight to the display.</p>
+      <p>Underneath sits a mainline Linux base with the open Panfrost GPU driver. O²RCA talks to the hardware through the same services a desktop uses: DRM for the display, PipeWire for sound, oFono for the modem. That is what lets a full desktop share the phone with the O²RCA interface.</p>
+      <p>The hard parts are done by hand: a monitor-mode patch for the phone's Wi-Fi driver, a watchdog that wakes a stalled panel, a hardware combo that always restarts the shell.</p>
     </div>
   </section>
 
-  <section class="section section-alt" id="features">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Features</p>
-        <h2>What it does today.</h2>
-      </div>
-
-      <dl class="feature-list">
-        <div>
-          <dt>Wi-Fi monitor</dt>
-          <dd>Puts the phone's own Wi-Fi chip in monitor mode on 2.4 and 5 GHz and lists the networks and devices around you.</dd>
-        </div>
-        <div>
-          <dt>Client hunt</dt>
-          <dd>Pick one device and follow its signal with a live meter and sound until you find it.</dd>
-        </div>
-        <div>
-          <dt>Desktop mode</dt>
-          <dd>A full GNOME desktop starts on tap and hibernates when you go back, so it costs nothing while you don't need it.</dd>
-        </div>
-        <div>
-          <dt>Trackpad and keyboard</dt>
-          <dd>Plug in a monitor over USB-C and the phone becomes a multi-touch trackpad and keyboard for it.</dd>
-        </div>
-        <div>
-          <dt>Terminal</dt>
-          <dd>A full interactive shell, on screen or with a USB keyboard.</dd>
-        </div>
-        <div>
-          <dt>USB serial</dt>
-          <dd>A monitor and terminal for USB serial adapters and microcontrollers.</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section" id="devices">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Devices</p>
-        <h2>Built for phones, one at a time.</h2>
-      </div>
-
-      <div class="spec-grid">
-        <article class="spec-card">
-          <p class="spec-kicker">Now</p>
-          <h3>Samsung Galaxy S9+</h3>
-          <p class="spec-text">The current target. O²RCA runs on a mainline Linux base here, with GPU drawing, sound, modem and the Wi-Fi chip in monitor mode.</p>
-        </article>
-        <article class="spec-card">
-          <p class="spec-kicker">Where it started</p>
-          <h3>Samsung Galaxy A51</h3>
-          <p class="spec-text">The first prototype, on the phone's own vendor kernel. Its Wi-Fi firmware refused monitor mode, and we can't (yet) crack it's firmware by bypassing Samsung's cryptographic key, which is part of why O²RCA moved on. Who knows, maybe it returns</p>
-        </article>
-      </div>
-
-      <p class="note">
-        An expansion port over USB-C covers radios a phone simply doesn't have.
-      </p>
-    </div>
-  </section>
-
-  <section class="section section-alt" id="status">
+  <!-- ============ STATUS ============ -->
+  <section class="section" id="status">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Status</p>
         <h2>Where it stands.</h2>
       </div>
-
       <div class="status-grid">
         <div>
           <h3>Working</h3>
           <ul class="status-list">
             <li>Boots straight into O²RCA</li>
-            <li>GPU-drawn interface</li>
+            <li>GPU-drawn Metro shell with folders and motion</li>
             <li>Wi-Fi monitor mode and client hunt</li>
-            <li>Desktop mode with external monitor and trackpad</li>
-            <li>Sound</li>
+            <li>xterm-compatible terminal</li>
+            <li>KDE Plasma desktop, on a monitor or the phone</li>
+            <li>Phone calls over Samsung's own modem</li>
+            <li>Sound, mobile data, Bluetooth</li>
           </ul>
         </div>
         <div>
           <h3>Next</h3>
           <ul class="status-list">
-            <li>Phone calls and SMS</li>
-            <li>NFC on the phone's own chip</li>
-            <li>An interface that fits any screen and rotation</li>
+            <li>Wireless desktop over Miracast <em>(in progress)</em></li>
+            <li>NFC intercom key on the phone's own chip <em>(in progress)</em></li>
+            <li>SMS</li>
             <li>More devices</li>
           </ul>
         </div>
       </div>
-
       <p class="fine">
-        Radio features work on the receive side today; transmit features may come later.
-        Whatever it can do, use it on networks and devices you own or are authorised to test,
-        and within your local laws.
+        Radio features receive and observe. Use them on networks and devices you own or are
+        authorised to test, and within your local laws.
       </p>
     </div>
   </section>
