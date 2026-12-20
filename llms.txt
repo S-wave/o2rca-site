@@ -1,0 +1,15 @@
+# O²RCA (O2RCA)
+
+> O²RCA is an independent, hand-written Linux phone OS. On the outside it is a calm, black-and-white Metro-style phone. Underneath, it turns the phone's own radios and ports into a pocket radio and security instrument, the way a Flipper Zero hides its tools behind a friendly face.
+
+- Device: Samsung Galaxy S9+, mainline Linux kernel.
+- Phone: real cellular calls over the S9+'s own Samsung modem.
+- Radio tools: Wi-Fi monitor mode on the phone's own chip (2.4 and 5 GHz), network and client scanning, client hunting with a live signal meter.
+- Shell: written from scratch in C, drawn by the GPU, Metro motion (turnstile, tilt), home-screen folders.
+- Terminal: xterm-compatible, runs nano, vim and htop.
+- Desktop mode: KDE Plasma on an external monitor, with the phone as trackpad and keyboard, plus Arch security tooling.
+- In progress: NFC intercom key (card emulation), wireless desktop over Miracast.
+- No ads, no app store, no accounts.
+
+Site: https://o2rca.xyz/
+Community: https://discord.com/invite/KraFxSAY
