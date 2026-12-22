@@ -52,6 +52,16 @@
     }, 3200);
   });
 
+  // The charging animation plays only while it is on the screen; with reduced motion it stays a picture.
+  document.querySelectorAll("video[data-charge]").forEach(function (v) {
+    if (reduce) { v.controls = true; return; }
+    var play = function () { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); };
+    if (!("IntersectionObserver" in window)) { play(); return; }
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) play(); else v.pause(); });
+    }, { threshold: 0.25 }).observe(v);
+  });
+
   // Screenshots open large: click or Enter, then arrows, swipe or keys to move between them.
   var frames = Array.prototype.slice.call(document.querySelectorAll(".phone, .monitor, .screen"));
   if (frames.length && window.HTMLDialogElement) {

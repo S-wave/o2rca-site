@@ -23,7 +23,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261222g" />
+<link rel="stylesheet" href="styles.css?v=20261223a" />
 </head>
 <body>
 
@@ -69,7 +69,7 @@
           <a class="btn" href="#face">See it running</a>
           <a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Follow the build</a>
         </div>
-        <p class="hero-note">Every screen on this page is a real frame, captured from the phone's own display.</p>
+        <p class="hero-note">Every screenshot on this page is a real frame, captured from the phone's own display.</p>
       </div>
 
       <div class="hero-stage" aria-label="O²RCA on the Galaxy S9+">
@@ -124,7 +124,7 @@
       <div class="section-head">
         <p class="eyebrow">Since the last update · 20 December</p>
         <h2>What changed.</h2>
-        <p class="lead">Two days, a lot of work. Everything below runs on the S9+ today, unless it says otherwise.</p>
+        <p class="lead">Three days, a lot of work. Everything below runs on the S9+ today, unless it says otherwise.</p>
       </div>
 
       <div class="changes">
@@ -140,6 +140,7 @@
         <div class="change-group">
           <h3>The shell</h3>
           <ul>
+            <li><b>A new charging screen.</b> A hundred squares, one for each per cent, when the phone charges switched off. It charges faster there too. <a class="more" href="#charging">See it</a></li>
             <li><b>A status bar, always there.</b> Time, Bluetooth, Wi-Fi, signal and battery at the top of every screen.</li>
             <li><b>A pull-down panel.</b> Toggles for Wi-Fi, Bluetooth, mobile data, flashlight and rotation, brightness and volume, quick run, terminal, screenshot, lock, and your notifications. New, and still being tested.</li>
             <li><b>Recent apps.</b> Bixby shows what's open, with live previews.</li>
@@ -279,6 +280,29 @@
       <figure>
         <div class="phone"><img src="shots/recents.webp" alt="Recent apps showing a live preview of the terminal" loading="lazy" width="720" height="1480" /></div>
         <figcaption><b>Recent apps</b>Bixby opens them, with live previews.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ CHARGING ============ -->
+  <section class="section feature" id="charging">
+    <div class="wrap feature-grid flip">
+      <div class="feature-copy">
+        <p class="eyebrow">Charging · New</p>
+        <h2>Even switched off, it's O²RCA.</h2>
+        <p class="lead">Plug in a phone that's off, and a hundred squares show the battery. One square, one per cent.</p>
+        <ul class="ticks">
+          <li>The square being charged fills up as you watch, and a turn runs through the rest</li>
+          <li>It runs from the boot image, before the rest of the system starts</li>
+          <li>Faster charging while off: the old screen stayed at the driver's 500 mA, this one uses the same limits as the running phone</li>
+          <li>Hold the power button to start the phone, or unplug it and it switches off again</li>
+          <li>A normal restart on the charger skips it</li>
+        </ul>
+        <p class="fine">It charges at 5 V. Samsung's 9 V fast charging isn't supported yet, and the phone slows down by itself when it gets warm.</p>
+      </div>
+      <figure class="charge-shot">
+        <div class="phone"><video data-charge muted loop playsinline preload="none" poster="shots/charging.webp" width="720" height="1480" aria-label="The charging screen: a large 63 %, the word charging, and a grid of a hundred squares, 63 of them white"><source src="shots/charging.webm" type="video/webm" /><source src="shots/charging.mp4" type="video/mp4" /></video></div>
+        <figcaption>Drawn by the phone's own charging program, run on a PC with sample numbers.</figcaption>
       </figure>
     </div>
   </section>
@@ -473,6 +497,7 @@
             <li>Receiving texts in O²RCA's own Messages app</li>
             <li>File manager, text editor and file picker</li>
             <li>Linux apps on the phone, and recent apps</li>
+            <li>Its own charging screen when switched off</li>
             <li>Flipper Zero tile: USB and Bluetooth</li>
             <li>Desktop in a browser over USB, and Miracast to a PC</li>
             <li>Sound, mobile data, Bluetooth and the Bluetooth lab</li>
@@ -528,6 +553,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261222g"></script>
+<script src="app.js?v=20261223a"></script>
 </body>
 </html>
