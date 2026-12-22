@@ -3,7 +3,7 @@
 > O²RCA is an independent, hand-written Linux phone OS. On the outside it is a calm, black-and-white Metro-style phone. Underneath, it turns the phone's own radios and ports into a pocket radio and security instrument, the way a Flipper Zero hides its tools behind a friendly face.
 
 - Device: Samsung Galaxy S9+, mainline Linux kernel.
-- Phone: cellular calls over the S9+'s own Samsung modem (hold, ringtone that stops and can be silenced), and O²RCA's own Messages app for SMS (receiving works, Armenian and Cyrillic display; sending still being tested). Known problem: after a call the modem can go quiet and restart.
+- Phone: cellular calls over the S9+'s own Samsung modem (hold, ringtone that stops and can be silenced), and O²RCA's own Messages app for SMS (sending and receiving work, Armenian and Cyrillic display). Known problem: the modem has gone quiet after calls; it did not after the latest one, not proven fixed.
 - Radio tools: Bluetooth lab (BLE scanning), Wi-Fi monitor mode on the phone's own chip (2.4 and 5 GHz), network and client scanning, client hunting with a live signal meter.
 - Shell: written from scratch in C, drawn by the GPU, Metro motion (turnstile, tilt), home-screen folders, a status bar on every screen, a pull-down panel (being tested), recent apps with previews, and a tile that runs Linux apps fitted to the phone.
 - Flipper Zero: a tile runs Flipper Zero firmware in an emulator on the phone; over USB the phone shows up to a computer as a Flipper Zero, and its Bluetooth LE goes out through the phone's radio. NFC waits on the NFC driver. The emulator adds no hardware the phone lacks: no Sub-GHz (CC1101), 125 kHz RFID, infrared or GPIO.
