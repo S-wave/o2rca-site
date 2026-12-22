@@ -3,12 +3,14 @@
 > O²RCA is an independent, hand-written Linux phone OS. On the outside it is a calm, black-and-white Metro-style phone. Underneath, it turns the phone's own radios and ports into a pocket radio and security instrument, the way a Flipper Zero hides its tools behind a friendly face.
 
 - Device: Samsung Galaxy S9+, mainline Linux kernel.
-- Phone: real cellular calls over the S9+'s own Samsung modem.
-- Radio tools: Wi-Fi monitor mode on the phone's own chip (2.4 and 5 GHz), network and client scanning, client hunting with a live signal meter.
-- Shell: written from scratch in C, drawn by the GPU, Metro motion (turnstile, tilt), home-screen folders.
+- Phone: cellular calls over the S9+'s own Samsung modem (hold, ringtone that stops and can be silenced), and O²RCA's own Messages app for SMS (receiving works, Armenian and Cyrillic display; sending still being tested). Known problem: after a call the modem can go quiet and restart.
+- Radio tools: Bluetooth lab (BLE scanning), Wi-Fi monitor mode on the phone's own chip (2.4 and 5 GHz), network and client scanning, client hunting with a live signal meter.
+- Shell: written from scratch in C, drawn by the GPU, Metro motion (turnstile, tilt), home-screen folders, a status bar on every screen, a pull-down panel (being tested), recent apps with previews, and a tile that runs Linux apps fitted to the phone.
+- Files: file manager, text editor, a shared file picker, and Boot Drive (the phone as a bootable USB drive for an ISO, shown as O2RCA; not yet tried on a computer from the native page).
 - Terminal: xterm-compatible, runs nano, vim and htop.
-- Desktop mode: KDE Plasma on an external monitor, with the phone as trackpad and keyboard, plus Arch security tooling.
-- In progress: NFC intercom key (card emulation), wireless desktop over Miracast.
+- Desktop mode: KDE Plasma on an external monitor or the phone, with the phone as trackpad and keyboard, plus Arch (BlackArch) security tooling. It also opens in a computer's browser over USB (1080p, 60 fps), and casts over Miracast to a PC running O²RCA's receiver (TVs not yet).
+- Under the hood: GPU glitches fixed (the GPU read stale data from CPU caches; fixed in the shell and kernel #12), slow deep sound fixed (audio DSP clock floor), USB connection kept (kernel #11).
+- In progress: NFC intercom key (card emulation), optional storage encryption (prototype only), Miracast to TVs.
 - No ads, no app store, no accounts.
 
 Site: https://o2rca.xyz/
