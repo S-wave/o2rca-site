@@ -23,7 +23,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261222" />
+<link rel="stylesheet" href="styles.css?v=20261222e" />
 </head>
 <body>
 
@@ -38,6 +38,7 @@
       <a href="#face">Phone</a>
       <a href="#calls">Calls</a>
       <a href="#tools">Tools</a>
+      <a href="#flipper">Flipper</a>
       <a href="#files">Files</a>
       <a href="#terminal">Terminal</a>
       <a href="#desktop">Desktop</a>
@@ -334,8 +335,29 @@
     </div>
   </section>
 
+  <!-- ============ FLIPPER ============ -->
+  <section class="section section-alt" id="flipper">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">Flipper Zero</p>
+        <h2>A Flipper Zero, inside the phone.</h2>
+        <p class="quip">He looks really cute. We're big fans. So we gave him a home.</p>
+        <p class="lead">The Flipper Zero tile runs Flipper's own firmware in an emulator on the phone, and connects it to the phone's real hardware.</p>
+      </div>
+      <div class="flip-shot">
+        <div class="screen landscape"><img src="shots/flipper.webp" alt="The Flipper Zero tile: an emulated Flipper Zero running its firmware, with its screen and buttons on the phone" loading="lazy" width="1480" height="720" /></div>
+      </div>
+      <ul class="desk-points">
+        <li><h3>USB</h3><p>Plugged into a computer, the phone shows up as a Flipper Zero, so Flipper's own desktop tools can talk to it.</p></li>
+        <li><h3>Bluetooth</h3><p>The emulated Flipper's Bluetooth LE goes out through the phone's own radio. Works today.</p></li>
+        <li><h3>NFC</h3><p>Meant to use the phone's own NFC chip. Not yet: that needs the NFC driver, which is still in progress.</p></li>
+      </ul>
+      <p class="fine center">Flipper Zero is a trademark of Flipper Devices Inc. O²RCA is not affiliated with Flipper Devices.</p>
+    </div>
+  </section>
+
   <!-- ============ FILES / BOOT DRIVE / LINUX APPS ============ -->
-  <section class="section section-alt" id="files">
+  <section class="section" id="files">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Files and drives</p>
@@ -365,7 +387,7 @@
   </section>
 
   <!-- ============ TERMINAL ============ -->
-  <section class="section feature" id="terminal">
+  <section class="section section-alt feature" id="terminal">
     <div class="wrap feature-grid flip">
       <div class="feature-copy">
         <p class="eyebrow">Terminal</p>
@@ -385,7 +407,7 @@
   </section>
 
   <!-- ============ DESKTOP ============ -->
-  <section class="section section-alt desktop" id="desktop">
+  <section class="section desktop" id="desktop">
     <div class="wrap">
       <div class="section-head center">
         <p class="eyebrow">Desktop</p>
@@ -416,7 +438,7 @@
   </section>
 
   <!-- ============ UNDER THE HOOD ============ -->
-  <section class="section" id="system">
+  <section class="section section-alt" id="system">
     <div class="wrap narrow">
       <p class="eyebrow">Under the hood</p>
       <h2>A whole OS, not an app.</h2>
@@ -427,7 +449,7 @@
   </section>
 
   <!-- ============ STATUS ============ -->
-  <section class="section section-alt" id="status">
+  <section class="section" id="status">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Status</p>
@@ -446,6 +468,7 @@
             <li>Receiving texts in O²RCA's own Messages app</li>
             <li>File manager, text editor and file picker</li>
             <li>Linux apps on the phone, and recent apps</li>
+            <li>Flipper Zero tile: USB and Bluetooth</li>
             <li>Desktop in a browser over USB, and Miracast to a PC</li>
             <li>Sound, mobile data, Bluetooth and the Bluetooth lab</li>
           </ul>
