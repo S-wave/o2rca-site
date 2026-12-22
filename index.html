@@ -17,13 +17,13 @@
 <meta property="og:site_name" content="O²RCA" />
 <meta property="og:image:alt" content="O²RCA running on a Samsung Galaxy S9+" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"O²RCA","alternateName":["O2RCA","ORCA OS","O2RCA OS"],"url":"https://o2rca.xyz/","applicationCategory":"OperatingSystem","operatingSystem":"Linux","description":"A hand-written Linux phone OS with a Metro-style interface. On the outside it is a calm black-and-white phone; underneath it turns the phone's own Wi-Fi, Bluetooth, modem and USB into a pocket radio and security instrument. Runs on the Samsung Galaxy S9+ with a mainline kernel, with phone calls, its own Messages app, Wi-Fi monitor mode, client hunting, a Bluetooth lab, a file manager, Boot Drive, Linux apps, a full terminal and a KDE Plasma desktop mode that also casts to a browser or over Miracast.","image":"https://o2rca.xyz/shots/og.png","screenshot":["https://o2rca.xyz/shots/home.webp","https://o2rca.xyz/shots/apps.webp","https://o2rca.xyz/shots/panel.webp","https://o2rca.xyz/shots/messages.webp","https://o2rca.xyz/shots/files.webp","https://o2rca.xyz/shots/wifi.webp","https://o2rca.xyz/shots/desktop.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://discord.com/invite/KraFxSAY"]}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"O²RCA","alternateName":["O2RCA","ORCA OS","O2RCA OS"],"url":"https://o2rca.xyz/","applicationCategory":"OperatingSystem","operatingSystem":"Linux","description":"A hand-written Linux phone OS with a Metro-style interface. On the outside it is a calm black-and-white phone; underneath it turns the phone's own Wi-Fi, Bluetooth, modem and USB into a pocket radio and security instrument. Runs on the Samsung Galaxy S9+ with a mainline kernel, with phone calls, its own Messages app, a music player, an unofficial Yandex Music app, Galaxy Buds controls, Wi-Fi monitor mode, client hunting, a Bluetooth lab, a file manager, Boot Drive, Linux apps, a full terminal and a KDE Plasma desktop mode that also casts to a browser or over Miracast.","image":"https://o2rca.xyz/shots/og.png","screenshot":["https://o2rca.xyz/shots/home.webp","https://o2rca.xyz/shots/apps.webp","https://o2rca.xyz/shots/panel.webp","https://o2rca.xyz/shots/messages.webp","https://o2rca.xyz/shots/files.webp","https://o2rca.xyz/shots/wifi.webp","https://o2rca.xyz/shots/desktop.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://discord.com/invite/KraFxSAY"]}
 </script>
 <link rel="icon" type="image/svg+xml" href="icon.svg" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261223a" />
+<link rel="stylesheet" href="styles.css?v=20261223b" />
 </head>
 <body>
 
@@ -36,11 +36,11 @@
     <nav class="nav-links" aria-label="Sections">
       <a href="#new">New</a>
       <a href="#face">Phone</a>
+      <a href="#music">Music</a>
       <a href="#calls">Calls</a>
       <a href="#tools">Tools</a>
       <a href="#flipper">Flipper</a>
       <a href="#files">Files</a>
-      <a href="#terminal">Terminal</a>
       <a href="#desktop">Desktop</a>
       <a href="#status">Status</a>
     </nav>
@@ -69,13 +69,15 @@
           <a class="btn" href="#face">See it running</a>
           <a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Follow the build</a>
         </div>
-        <p class="hero-note">Every screenshot on this page is a real frame, captured from the phone's own display.</p>
+        <p class="hero-note">Every screenshot on this page was drawn by the phone itself. The music, Bluetooth and Buds screens show made-up songs and devices.</p>
       </div>
 
       <div class="hero-stage" aria-label="O²RCA on the Galaxy S9+">
         <div class="phone phone-hero" data-cycle>
           <img src="shots/apps.webp" alt="The O²RCA app list: black and white Metro tiles" width="720" height="1480" class="on" />
           <img src="shots/home.webp" alt="The O²RCA home screen: clock and date" width="720" height="1480" />
+          <img src="shots/player.webp" alt="The music player, coloured by a made-up album cover" width="720" height="1480" />
+          <img src="shots/buds.webp" alt="The Buds page: battery, noise control and equalizer" width="720" height="1480" />
           <img src="shots/terminal.webp" alt="The terminal running top" width="720" height="1480" />
           <img src="shots/lock.webp" alt="The O²RCA lock screen with a large clock" width="720" height="1480" />
                     <img src="shots/desktop-phone.webp" alt="KDE Plasma running on the phone screen" width="720" height="1480" />
@@ -122,11 +124,62 @@
   <section class="section section-alt" id="new">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Since the last update · 20 December</p>
+        <p class="eyebrow">Latest update · 23 December</p>
         <h2>What changed.</h2>
-        <p class="lead">Three days, a lot of work. Everything below runs on the S9+ today, unless it says otherwise.</p>
+        <p class="lead">The big one. Everything below runs on the S9+ today, unless it says otherwise.</p>
       </div>
 
+      <div class="changes">
+        <div class="change-group">
+          <h3>Music</h3>
+          <ul>
+            <li><b>A music player.</b> Colours from the album cover, controls on the lock screen and the start screen, playing in the background. <a class="more" href="#music">See it</a></li>
+            <li><b>Yandex Music.</b> A native, unofficial app with lyrics, My Wave, artist and album pages, and downloads. <a class="more" href="#yandex">See it</a></li>
+            <li><b>Letters for almost everything.</b> Backup fonts for names the main font can't write: Japanese, Korean, Georgian, Arabic, Hindi, Thai and more.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Bluetooth and sound</h3>
+          <ul>
+            <li><b>A Bluetooth page.</b> Pair and manage headphones, speakers, keyboards, mice and game pads.</li>
+            <li><b>A Buds tile.</b> Battery, noise control, equalizer and more for Galaxy Buds. <a class="more" href="#buds">See it</a></li>
+            <li><b>Headphone buttons.</b> Play, pause, next and previous on your headphones now reach the music.</li>
+            <li><b>One volume.</b> The slider follows whatever is playing, headphones or speaker.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Charging and screen</h3>
+          <ul>
+            <li><b>A new charging screen.</b> A hundred squares, one for each per cent, when the phone charges switched off. <a class="more" href="#charging">See it</a></li>
+            <li><b>Charges faster while off.</b> It used to stay at the lowest limit. It now follows the same limits as the running phone.</li>
+            <li><b>Brightness that reaches the top.</b> The old slider stopped at about 58% of the screen's real light. It now covers the whole range, in even steps.</li>
+            <li><b>Auto-brightness.</b> In O²RCA the screen follows the room, and remembers when you want it brighter or darker.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>The shell</h3>
+          <ul>
+            <li><b>Cleaner swipes.</b> One swipe turns one page, and tiles slide off the edge of the screen instead of getting squeezed against it.</li>
+            <li><b>Lists that glide.</b> Longer momentum in every list, lyrics included.</li>
+            <li><b>Only new texts.</b> Notifications no longer bring back old unread messages, and what you clear stays cleared.</li>
+            <li><b>A quieter lock.</b> The screen fades straight to black, and the tap that unlocks no longer presses what's underneath.</li>
+          </ul>
+        </div>
+
+        <div class="change-group wip">
+          <h3>In progress</h3>
+          <ul>
+            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
+            <li><b>Optional storage encryption.</b> Planned and prototyped on a PC. Nothing on the phone yet.</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="earlier">
+        <summary>Earlier: 20 to 22 December</summary>
       <div class="changes">
         <div class="change-group">
           <h3>Messages and calls</h3>
@@ -140,7 +193,6 @@
         <div class="change-group">
           <h3>The shell</h3>
           <ul>
-            <li><b>A new charging screen.</b> A hundred squares, one for each per cent, when the phone charges switched off. It charges faster there too. <a class="more" href="#charging">See it</a></li>
             <li><b>A status bar, always there.</b> Time, Bluetooth, Wi-Fi, signal and battery at the top of every screen.</li>
             <li><b>A pull-down panel.</b> Toggles for Wi-Fi, Bluetooth, mobile data, flashlight and rotation, brightness and volume, quick run, terminal, screenshot, lock, and your notifications. New, and still being tested.</li>
             <li><b>Recent apps.</b> Bixby shows what's open, with live previews.</li>
@@ -183,6 +235,7 @@
           </ul>
         </div>
       </div>
+      </details>
 
       <details class="earlier">
         <summary>Earlier: 18 to 20 December</summary>
@@ -281,6 +334,86 @@
         <div class="phone"><img src="shots/recents.webp" alt="Recent apps showing a live preview of the terminal" loading="lazy" width="720" height="1480" /></div>
         <figcaption><b>Recent apps</b>Bixby opens them, with live previews.</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <!-- ============ MUSIC ============ -->
+  <section class="section section-alt feature" id="music">
+    <div class="wrap feature-grid">
+      <div class="feature-copy">
+        <p class="eyebrow">Music · New</p>
+        <h2>The song sets the colours.</h2>
+        <p class="lead">O²RCA is black and white until something plays. Then the album cover fades into the background, and the player takes its colours from it.</p>
+        <ul class="ticks">
+          <li>Title, artist, album and cover come from the file's own tags</li>
+          <li>The lock screen becomes the cover, with the controls and the clock on it</li>
+          <li>The song stays on the start screen, above the apps and in the pull-down panel</li>
+          <li>Keeps playing in the background, and answers your headphones' buttons</li>
+          <li>Previous, next, shuffle, repeat, and a bar you can drag</li>
+        </ul>
+        <p class="fine">Songs, artists and covers in these pictures are made up.</p>
+      </div>
+      <div class="feature-shots duo">
+        <div class="phone"><img src="shots/player.webp" alt="The music player: a made-up song, its cover fading into the background, a waveform and square buttons" loading="lazy" width="720" height="1480" /></div>
+        <div class="phone"><img src="shots/music-lock.webp" alt="The lock screen while music plays: the cover, the controls and the clock" loading="lazy" width="720" height="1480" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ YANDEX MUSIC ============ -->
+  <section class="section" id="yandex">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Yandex Music · New</p>
+        <h2>Streaming, in Metro.</h2>
+        <p class="lead">A native Yandex Music app, drawn by the same shell as everything else. No browser and no Android underneath.</p>
+      </div>
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-lyrics.webp" alt="Lyrics filling in as the song plays" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Lyrics that sing along</b>The line fills as it is sung. Flick to look ahead, tap a line to jump to it.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-home.webp" alt="The Yandex Music start page: My Wave, liked songs, downloads, playlists and the chart" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Your music</b>My Wave, likes, playlists, the chart and search.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-artist.webp" alt="An artist page with popular songs, albums and similar artists" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Artists and albums</b>Tap the song title for its album, or the name for the artist: popular songs, albums, singles and similar artists.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-wave.webp" alt="My Wave playing, with like and not for me buttons" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>My Wave</b>Songs picked for you, without end. Like one, or say it is not for you.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-downloads.webp" alt="The downloads page" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Downloads</b>Keep songs, albums and playlists on the phone and play them without a connection.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">An unofficial app: not made or endorsed by Yandex, and it can break if they change something. You sign in on Yandex's own page with your own account, so the phone never sees your password. Full songs and downloads need Yandex Plus.</p>
+    </div>
+  </section>
+
+  <!-- ============ BLUETOOTH + BUDS ============ -->
+  <section class="section section-alt feature" id="buds">
+    <div class="wrap feature-grid flip">
+      <div class="feature-copy">
+        <p class="eyebrow">Bluetooth and Galaxy Buds · New</p>
+        <h2>It knows your Buds.</h2>
+        <p class="lead">Connect Galaxy Buds and a Buds tile appears, with line drawings that match the model.</p>
+        <ul class="ticks">
+          <li>Battery for each bud and the case, and whether they're in your ears</li>
+          <li>Noise cancelling, ambient sound, equalizer, balance and game mode</li>
+          <li>Touch controls, call options, a fit test, and a beep to find them</li>
+          <li>An ordinary Bluetooth page too: headphones, speakers, keyboards, mice and game pads</li>
+          <li>Sound moves to the headphones when they connect, with one volume slider for whatever is playing</li>
+        </ul>
+        <p class="fine">Tested with Galaxy Buds2 Pro. Other Buds are drawn too, but we haven't tried them yet, nor keyboards, mice and game pads. Not made or endorsed by Samsung. Device names here are made up.</p>
+      </div>
+      <div class="feature-shots duo">
+        <div class="phone"><img src="shots/buds.webp" alt="The Buds page: line drawings of both buds and the case with their battery, noise control and equalizer" loading="lazy" width="720" height="1480" /></div>
+        <div class="phone"><img src="shots/bt-page.webp" alt="The Bluetooth page: my devices and devices nearby, with made-up names" loading="lazy" width="720" height="1480" /></div>
+      </div>
     </div>
   </section>
 
@@ -497,6 +630,9 @@
             <li>Receiving texts in O²RCA's own Messages app</li>
             <li>File manager, text editor and file picker</li>
             <li>Linux apps on the phone, and recent apps</li>
+            <li>Music player, and an unofficial Yandex Music app</li>
+            <li>Bluetooth page, and Galaxy Buds controls <em>(tested with Buds2 Pro)</em></li>
+            <li>Auto-brightness</li>
             <li>Its own charging screen when switched off</li>
             <li>Flipper Zero tile: USB and Bluetooth</li>
             <li>Desktop in a browser over USB, and Miracast to a PC</li>
@@ -553,6 +689,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261223a"></script>
+<script src="app.js?v=20261223b"></script>
 </body>
 </html>

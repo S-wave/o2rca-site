@@ -233,6 +233,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .charge-shot { margin: 0; }
 .charge-shot figcaption { margin: 22px auto 0; max-width: 300px; text-align: center; color: var(--ink-3); font-size: 14px; }
 .ticks + .fine { margin-top: 18px; }
+.tool-rail + .fine { max-width: 760px; margin-top: 12px; }
 .more { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
 /* facts strip */
