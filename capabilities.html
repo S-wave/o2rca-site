@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#050505" />
+<title>Capabilities · O²RCA</title>
+<meta name="description" content="Everything O²RCA can do on the Galaxy S9+: what works, what is being tested, and what is not there yet." />
+<meta property="og:title" content="Capabilities · O²RCA" />
+<meta property="og:description" content="Everything O²RCA can do on the Galaxy S9+: what works, what is being tested, and what is not there yet." />
+<meta property="og:image" content="https://o2rca.xyz/shots/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://o2rca.xyz/capabilities.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://o2rca.xyz/capabilities.html" />
+<meta property="og:site_name" content="O²RCA" />
+<meta property="og:image:alt" content="O²RCA running on a Samsung Galaxy S9+" />
+<link rel="icon" type="image/svg+xml" href="icon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
+<link rel="stylesheet" href="styles.css?v=20261223c" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg" alt="" width="26" height="28" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <nav class="nav-links" aria-label="Pages">
+      <a href="capabilities.html" aria-current="page">Capabilities</a>
+      <a href="phone.html">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="news.html">New</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a class="btn btn-sm" href="mailto:support@o2rca.xyz">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Capabilities</p>
+      <h1>What it can do.</h1>
+      <p class="lead">Everything O²RCA does on the Galaxy S9+, and how far along each part is.</p>
+      <nav class="jump" aria-label="On this page">
+        <a href="#phone">Phone</a>
+        <a href="#screen-and-shell">Screen and shell</a>
+        <a href="#music-and-bluetooth">Music and Bluetooth</a>
+        <a href="#radios">Radios</a>
+        <a href="#files-and-linux">Files and Linux</a>
+        <a href="#desktop">Desktop</a>
+      </nav>
+      <ul class="legend" aria-label="What the marks mean">
+        <li class="is-on"><b>Works</b> in use on our S9+</li>
+        <li class="is-test"><b>Being tested</b> it's there, but not proven</li>
+        <li class="is-no"><b>Not yet</b> planned or started</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt cap-section" id="phone">
+    <div class="wrap cap-grid">
+      <h2>Phone</h2>
+      <ul class="caps">
+        <li><h3><a href="phone.html#calls">Calls</a></h3><p>Over the S9+'s own Samsung modem: slide to answer, hold, mute and speaker.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#calls">Receiving texts</a></h3><p>In O²RCA's own Messages app, Armenian and Cyrillic included.</p><span class="state is-on">Works</span></li>
+        <li><h3>Sending texts</h3><p>From the same app.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Mobile data</h3><p>Through the same modem.</p><span class="state is-on">Works</span></li>
+        <li><h3>Modem after a call</h3><p>It can go quiet. O²RCA notices and restarts it, but texts can stop until the phone restarts.</p><span class="state is-bad">Known problem</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cap-section" id="screen-and-shell">
+    <div class="wrap cap-grid">
+      <h2>Screen and shell</h2>
+      <ul class="caps">
+        <li><h3><a href="phone.html#home">Metro home screen</a></h3><p>Live tiles, folders, a full app list, and tiles you can move.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#home">Status bar and recent apps</a></h3><p>A bar on every screen. Bixby shows what's open, with live previews.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#home">Pull-down panel</a></h3><p>Toggles, brightness, volume, quick actions and notifications.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Lock screen</h3><p>Clock, date, battery and a passcode. It becomes the album cover while music plays.</p><span class="state is-on">Works</span></li>
+        <li><h3>Auto-brightness</h3><p>Follows the room and remembers your corrections. In O²RCA, not in the desktop.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#charging">Charging while off</a></h3><p>Its own screen, one square for each per cent.</p><span class="state is-on">Works</span></li>
+        <li><h3>9 V fast charging</h3><p>It charges at 5 V today.</p><span class="state is-no">Not yet</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt cap-section" id="music-and-bluetooth">
+    <div class="wrap cap-grid">
+      <h2>Music and Bluetooth</h2>
+      <ul class="caps">
+        <li><h3><a href="phone.html#music">Music player</a></h3><p>Covers and titles from the file's tags, playing in the background, with controls on the lock and start screens.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#music">Yandex Music</a></h3><p>An unofficial native app: lyrics, My Wave, search, artist and album pages, downloads. Full songs need Yandex Plus.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#music">Bluetooth headphones</a></h3><p>Sound moves to them when they connect, with one volume slider.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#music">Galaxy Buds controls</a></h3><p>Battery, noise control, equalizer, touch and call options, find my buds. Tested with Buds2 Pro only.</p><span class="state is-on">Works</span></li>
+        <li><h3>Headphone buttons</h3><p>Play, pause, next and previous.</p><span class="state is-test">Being tested</span></li>
+        <li><h3><a href="phone.html#music">Bluetooth keyboards, mice and game pads</a></h3><p>The page can pair them. We haven't tried real ones yet.</p><span class="state is-test">Being tested</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cap-section" id="radios">
+    <div class="wrap cap-grid">
+      <h2>Radios</h2>
+      <ul class="caps">
+        <li><h3><a href="tools.html#tools">Wi-Fi lab</a></h3><p>Every network in range, by signal, with CSV export.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="tools.html#tools">Monitor mode</a></h3><p>2.4 and 5 GHz, on the phone's own Wi-Fi chip. No dongle.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="tools.html#tools">Find a device</a></h3><p>Networks, then the devices on them, then walk towards one with a live meter and sound.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="tools.html#tools">Bluetooth lab</a></h3><p>BLE scanning with signal strength and CSV export.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="tools.html#flipper">Flipper Zero tile</a></h3><p>Flipper's own firmware in an emulator, connected to the phone's USB and Bluetooth.</p><span class="state is-on">Works</span></li>
+        <li><h3>NFC</h3><p>The driver for the phone's NFC chip is outlined. The intercom key and the Flipper tile's NFC wait for it.</p><span class="state is-no">Not yet</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt cap-section" id="files-and-linux">
+    <div class="wrap cap-grid">
+      <h2>Files and Linux</h2>
+      <ul class="caps">
+        <li><h3><a href="phone.html#files">File manager</a></h3><p>Create, move, trash, edit text, and open photos, music and video, decoded in hardware.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#files">Linux apps</a></h3><p>Installed Linux apps, each fitted to the phone's screen.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="tools.html#terminal">Terminal</a></h3><p>xterm-compatible: nano, vim, htop and ssh work.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#files">Boot Drive</a></h3><p>The phone as a bootable USB drive for an ISO. We haven't booted a computer from this page yet.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Storage encryption</h3><p>Optional. Prototyped on a PC, nothing on the phone yet.</p><span class="state is-no">Not yet</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cap-section" id="desktop">
+    <div class="wrap cap-grid">
+      <h2>Desktop</h2>
+      <ul class="caps">
+        <li><h3><a href="desktop.html">KDE Plasma</a></h3><p>On a monitor over USB-C, or on the phone's own screen.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="desktop.html">Trackpad and keyboard</a></h3><p>The phone becomes both for the big screen.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="desktop.html">Desktop in a browser</a></h3><p>Over the USB cable: 1080p, 60 fps, keyboard and mouse.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="desktop.html">Wireless to a PC</a></h3><p>Miracast to a computer running O²RCA's receiver.</p><span class="state is-on">Works</span></li>
+        <li><h3>Wireless to a TV</h3><p>Miracast to TVs doesn't connect yet.</p><span class="state is-no">Not yet</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt cap-section" id="limits">
+    <div class="wrap cap-grid">
+      <h2>What it can't do</h2>
+      <div class="cap-text">
+        <p>Software can't add hardware. The S9+ has no Sub-GHz radio, no 125 kHz RFID, no infrared and no GPIO pins, so O²RCA doesn't have them either.</p>
+        <p>It runs on one phone today, the Galaxy S9+. More devices are planned.</p>
+        <p>Radio features receive and observe. Use them on networks and devices you own or are authorised to test, and within your local laws.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="system">
+    <div class="wrap narrow">
+      <p class="eyebrow">Under the hood</p>
+      <h2>A whole OS, not an app.</h2>
+      <p class="lead">O²RCA replaces the phone's stock software. Power on, and its own interface comes up, written in C and drawn with OpenGL ES straight to the display.</p>
+      <p>Underneath sits a mainline Linux base with the open Panfrost GPU driver. O²RCA talks to the hardware through the same services a desktop uses: DRM for the display, PipeWire for sound, oFono for the modem. That is what lets a full desktop share the phone with the O²RCA interface.</p>
+      <p>The hard parts are done by hand: a monitor-mode patch for the phone's Wi-Fi driver, a watchdog that wakes a stalled panel, a hardware combo that always restarts the shell, a kernel fix that stops the GPU reading stale data out of the CPU's caches.</p>
+    </div>
+  </section>
+
+  <section class="section next">
+    <div class="wrap">
+      <a class="next-link" href="phone.html"><span class="eyebrow">Next page</span><b>Phone</b><span>The home screen, calls, music and files.</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg" alt="" width="22" height="24" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <p>A hand-written OS for the phone in your pocket.</p>
+    <nav class="footer-links" aria-label="Pages and contact">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="phone.html">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="news.html">What's new</a>
+      <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a href="mailto:support@o2rca.xyz">support@o2rca.xyz</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js?v=20261223c"></script>
+</body>
+</html>

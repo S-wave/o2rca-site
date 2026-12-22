@@ -19,4 +19,5 @@
 - No ads, no app store, no accounts.
 
 Site: https://o2rca.xyz/
+Pages: https://o2rca.xyz/capabilities.html, https://o2rca.xyz/phone.html, https://o2rca.xyz/tools.html, https://o2rca.xyz/desktop.html, https://o2rca.xyz/news.html
 Community: https://discord.com/invite/KraFxSAY

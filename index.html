@@ -23,26 +23,22 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261223b" />
+<link rel="stylesheet" href="styles.css?v=20261223c" />
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#top" aria-label="O²RCA home">
+    <a class="brand" href="./" aria-label="O²RCA home">
       <img class="mark" src="logo.svg" alt="" width="26" height="28" />
       <span class="wordmark">O<sup>2</sup>RCA</span>
     </a>
-    <nav class="nav-links" aria-label="Sections">
-      <a href="#new">New</a>
-      <a href="#face">Phone</a>
-      <a href="#music">Music</a>
-      <a href="#calls">Calls</a>
-      <a href="#tools">Tools</a>
-      <a href="#flipper">Flipper</a>
-      <a href="#files">Files</a>
-      <a href="#desktop">Desktop</a>
-      <a href="#status">Status</a>
+    <nav class="nav-links" aria-label="Pages">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="phone.html">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="news.html">New</a>
     </nav>
     <div class="nav-actions">
       <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
@@ -53,7 +49,6 @@
 
 <main id="top">
 
-  <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
@@ -66,10 +61,10 @@
           put to work as a pocket instrument.
         </p>
         <div class="hero-cta">
-          <a class="btn" href="#face">See it running</a>
+          <a class="btn" href="capabilities.html">See what it can do</a>
           <a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Follow the build</a>
         </div>
-        <p class="hero-note">Every screenshot on this page was drawn by the phone itself. The music, Bluetooth and Buds screens show made-up songs and devices.</p>
+        <p class="hero-note">Every screenshot on this site was drawn by the phone itself. The music, Bluetooth and Buds screens show made-up songs and devices.</p>
       </div>
 
       <div class="hero-stage" aria-label="O²RCA on the Galaxy S9+">
@@ -80,7 +75,7 @@
           <img src="shots/buds.webp" alt="The Buds page: battery, noise control and equalizer" width="720" height="1480" />
           <img src="shots/terminal.webp" alt="The terminal running top" width="720" height="1480" />
           <img src="shots/lock.webp" alt="The O²RCA lock screen with a large clock" width="720" height="1480" />
-                    <img src="shots/desktop-phone.webp" alt="KDE Plasma running on the phone screen" width="720" height="1480" />
+          <img src="shots/desktop-phone.webp" alt="KDE Plasma running on the phone screen" width="720" height="1480" />
         </div>
       </div>
     </div>
@@ -95,7 +90,37 @@
     </div>
   </section>
 
-  <!-- ============ IDENTITY ============ -->
+  <section class="section section-alt" id="explore">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Look inside</p>
+        <h2>What's inside.</h2>
+      </div>
+      <div class="doors">
+        <a class="door wide" href="capabilities.html">
+          <span class="door-pic"><img src="shots/panel.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 12%" /></span>
+          <span class="door-text"><b>Capabilities</b>Everything it can do, and what isn't ready yet.</span>
+        </a>
+        <a class="door" href="phone.html">
+          <span class="door-pic"><img src="shots/dialer.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 62%" /></span>
+          <span class="door-text"><b>Phone</b>Home, calls, messages, music and files.</span>
+        </a>
+        <a class="door" href="tools.html">
+          <span class="door-pic"><img src="shots/wifitools.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 0%" /></span>
+          <span class="door-text"><b>Tools</b>Wi-Fi, Bluetooth, Flipper Zero and a terminal.</span>
+        </a>
+        <a class="door" href="desktop.html">
+          <span class="door-pic"><img src="shots/desktop.webp" alt="" loading="lazy" width="1600" height="778" style="object-position: 50% 0%" /></span>
+          <span class="door-text"><b>Desktop</b>A full Linux desktop from the same phone.</span>
+        </a>
+        <a class="door" href="news.html">
+          <span class="door-pic"><img src="shots/ym-lyrics.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 34%" /></span>
+          <span class="door-text"><b>What's new</b>Latest changes, 23 December.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section disguise" id="face">
     <div class="wrap">
       <div class="section-head center">
@@ -120,547 +145,7 @@
     </div>
   </section>
 
-  <!-- ============ WHAT'S NEW ============ -->
-  <section class="section section-alt" id="new">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Latest update · 23 December</p>
-        <h2>What changed.</h2>
-        <p class="lead">The big one. Everything below runs on the S9+ today, unless it says otherwise.</p>
-      </div>
-
-      <div class="changes">
-        <div class="change-group">
-          <h3>Music</h3>
-          <ul>
-            <li><b>A music player.</b> Colours from the album cover, controls on the lock screen and the start screen, playing in the background. <a class="more" href="#music">See it</a></li>
-            <li><b>Yandex Music.</b> A native, unofficial app with lyrics, My Wave, artist and album pages, and downloads. <a class="more" href="#yandex">See it</a></li>
-            <li><b>Letters for almost everything.</b> Backup fonts for names the main font can't write: Japanese, Korean, Georgian, Arabic, Hindi, Thai and more.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Bluetooth and sound</h3>
-          <ul>
-            <li><b>A Bluetooth page.</b> Pair and manage headphones, speakers, keyboards, mice and game pads.</li>
-            <li><b>A Buds tile.</b> Battery, noise control, equalizer and more for Galaxy Buds. <a class="more" href="#buds">See it</a></li>
-            <li><b>Headphone buttons.</b> Play, pause, next and previous on your headphones now reach the music.</li>
-            <li><b>One volume.</b> The slider follows whatever is playing, headphones or speaker.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Charging and screen</h3>
-          <ul>
-            <li><b>A new charging screen.</b> A hundred squares, one for each per cent, when the phone charges switched off. <a class="more" href="#charging">See it</a></li>
-            <li><b>Charges faster while off.</b> It used to stay at the lowest limit. It now follows the same limits as the running phone.</li>
-            <li><b>Brightness that reaches the top.</b> The old slider stopped at about 58% of the screen's real light. It now covers the whole range, in even steps.</li>
-            <li><b>Auto-brightness.</b> In O²RCA the screen follows the room, and remembers when you want it brighter or darker.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>The shell</h3>
-          <ul>
-            <li><b>Cleaner swipes.</b> One swipe turns one page, and tiles slide off the edge of the screen instead of getting squeezed against it.</li>
-            <li><b>Lists that glide.</b> Longer momentum in every list, lyrics included.</li>
-            <li><b>Only new texts.</b> Notifications no longer bring back old unread messages, and what you clear stays cleared.</li>
-            <li><b>A quieter lock.</b> The screen fades straight to black, and the tap that unlocks no longer presses what's underneath.</li>
-          </ul>
-        </div>
-
-        <div class="change-group wip">
-          <h3>In progress</h3>
-          <ul>
-            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
-            <li><b>Optional storage encryption.</b> Planned and prototyped on a PC. Nothing on the phone yet.</li>
-          </ul>
-        </div>
-      </div>
-
-      <details class="earlier">
-        <summary>Earlier: 20 to 22 December</summary>
-      <div class="changes">
-        <div class="change-group">
-          <h3>Messages and calls</h3>
-          <ul>
-            <li><b>A Messages app.</b> O²RCA's own SMS app and live tile, over the phone's own modem. Texts arrive and display properly, Armenian and Cyrillic included. Sending is still being tested.</li>
-            <li><b>Better calls.</b> Hold works. The ringtone stops when the call ends, and a volume button silences it. Calls that connected without sound are fixed.</li>
-            <li><b>Known problem.</b> After a call, the modem can go quiet. O²RCA notices and restarts it, but texts can stop until the phone restarts. Not fixed yet.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>The shell</h3>
-          <ul>
-            <li><b>A status bar, always there.</b> Time, Bluetooth, Wi-Fi, signal and battery at the top of every screen.</li>
-            <li><b>A pull-down panel.</b> Toggles for Wi-Fi, Bluetooth, mobile data, flashlight and rotation, brightness and volume, quick run, terminal, screenshot, lock, and your notifications. New, and still being tested.</li>
-            <li><b>Recent apps.</b> Bixby shows what's open, with live previews.</li>
-            <li><b>Linux apps on the phone.</b> A tile that lists every installed Linux app and runs it fitted to the phone's screen.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Files and drives</h3>
-          <ul>
-            <li><b>A file manager.</b> Create files and folders, edit text, select and move, open photos, music and video, with hardware video decoding.</li>
-            <li><b>A file picker for everything.</b> Other pages and programs can ask for a file or folder through it.</li>
-            <li><b>Boot Drive.</b> The phone acts as a bootable USB drive for an ISO, and shows up on a computer as O²RCA. New: we have not booted a computer from it yet.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Desktop and casting</h3>
-          <ul>
-            <li><b>Desktop in a browser.</b> Plug the phone into a computer and the Plasma desktop opens in its browser, at 1080p and 60 fps, with keyboard and mouse.</li>
-            <li><b>Wireless desktop to a PC.</b> Miracast from the Desktop tile to a computer running O²RCA's receiver works. TVs don't connect yet.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Under the hood</h3>
-          <ul>
-            <li><b>Graphics glitches, found and fixed.</b> The GPU was reading stale data hidden in the CPU's caches. Fixed in the shell and in the kernel. A side effect: our GPU stress test went from 53 to 130 fps, with no overclock.</li>
-            <li><b>No more slow, deep sound.</b> The audio chip's clock could drop under a playing stream. It is now held high enough.</li>
-            <li><b>USB stays connected.</b> The phone no longer falls off the computer because of a stale USB-C role.</li>
-            <li><b>Bluetooth lab works.</b> BLE scanning on the phone's own chip, with signal strength and CSV export.</li>
-          </ul>
-        </div>
-
-        <div class="change-group wip">
-          <h3>In progress</h3>
-          <ul>
-            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
-            <li><b>Optional storage encryption.</b> Planned and prototyped on a PC. Nothing on the phone yet.</li>
-          </ul>
-        </div>
-      </div>
-      </details>
-
-      <details class="earlier">
-        <summary>Earlier: 18 to 20 December</summary>
-      <div class="changes">
-        <div class="change-group">
-          <h3>The shell</h3>
-          <ul>
-            <li><b>Home-screen folders.</b> Group tiles into folders, and hold a tile to pick it up and move it.</li>
-            <li><b>Metro motion everywhere.</b> A 3D turnstile between screens, rows that swing in one after another, buttons that tilt toward your finger, a keyboard that slides in. It lives in the GPU renderer, so every O²RCA screen gets it.</li>
-            <li><b>Smoother drawing.</b> Exactly one frame per screen refresh, with no double pacing.</li>
-            <li><b>A new terminal.</b> xterm-compatible, so nano, vim, htop and other full-screen programs work. 3000 lines of scrollback you can drag through, text size on A− / A+, a PASTE key, a bash login shell, and a clean restart when the shell exits.</li>
-            <li><b>Pop-ups that own the screen.</b> While a pop-up is open, nothing behind it reacts to touch.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Desktop mode</h3>
-          <ul>
-            <li><b>KDE Plasma replaces GNOME.</b> Lighter, and themed to match the shell: black and white, Metro squares, white accents, the O²RCA mark on the wallpaper.</li>
-            <li><b>A monitor asks first.</b> Plugging one in offers the desktop instead of jumping into it, and the phone becomes the trackpad.</li>
-            <li><b>The GPU holds its top clock.</b> While the desktop is open the GPU holds its top clock, and backs off by itself if it gets hot.</li>
-            <li><b>Security tools in the menu.</b> About 80 tools from BlackArch, the Arch Linux counterpart to Kali's toolset: nmap, Wireshark, aircrack-ng, Kismet, bettercap, hashcat and more, grouped in the desktop's app menu.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Phone</h3>
-          <ul>
-            <li><b>Phone calls.</b> Calls go through the S9+'s own Samsung modem, with voice routed through the phone's audio DSP. A new call screen handles incoming, dialing, active and held calls, with slide-to-answer, mute and speaker.</li>
-            <li><b>A phone app.</b> Dial, watch the line, and see the cell towers around you.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Radios</h3>
-          <ul>
-            <li><b>Monitor mode on the S9+'s own chip.</b> A patched brcmfmac driver and Samsung's own firmware put the built-in Wi-Fi in monitor mode. No dongle.</li>
-            <li><b>Client locator, ported.</b> Networks, then the devices on a network, then hunt one down by signal.</li>
-          </ul>
-        </div>
-
-        <div class="change-group">
-          <h3>Keeping it up</h3>
-          <ul>
-            <li><b>No more lost graphics memory.</b> Every shell restart used to leak about 50 MB. Fixed.</li>
-            <li><b>A guard for the black screen.</b> If the panel stalls after leaving the desktop, a watchdog wakes it.</li>
-            <li><b>Self-repair after GPU faults.</b> If the GPU drops the shell's textures, the shell rebuilds them on the next frame.</li>
-            <li><b>A combo that always works.</b> Volume up, volume down and Bixby together restart the shell, whatever state it is in.</li>
-            <li><b>Sound fixed.</b> UI sounds and audio come back reliably after a desktop session.</li>
-          </ul>
-        </div>
-
-        <div class="change-group wip">
-          <h3>In progress</h3>
-          <ul>
-            <li><b>Wireless desktop over Miracast.</b> Wi-Fi Direct and hardware 1080p H.264 encoding work. (Since then, casting to a PC works too.)</li>
-            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
-          </ul>
-        </div>
-      </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- ============ HOME + MOTION ============ -->
-  <section class="section feature" id="home">
-    <div class="wrap feature-grid">
-      <div class="feature-copy">
-        <p class="eyebrow">Home</p>
-        <h2>Metro, rebuilt in black and white.</h2>
-        <p class="lead">Live tiles, folders and a full app list, in a strict black-and-white grid.</p>
-        <ul class="ticks">
-          <li>Hold a tile to pick it up and move it</li>
-          <li>Folders that open in place, right on the grid</li>
-          <li>A 3D turnstile between screens, rows that swing in, buttons that tilt toward your finger</li>
-          <li>Rotates with the phone, keypads included</li>
-          <li>A status bar on every screen, and a panel that pulls down from it</li>
-          <li>Bixby shows recent apps, with live previews</li>
-        </ul>
-      </div>
-      <div class="feature-shots duo">
-        <div class="phone"><img src="shots/apps.webp" alt="The app list: Desktop, Linux apps, Messages, Marauder, Local AI and Terminal tiles" loading="lazy" width="720" height="1480" /></div>
-        <div class="phone"><img src="shots/folder.webp" alt="An open folder of tiles" loading="lazy" width="720" height="1480" /></div>
-      </div>
-    </div>
-    <div class="wrap trio">
-      <figure>
-        <div class="phone"><img src="shots/home.webp" alt="The start screen with the new status bar" loading="lazy" width="720" height="1480" /></div>
-        <figcaption><b>Status bar</b>On every screen.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><img src="shots/panel.webp" alt="The pull-down panel: toggles, sliders, actions; notifications pixelated" loading="lazy" width="720" height="1480" /></div>
-        <figcaption><b>Pull-down panel</b>Toggles, sliders, quick actions and notifications. Ours are pixelated.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><img src="shots/recents.webp" alt="Recent apps showing a live preview of the terminal" loading="lazy" width="720" height="1480" /></div>
-        <figcaption><b>Recent apps</b>Bixby opens them, with live previews.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ============ MUSIC ============ -->
-  <section class="section section-alt feature" id="music">
-    <div class="wrap feature-grid">
-      <div class="feature-copy">
-        <p class="eyebrow">Music · New</p>
-        <h2>The song sets the colours.</h2>
-        <p class="lead">O²RCA is black and white until something plays. Then the album cover fades into the background, and the player takes its colours from it.</p>
-        <ul class="ticks">
-          <li>Title, artist, album and cover come from the file's own tags</li>
-          <li>The lock screen becomes the cover, with the controls and the clock on it</li>
-          <li>The song stays on the start screen, above the apps and in the pull-down panel</li>
-          <li>Keeps playing in the background, and answers your headphones' buttons</li>
-          <li>Previous, next, shuffle, repeat, and a bar you can drag</li>
-        </ul>
-        <p class="fine">Songs, artists and covers in these pictures are made up.</p>
-      </div>
-      <div class="feature-shots duo">
-        <div class="phone"><img src="shots/player.webp" alt="The music player: a made-up song, its cover fading into the background, a waveform and square buttons" loading="lazy" width="720" height="1480" /></div>
-        <div class="phone"><img src="shots/music-lock.webp" alt="The lock screen while music plays: the cover, the controls and the clock" loading="lazy" width="720" height="1480" /></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ YANDEX MUSIC ============ -->
-  <section class="section" id="yandex">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Yandex Music · New</p>
-        <h2>Streaming, in Metro.</h2>
-        <p class="lead">A native Yandex Music app, drawn by the same shell as everything else. No browser and no Android underneath.</p>
-      </div>
-      <div class="tool-rail" data-rail>
-        <figure class="tool">
-          <div class="phone"><img src="shots/ym-lyrics.webp" alt="Lyrics filling in as the song plays" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Lyrics that sing along</b>The line fills as it is sung. Flick to look ahead, tap a line to jump to it.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/ym-home.webp" alt="The Yandex Music start page: My Wave, liked songs, downloads, playlists and the chart" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Your music</b>My Wave, likes, playlists, the chart and search.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/ym-artist.webp" alt="An artist page with popular songs, albums and similar artists" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Artists and albums</b>Tap the song title for its album, or the name for the artist: popular songs, albums, singles and similar artists.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/ym-wave.webp" alt="My Wave playing, with like and not for me buttons" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>My Wave</b>Songs picked for you, without end. Like one, or say it is not for you.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/ym-downloads.webp" alt="The downloads page" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Downloads</b>Keep songs, albums and playlists on the phone and play them without a connection.</figcaption>
-        </figure>
-      </div>
-      <p class="fine">An unofficial app: not made or endorsed by Yandex, and it can break if they change something. You sign in on Yandex's own page with your own account, so the phone never sees your password. Full songs and downloads need Yandex Plus.</p>
-    </div>
-  </section>
-
-  <!-- ============ BLUETOOTH + BUDS ============ -->
-  <section class="section section-alt feature" id="buds">
-    <div class="wrap feature-grid flip">
-      <div class="feature-copy">
-        <p class="eyebrow">Bluetooth and Galaxy Buds · New</p>
-        <h2>It knows your Buds.</h2>
-        <p class="lead">Connect Galaxy Buds and a Buds tile appears, with line drawings that match the model.</p>
-        <ul class="ticks">
-          <li>Battery for each bud and the case, and whether they're in your ears</li>
-          <li>Noise cancelling, ambient sound, equalizer, balance and game mode</li>
-          <li>Touch controls, call options, a fit test, and a beep to find them</li>
-          <li>An ordinary Bluetooth page too: headphones, speakers, keyboards, mice and game pads</li>
-          <li>Sound moves to the headphones when they connect, with one volume slider for whatever is playing</li>
-        </ul>
-        <p class="fine">Tested with Galaxy Buds2 Pro. Other Buds are drawn too, but we haven't tried them yet, nor keyboards, mice and game pads. Not made or endorsed by Samsung. Device names here are made up.</p>
-      </div>
-      <div class="feature-shots duo">
-        <div class="phone"><img src="shots/buds.webp" alt="The Buds page: line drawings of both buds and the case with their battery, noise control and equalizer" loading="lazy" width="720" height="1480" /></div>
-        <div class="phone"><img src="shots/bt-page.webp" alt="The Bluetooth page: my devices and devices nearby, with made-up names" loading="lazy" width="720" height="1480" /></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CHARGING ============ -->
-  <section class="section feature" id="charging">
-    <div class="wrap feature-grid flip">
-      <div class="feature-copy">
-        <p class="eyebrow">Charging · New</p>
-        <h2>Even switched off, it's O²RCA.</h2>
-        <p class="lead">Plug in a phone that's off, and a hundred squares show the battery. One square, one per cent.</p>
-        <ul class="ticks">
-          <li>The square being charged fills up as you watch, and a turn runs through the rest</li>
-          <li>It runs from the boot image, before the rest of the system starts</li>
-          <li>Faster charging while off: the old screen stayed at the driver's 500 mA, this one uses the same limits as the running phone</li>
-          <li>Hold the power button to start the phone, or unplug it and it switches off again</li>
-          <li>A normal restart on the charger skips it</li>
-        </ul>
-        <p class="fine">It charges at 5 V. Samsung's 9 V fast charging isn't supported yet, and the phone slows down by itself when it gets warm.</p>
-      </div>
-      <figure class="charge-shot">
-        <div class="phone"><video data-charge muted loop playsinline preload="none" poster="shots/charging.webp" width="720" height="1480" aria-label="The charging screen: a large 63 %, the word charging, and a grid of a hundred squares, 63 of them white"><source src="shots/charging.webm" type="video/webm" /><source src="shots/charging.mp4" type="video/mp4" /></video></div>
-        <figcaption>Drawn by the phone's own charging program, run on a PC with sample numbers.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ============ CALLS ============ -->
-  <section class="section section-alt feature" id="calls">
-    <div class="wrap feature-grid flip">
-      <div class="feature-copy">
-        <p class="eyebrow">Calls and messages</p>
-        <h2>It is still a phone.</h2>
-        <p class="lead">Calls and texts over the S9+'s own Samsung modem, handled by O²RCA itself.</p>
-        <ul class="ticks">
-          <li>Samsung's modem driver and boot daemon bring up the radio</li>
-          <li>Voice runs through the phone's own audio DSP</li>
-          <li>A Metro call screen: slide to answer, mute, speaker, hold</li>
-          <li>Messages: O²RCA's own SMS app, with Armenian and Cyrillic text</li>
-        </ul>
-        <p class="fine">Not perfect yet: after a call the modem can go quiet and restart, and texts can stop until the phone restarts.</p>
-      </div>
-      <div class="feature-shots duo">
-        <div class="phone"><img src="shots/dialer.webp" alt="The phone app's dialer keypad" loading="lazy" width="720" height="1480" /></div>
-        <div class="phone"><img src="shots/messages.webp" alt="The Messages app; conversations pixelated" loading="lazy" width="720" height="1480" /></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ TOOLS ============ -->
-  <section class="section" id="tools">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Tools</p>
-        <h2>The radios you already carry.</h2>
-        <p class="lead">Where the phone's own chip can do the job, O²RCA makes it do the job, down to patched drivers and the vendor's own firmware. No dongle for hardware the phone already has.</p>
-      </div>
-
-      <div class="tool-rail" data-rail>
-        <figure class="tool">
-          <div class="phone"><img src="shots/wifi.webp" alt="Wi-Fi lab after a survey: 15 networks found, names pixelated" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Wi-Fi lab</b>Survey every network in range, sort by signal, watch it change, export to CSV. Network names are pixelated here; they're the neighbours'.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/wifitools.webp" alt="Wi-Fi tools: scan, select, locate" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Find the signal</b>Scan, pick one, and walk towards it. Networks first, then the devices on them, then hunt one down with a live meter and sound.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/bluetooth.webp" alt="Bluetooth lab after a BLE scan: 19 devices, addresses pixelated" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Bluetooth lab</b>BLE scanning on the phone's own chip: every device in range, its signal, and a CSV export. Addresses pixelated.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/folder.webp" alt="A folder holding terminal, Marauder, files, NFC, GPU lab and settings" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>And the rest</b>Marauder, NFC, a Flipper tile, USB serial, a recorder, a keychain and an expansion port for radios a phone doesn't have.</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FLIPPER ============ -->
-  <section class="section section-alt" id="flipper">
-    <div class="wrap">
-      <div class="section-head center">
-        <p class="eyebrow">Flipper Zero</p>
-        <h2>A Flipper Zero, inside the phone.</h2>
-        <p class="quip">He looks really cute. We're big fans. So we gave him a home.</p>
-        <p class="lead">The Flipper Zero tile runs Flipper's own firmware in an emulator on the phone, and connects it to the phone's real hardware.</p>
-      </div>
-      <div class="flip-shot">
-        <div class="phone landscape"><img src="shots/flipper.webp" alt="The Flipper Zero tile: an emulated Flipper Zero running its firmware, with its screen and buttons on the phone" loading="lazy" width="1480" height="720" /></div>
-      </div>
-      <ul class="desk-points">
-        <li><h3>USB</h3><p>Plugged into a computer, the phone shows up as a Flipper Zero, so Flipper's own desktop tools can talk to it.</p></li>
-        <li><h3>Bluetooth</h3><p>The emulated Flipper's Bluetooth LE goes out through the phone's own radio. Works today.</p></li>
-        <li><h3>NFC</h3><p>Meant to use the phone's own NFC chip. Not yet: that needs the NFC driver, which is still in progress.</p></li>
-      </ul>
-      <div class="flip-limits">
-        <h3>What it can't do. Yet.</h3>
-        <p>An emulator doesn't create hardware the phone doesn't have. There is no Sub-GHz radio (CC1101), no 125 kHz RFID, no infrared and no GPIO pins in an S9+, so the emulated Flipper can't use them either.</p>
-        <p>We're wiring it to every piece of hardware the phone does have: Bluetooth today, NFC next, maybe more later. The rest isn't possible yet. <b>Yet.</b></p>
-      </div>
-      <p class="fine center">Flipper Zero is a trademark of Flipper Devices Inc. O²RCA is not affiliated with Flipper Devices.</p>
-    </div>
-  </section>
-
-  <!-- ============ FILES / BOOT DRIVE / LINUX APPS ============ -->
-  <section class="section" id="files">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Files and drives</p>
-        <h2>Your files, your drive, your apps.</h2>
-        <p class="lead">A file manager, a phone that can act as a boot drive, and every installed Linux app one tile away.</p>
-      </div>
-      <div class="tool-rail" data-rail>
-        <figure class="tool">
-          <div class="phone"><img src="shots/files.webp" alt="The file manager in a folder of test media" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Files</b>Browse, create, move and trash. Photos, music and video open right here, video decoded in hardware.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/files-menu.webp" alt="The file manager's actions: new file, new folder, select all, trash" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Edit and create</b>New files and folders, a text editor, and a file picker any page or program can use.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/bootdrive.webp" alt="Boot Drive: an ISO image ready to serve as a USB stick" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Boot Drive</b>Pick an ISO and the phone becomes a bootable USB drive called O²RCA, as a stick or a CD/DVD drive. New, not yet tried on a computer from this page.</figcaption>
-        </figure>
-        <figure class="tool">
-          <div class="phone"><img src="shots/linux-apps.webp" alt="The Linux apps list: 87 apps" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>Linux apps</b>87 Linux apps installed here, each fitted to the phone's screen. Bixby switches between them.</figcaption>
-        </figure>
-      </div>
-      <p class="fine rail-hint">Swipe or scroll sideways for more.</p>
-    </div>
-  </section>
-
-  <!-- ============ TERMINAL ============ -->
-  <section class="section section-alt feature" id="terminal">
-    <div class="wrap feature-grid flip">
-      <div class="feature-copy">
-        <p class="eyebrow">Terminal</p>
-        <h2>A full terminal, on the phone.</h2>
-        <p class="lead">xterm-compatible, so full-screen programs work: nano, vim, htop, ssh.</p>
-        <ul class="ticks">
-          <li>3000 lines of scrollback, dragged with a finger</li>
-          <li>Text size on A− / A+, and a PASTE key</li>
-          <li>A bash login shell, restarted cleanly when it exits</li>
-          <li>Plug in a USB keyboard and keep typing</li>
-        </ul>
-      </div>
-      <div class="feature-shots">
-        <div class="phone"><img src="shots/terminal.webp" alt="The O²RCA terminal running top, with the on-screen keyboard" loading="lazy" width="720" height="1480" /></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ DESKTOP ============ -->
-  <section class="section desktop" id="desktop">
-    <div class="wrap">
-      <div class="section-head center">
-        <p class="eyebrow">Desktop</p>
-        <h2>Plug in a monitor. Get a computer.</h2>
-        <p class="lead">One tap on the Desktop tile starts a full KDE Plasma desktop, themed to match. It runs on an external monitor over USB-C, or on the phone's own screen.</p>
-      </div>
-      <div class="monitor">
-        <img src="shots/desktop.webp" alt="KDE Plasma from the phone: a terminal with the phone's specs and the file manager, over the O²RCA wallpaper" loading="lazy" width="1600" height="778" />
-      </div>
-      <div class="desk-gallery">
-        <figure>
-          <div class="phone"><img src="shots/desktop-phone.webp" alt="The same Plasma desktop on the phone's own screen, in portrait" loading="lazy" width="720" height="1480" /></div>
-          <figcaption><b>No monitor? No problem.</b>The same desktop runs on the phone's own screen, sized for a thumb.</figcaption>
-        </figure>
-        <figure>
-          <div class="screen"><img src="shots/desktop-clean.webp" alt="The O²RCA Plasma theme: black Metro squares and the O²RCA mark" loading="lazy" width="1600" height="778" /></div>
-          <figcaption><b>Themed to match.</b>Black and white, Metro squares, the O²RCA mark. Window borders, panel and lock screen all follow the shell.</figcaption>
-        </figure>
-      </div>
-      <ul class="desk-points">
-        <li><h3>Phone as trackpad</h3><p>The phone turns into a multi-touch trackpad and keyboard for the big screen.</p></li>
-        <li><h3>Same drivers, both sides</h3><p>Shell and desktop share DRM, PipeWire and the modem, so sound and radios work in both.</p></li>
-        <li><h3>Back in a press</h3><p>Leave the desktop and O²RCA is there again, with the desktop waiting in the background.</p></li>
-        <li><h3>In any browser</h3><p>Plug the phone into a computer and the desktop opens in its browser over the cable: 1080p, 60 fps, keyboard and mouse.</p></li>
-        <li><h3>Wireless to a PC</h3><p>Miracast from the Desktop tile to a computer running O²RCA's receiver. TVs don't connect yet.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ UNDER THE HOOD ============ -->
-  <section class="section section-alt" id="system">
-    <div class="wrap narrow">
-      <p class="eyebrow">Under the hood</p>
-      <h2>A whole OS, not an app.</h2>
-      <p class="lead">O²RCA replaces the phone's stock software. Power on, and its own interface comes up, written in C and drawn with OpenGL ES straight to the display.</p>
-      <p>Underneath sits a mainline Linux base with the open Panfrost GPU driver. O²RCA talks to the hardware through the same services a desktop uses: DRM for the display, PipeWire for sound, oFono for the modem. That is what lets a full desktop share the phone with the O²RCA interface.</p>
-      <p>The hard parts are done by hand: a monitor-mode patch for the phone's Wi-Fi driver, a watchdog that wakes a stalled panel, a hardware combo that always restarts the shell, a kernel fix that stops the GPU reading stale data out of the CPU's caches.</p>
-    </div>
-  </section>
-
-  <!-- ============ STATUS ============ -->
-  <section class="section" id="status">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Status</p>
-        <h2>Where it stands.</h2>
-      </div>
-      <div class="status-grid">
-        <div>
-          <h3>Working</h3>
-          <ul class="status-list">
-            <li>Boots straight into O²RCA</li>
-            <li>GPU-drawn Metro shell with folders and motion</li>
-            <li>Wi-Fi monitor mode and client hunt</li>
-            <li>xterm-compatible terminal</li>
-            <li>KDE Plasma desktop, on a monitor or the phone</li>
-            <li>Phone calls over Samsung's own modem</li>
-            <li>Receiving texts in O²RCA's own Messages app</li>
-            <li>File manager, text editor and file picker</li>
-            <li>Linux apps on the phone, and recent apps</li>
-            <li>Music player, and an unofficial Yandex Music app</li>
-            <li>Bluetooth page, and Galaxy Buds controls <em>(tested with Buds2 Pro)</em></li>
-            <li>Auto-brightness</li>
-            <li>Its own charging screen when switched off</li>
-            <li>Flipper Zero tile: USB and Bluetooth</li>
-            <li>Desktop in a browser over USB, and Miracast to a PC</li>
-            <li>Sound, mobile data, Bluetooth and the Bluetooth lab</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Next</h3>
-          <ul class="status-list">
-            <li>Sending texts <em>(being tested)</em></li>
-            <li>Pull-down panel <em>(being tested)</em></li>
-            <li>Boot Drive on a real computer <em>(being tested)</em></li>
-            <li>Keeping the modem awake after calls <em>(known problem)</em></li>
-            <li>Miracast to TVs</li>
-            <li>NFC intercom key on the phone's own chip <em>(in progress)</em></li>
-            <li>Optional storage encryption <em>(in progress)</em></li>
-            <li>More devices</li>
-          </ul>
-        </div>
-      </div>
-      <p class="fine">
-        Radio features receive and observe. Use them on networks and devices you own or are
-        authorised to test, and within your local laws.
-      </p>
-    </div>
-  </section>
-
-  <section class="section community">
+  <section class="section section-alt community">
     <div class="wrap community-inner">
       <div>
         <h2>Follow the build.</h2>
@@ -677,18 +162,23 @@
 
 <footer class="footer">
   <div class="wrap footer-inner">
-    <a class="brand" href="#top" aria-label="O²RCA home">
+    <a class="brand" href="./" aria-label="O²RCA home">
       <img class="mark" src="logo.svg" alt="" width="22" height="24" />
       <span class="wordmark">O<sup>2</sup>RCA</span>
     </a>
     <p>A hand-written OS for the phone in your pocket.</p>
-    <nav class="footer-links" aria-label="Contact">
+    <nav class="footer-links" aria-label="Pages and contact">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="phone.html">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="news.html">What's new</a>
       <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
       <a href="mailto:support@o2rca.xyz">support@o2rca.xyz</a>
     </nav>
   </div>
 </footer>
 
-<script src="app.js?v=20261223b"></script>
+<script src="app.js?v=20261223c"></script>
 </body>
 </html>

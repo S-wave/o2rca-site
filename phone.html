@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#050505" />
+<title>The phone · O²RCA</title>
+<meta name="description" content="Home screen, calls, messages, music and files in O²RCA, a hand-written Linux phone OS on the Galaxy S9+." />
+<meta property="og:title" content="The phone · O²RCA" />
+<meta property="og:description" content="Home screen, calls, messages, music and files in O²RCA, a hand-written Linux phone OS on the Galaxy S9+." />
+<meta property="og:image" content="https://o2rca.xyz/shots/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://o2rca.xyz/phone.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://o2rca.xyz/phone.html" />
+<meta property="og:site_name" content="O²RCA" />
+<meta property="og:image:alt" content="O²RCA running on a Samsung Galaxy S9+" />
+<link rel="icon" type="image/svg+xml" href="icon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
+<link rel="stylesheet" href="styles.css?v=20261223c" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg" alt="" width="26" height="28" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <nav class="nav-links" aria-label="Pages">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="phone.html" aria-current="page">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="news.html">New</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a class="btn btn-sm" href="mailto:support@o2rca.xyz">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Phone</p>
+      <h1>The phone.</h1>
+      <p class="lead">The home screen, calls and texts, music and files.</p>
+      <nav class="jump" aria-label="On this page">
+        <a href="#home">Home</a>
+        <a href="#calls">Calls and messages</a>
+        <a href="#music">Music and Bluetooth</a>
+        <a href="#files">Files and drives</a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="section section-alt feature" id="home">
+    <div class="wrap feature-grid">
+      <div class="feature-copy">
+        <p class="eyebrow">Home</p>
+        <h2>Metro, rebuilt in black and white.</h2>
+        <p class="lead">Live tiles, folders and a full app list, in a strict black-and-white grid.</p>
+        <ul class="ticks">
+          <li>Hold a tile to pick it up and move it</li>
+          <li>Folders that open in place, right on the grid</li>
+          <li>A 3D turnstile between screens, rows that swing in, buttons that tilt toward your finger</li>
+          <li>Rotates with the phone, keypads included</li>
+          <li>A status bar on every screen, and a panel that pulls down from it</li>
+          <li>Bixby shows recent apps, with live previews</li>
+        </ul>
+      </div>
+      <div class="feature-shots duo">
+        <div class="phone"><img src="shots/apps.webp" alt="The app list: Desktop, Linux apps, Messages, Marauder, Local AI and Terminal tiles" loading="lazy" width="720" height="1480" /></div>
+        <div class="phone"><img src="shots/folder.webp" alt="An open folder of tiles" loading="lazy" width="720" height="1480" /></div>
+      </div>
+    </div>
+    <div class="wrap trio quad">
+      <figure>
+        <div class="phone"><img src="shots/home.webp" alt="The start screen with the new status bar" loading="lazy" width="720" height="1480" /></div>
+        <figcaption><b>Status bar</b>On every screen.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shots/panel.webp" alt="The pull-down panel: toggles, sliders, actions; notifications pixelated" loading="lazy" width="720" height="1480" /></div>
+        <figcaption><b>Pull-down panel</b>Toggles, sliders, quick actions and notifications. Ours are pixelated.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="shots/recents.webp" alt="Recent apps showing a live preview of the terminal" loading="lazy" width="720" height="1480" /></div>
+        <figcaption><b>Recent apps</b>Bixby opens them, with live previews.</figcaption>
+      </figure>
+      <figure id="charging">
+        <div class="phone"><video data-charge muted loop playsinline preload="none" poster="shots/charging.webp" width="720" height="1480" aria-label="The charging screen: a large 63 %, the word charging, and a grid of a hundred squares, 63 of them white"><source src="shots/charging.webm" type="video/webm" /><source src="shots/charging.mp4" type="video/mp4" /></video></div>
+        <figcaption><b>Charging while off</b>One square for each per cent. Sample numbers, recorded on a PC.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section feature" id="calls">
+    <div class="wrap feature-grid flip">
+      <div class="feature-copy">
+        <p class="eyebrow">Calls and messages</p>
+        <h2>It is still a phone.</h2>
+        <p class="lead">Calls and texts over the S9+'s own Samsung modem, handled by O²RCA itself.</p>
+        <ul class="ticks">
+          <li>Samsung's modem driver and boot daemon bring up the radio</li>
+          <li>Voice runs through the phone's own audio DSP</li>
+          <li>A Metro call screen: slide to answer, mute, speaker, hold</li>
+          <li>Messages: O²RCA's own SMS app, with Armenian and Cyrillic text</li>
+        </ul>
+        <p class="fine">Not perfect yet: after a call the modem can go quiet and restart, and texts can stop until the phone restarts.</p>
+      </div>
+      <div class="feature-shots duo">
+        <div class="phone"><img src="shots/dialer.webp" alt="The phone app's dialer keypad" loading="lazy" width="720" height="1480" /></div>
+        <div class="phone"><img src="shots/messages.webp" alt="The Messages app; conversations pixelated" loading="lazy" width="720" height="1480" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="music">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Music and Bluetooth</p>
+        <h2>Music</h2>
+        <p class="lead">A player for your own files, an unofficial Yandex Music app, and a Bluetooth page with controls for Galaxy Buds.</p>
+      </div>
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/player.webp" alt="The music player with a made-up song" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Player</b>Plays in the background. Title and cover come from the file, colours from the cover.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/music-lock.webp" alt="The lock screen while music plays" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Lock screen</b>The same controls, next to the clock.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-home.webp" alt="The Yandex Music start page" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Yandex Music</b>My Wave, likes, playlists, the chart, search and downloads.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-lyrics.webp" alt="Lyrics filling in as the song plays" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Lyrics</b>They follow the song. Tap a line to jump to it.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-artist.webp" alt="An artist page" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Artists and albums</b>Tap a title for its album, or a name for the artist.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/buds.webp" alt="The Buds page: battery, noise control and equalizer" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Galaxy Buds</b>Battery, noise control, equalizer, touch options and find my buds.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/bt-page.webp" alt="The Bluetooth page with made-up device names" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Bluetooth</b>Pair and manage devices.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">Yandex Music: not made or endorsed by Yandex. You sign in on Yandex's page with your own account; full songs and downloads need Yandex Plus. Buds: tested with Buds2 Pro only, not made or endorsed by Samsung. Songs and device names in the pictures are made up.</p>
+    </div>
+  </section>
+
+  <section class="section" id="files">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Files and drives</p>
+        <h2>Your files, your drive, your apps.</h2>
+        <p class="lead">A file manager, a phone that can act as a boot drive, and every installed Linux app one tile away.</p>
+      </div>
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/files.webp" alt="The file manager in a folder of test media" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Files</b>Browse, create, move and trash. Photos, music and video open right here, video decoded in hardware.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/files-menu.webp" alt="The file manager's actions: new file, new folder, select all, trash" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Edit and create</b>New files and folders, a text editor, and a file picker any page or program can use.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/bootdrive.webp" alt="Boot Drive: an ISO image ready to serve as a USB stick" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Boot Drive</b>Pick an ISO and the phone becomes a bootable USB drive called O²RCA, as a stick or a CD/DVD drive. New, not yet tried on a computer from this page.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/linux-apps.webp" alt="The Linux apps list: 87 apps" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Linux apps</b>87 Linux apps installed here, each fitted to the phone's screen. Bixby switches between them.</figcaption>
+        </figure>
+      </div>
+      <p class="fine rail-hint">Swipe or scroll sideways for more.</p>
+    </div>
+  </section>
+
+  <section class="section next">
+    <div class="wrap">
+      <a class="next-link" href="tools.html"><span class="eyebrow">Next page</span><b>Tools</b><span>The radios, the Flipper Zero tile and the terminal.</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg" alt="" width="22" height="24" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <p>A hand-written OS for the phone in your pocket.</p>
+    <nav class="footer-links" aria-label="Pages and contact">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="phone.html">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="news.html">What's new</a>
+      <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a href="mailto:support@o2rca.xyz">support@o2rca.xyz</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js?v=20261223c"></script>
+</body>
+</html>

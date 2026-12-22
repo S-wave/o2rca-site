@@ -18,25 +18,15 @@
     targets.forEach(function (el) { el.classList.add("in"); });
   }
 
-  // Active nav link on scroll.
-  var sections = Array.prototype.map.call(
-    document.querySelectorAll("section[id]"),
-    function (s) { return s; }
-  );
-  var links = {};
-  document.querySelectorAll(".nav-links a").forEach(function (a) {
-    links[a.getAttribute("href").slice(1)] = a;
-  });
-  function onScroll() {
-    var y = window.scrollY + 120;
-    var current = null;
-    sections.forEach(function (s) { if (s.offsetTop <= y) current = s.id; });
-    Object.keys(links).forEach(function (id) {
-      links[id].classList.toggle("active", id === current);
-    });
+  // The site used to be one long page: old links such as /#music go to the page that has it now.
+  if (document.getElementById("explore")) {
+    var moved = { "new": "news.html", home: "phone.html#home", calls: "phone.html#calls", files: "phone.html#files",
+      charging: "phone.html#charging", music: "phone.html#music", yandex: "phone.html#music", buds: "phone.html#music",
+      tools: "tools.html#tools", flipper: "tools.html#flipper", terminal: "tools.html#terminal", desktop: "desktop.html",
+      system: "capabilities.html#system", status: "capabilities.html" };
+    var to = moved[location.hash.slice(1)];
+    if (to) location.replace(to);
   }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
 
   // Hero phone: cross-fade through real screenshots (skipped for reduced motion).
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
