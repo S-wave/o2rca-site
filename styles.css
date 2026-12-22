@@ -192,24 +192,31 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .community-cta { display: grid; gap: 10px; }
 
 /* ---------- phone frame (real screenshots go inside) ---------- */
+/* The Galaxy S9+ itself (s9plus.svg, to scale): the screen sits where it does on the phone. */
 .phone {
   position: relative;
   width: 100%;
   max-width: 300px;
-  aspect-ratio: 720 / 1480;
-  border-radius: 34px;
-  padding: 9px;
-  background: linear-gradient(145deg, #2a2a29, #0d0d0d 40%, #1b1b1a);
-  box-shadow: 0 0 0 1px #333331, 0 30px 80px -20px rgba(0,0,0,.9), inset 0 0 0 1px rgba(255,255,255,.04);
+  aspect-ratio: 738 / 1581;
+  border-radius: 13.5% / 6.3%;
+  box-shadow: 0 30px 80px -20px rgba(0,0,0,.9);
   margin: 0 auto;
 }
+.phone::before { content: ""; position: absolute; inset: 0 -.813%; background: url("s9plus.svg") center / 100% 100% no-repeat; }
 .phone img {
-  width: 100%; height: 100%;
+  position: absolute;
+  left: 3.39%; top: 5.19%; width: 93.22%; height: 89.44%;
   object-fit: cover;
-  border-radius: 26px;
+  border-radius: 6.6% / 3.2%;
   background: #000;
 }
-.phone[data-cycle] img { position: absolute; inset: 9px; width: calc(100% - 18px); height: calc(100% - 18px); opacity: 0; transition: opacity .9s ease; }
+/* the glass bends away at both sides */
+.phone::after {
+  content: ""; position: absolute; pointer-events: none;
+  left: 3.39%; top: 5.19%; width: 93.22%; height: 89.44%; border-radius: 6.6% / 3.2%;
+  background: linear-gradient(90deg, rgba(255,255,255,.16), rgba(255,255,255,.03) 1.6%, transparent 4%, transparent 96%, rgba(255,255,255,.03) 98.4%, rgba(255,255,255,.13));
+}
+.phone[data-cycle] img { opacity: 0; transition: opacity .9s ease; }
 .phone[data-cycle] img.on { opacity: 1; }
 .phone-hero { max-width: 300px; }
 .phone img { color: transparent; }
@@ -369,8 +376,11 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .earlier[open] summary { margin-bottom: 28px; }
 @media (min-width: 860px) { .trio { grid-template-columns: repeat(3, 1fr); } }
 .flip-shot { max-width: 900px; margin: 40px auto 0; }
-.screen.landscape { border-radius: 26px; border-width: 9px; }
-.screen.landscape img { border-radius: 18px; }
+/* the same phone lying on its side */
+.phone.landscape { max-width: none; aspect-ratio: 1581 / 738; border-radius: 6.3% / 13.5%; }
+.phone.landscape::before { inset: auto; left: 50%; top: 50%; width: 47.44%; height: 214.23%; transform: translate(-50%, -50%) rotate(-90deg); }
+.phone.landscape img, .phone.landscape::after { left: 5.19%; top: 3.39%; width: 89.44%; height: 93.22%; border-radius: 3.2% / 6.6%; }
+.phone.landscape::after { background: linear-gradient(rgba(255,255,255,.16), rgba(255,255,255,.03) 1.6%, transparent 4%, transparent 96%, rgba(255,255,255,.03) 98.4%, rgba(255,255,255,.13)); }
 #flipper .desk-points { margin-top: 48px; }
 @media (min-width: 860px) and (max-width: 1140px) { .nav-links { gap: 16px; margin-left: 20px; font-size: 14px; } }
 .quip { font-size: clamp(17px, 2.6vw, 20px); font-style: italic; color: var(--ink-2) !important; margin: -8px 0 18px; }
@@ -378,3 +388,23 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .flip-limits h3 { margin-bottom: 12px; }
 .flip-limits p { font-size: 15px; }
 .flip-limits b { color: var(--ink); font-weight: 500; }
+
+/* screenshots open large (app.js) */
+.zoomable { cursor: zoom-in; }
+.zoomable:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
+.lightbox { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(0,0,0,.94); color: var(--ink); overflow: hidden; }
+.lightbox::backdrop { background: transparent; }
+.lightbox[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; animation: lb-in .2s ease; }
+@keyframes lb-in { from { opacity: 0; } }
+.lb-stage { display: grid; place-items: center; min-height: 0; padding: 76px 20px 0; cursor: zoom-out; touch-action: pan-y pinch-zoom; }
+.lb-stage img { max-width: 100%; max-height: 100%; width: auto; height: auto; min-height: 0; border-radius: 10px; cursor: default; box-shadow: 0 0 0 1px #2c2c2b; }
+.lb-text { margin: 0 auto; max-width: 760px; padding: 14px 72px 22px; text-align: center; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+.lb-text b { display: block; color: var(--ink); font-weight: 500; font-size: 17px; }
+.lightbox button { position: absolute; width: 48px; height: 48px; padding: 0; border: 1px solid #3a3a38; border-radius: 0; background: rgba(5,5,5,.8); color: var(--ink); cursor: pointer; display: grid; place-items: center; }
+.lightbox button:hover, .lightbox button:focus-visible { background: var(--ink); color: var(--bg); outline: 0; }
+.lightbox svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
+.lb-close { top: 16px; right: 16px; }
+.lb-prev { left: 16px; bottom: 16px; }
+.lb-next { right: 16px; bottom: 16px; }
+@media (min-width: 860px) { .lb-prev, .lb-next { bottom: calc(50% - 24px); } .lb-stage { padding: 28px 96px 0; } }
+@media (prefers-reduced-motion: reduce) { .lightbox[open] { animation: none; } }
