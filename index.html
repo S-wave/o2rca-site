@@ -23,7 +23,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261222e" />
+<link rel="stylesheet" href="styles.css?v=20261222f" />
 </head>
 <body>
 
@@ -352,6 +352,11 @@
         <li><h3>Bluetooth</h3><p>The emulated Flipper's Bluetooth LE goes out through the phone's own radio. Works today.</p></li>
         <li><h3>NFC</h3><p>Meant to use the phone's own NFC chip. Not yet: that needs the NFC driver, which is still in progress.</p></li>
       </ul>
+      <div class="flip-limits">
+        <h3>What it can't do. Yet.</h3>
+        <p>An emulator doesn't create hardware the phone doesn't have. There is no Sub-GHz radio (CC1101), no 125 kHz RFID, no infrared and no GPIO pins in an S9+, so the emulated Flipper can't use them either.</p>
+        <p>We're wiring it to every piece of hardware the phone does have: Bluetooth today, NFC next, maybe more later. The rest isn't possible yet. <b>Yet.</b></p>
+      </div>
       <p class="fine center">Flipper Zero is a trademark of Flipper Devices Inc. O²RCA is not affiliated with Flipper Devices.</p>
     </div>
   </section>
