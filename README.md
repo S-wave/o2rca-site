@@ -1,7 +1,7 @@
 # O²RCA — project site
 
 Static showcase site for **O²RCA**, an independent, hand-built native-C OS for phones,
-running today on the Samsung Galaxy S9+. Every screenshot in `shots/` is a real frame
+running today on the Samsung Galaxy S9+. Except where noted below, every screenshot in `shots/` is a real frame
 captured from the phone (shell frames via the shell's own frame dump, desktop frames via
 Spectacle). Nearby networks' names are pixelated.
 The music, Yandex Music, Bluetooth and Buds pictures are drawn on the phone by the shell's own code, with
