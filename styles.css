@@ -47,7 +47,7 @@
   --curtain: color-mix(in srgb, var(--b) 96%, transparent);
 }
 /* the logo is a white picture: here it is a stencil instead */
-:root[data-colour] .brand .mark { object-position: -999px 0; background: var(--ink); -webkit-mask: url("logo.svg") center / contain no-repeat; mask: url("logo.svg") center / contain no-repeat; }
+:root[data-colour] .brand .mark { object-position: -999px 0; background: var(--ink); -webkit-mask: url("logo.svg?v=2") center / contain no-repeat; mask: url("logo.svg?v=2") center / contain no-repeat; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
