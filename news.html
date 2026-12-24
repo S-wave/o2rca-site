@@ -20,7 +20,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261223c" />
+<script src="colours.js?v=20261224j"></script>
+<link rel="stylesheet" href="styles.css?v=20261224j" />
 </head>
 <body>
 
@@ -38,6 +39,7 @@
       <a href="news.html" aria-current="page">New</a>
     </nav>
     <div class="nav-actions">
+      <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
       <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
       <a class="btn btn-sm" href="mailto:o2rca.xyz@gmail.com">Contact</a>
     </div>
@@ -49,11 +51,53 @@
   <section class="section first" id="new">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Latest update · 23 December</p>
+        <p class="eyebrow">Latest update · 24 December</p>
         <h1>What changed.</h1>
         <p class="lead">Everything below runs on the S9+ today, unless it says otherwise.</p>
       </div>
 
+      <div class="changes">
+        <div class="change-group">
+          <h3>Look</h3>
+          <ul>
+            <li><b>Two colours.</b> Twelve pairs or your own two, for the shell and its Linux apps. <a class="more" href="./#colours">Try it on this site</a></li>
+            <li><b>The whole screen.</b> The shell now takes the exact shape of the screen, so the unused borders on the S9+ are gone. Three sizes to choose from.</li>
+            <li><b>Sharp icons.</b> Every icon is drawn as a vector, at the screen's own resolution.</li>
+            <li><b>All the emojis.</b> 1,923 of them, as line drawings. <a class="more" href="capabilities.html#screen-and-shell">See them</a> Based on OpenMoji (CC BY-SA 4.0) and Noto Emoji.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Every day</h3>
+          <ul>
+            <li><b>Lock screen music.</b> Shuffle, and a heart and the lyrics for Yandex Music, without unlocking.</li>
+            <li><b>A new keyboard.</b> No dead gaps between keys, and three suggestions as you type. <a class="more" href="capabilities.html#screen-and-shell">See it</a></li>
+            <li><b>A Home button you press.</b> A hard press low in the middle of the screen goes home.</li>
+            <li><b>Screenshots.</b> Power and volume down. They land in Pictures.</li>
+            <li><b>The panel, over anything.</b> It now pulls down over Linux apps too, and you choose its tiles. Still being tested.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>New apps, being tested</h3>
+          <ul>
+            <li><b>Maps.</b> An unofficial client for Yandex Maps, with search, routes and transit. Offline regions come from OpenStreetMap. No GPS position yet. <a class="more" href="capabilities.html#apps">See it</a></li>
+            <li><b>Web.</b> Our own browser, built on Qt WebEngine.</li>
+            <li><b>Discord.</b> An unofficial client for chats, reactions and profiles, not made or endorsed by Discord. Discord doesn't allow such clients and may disable accounts that use them. <a class="more" href="capabilities.html#apps">See it</a></li>
+          </ul>
+        </div>
+
+        <div class="change-group wip">
+          <h3>In progress</h3>
+          <ul>
+            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
+            <li><b>Optional storage encryption.</b> Planned and prototyped on a PC. Nothing on the phone yet.</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="earlier">
+        <summary>Earlier: 23 December</summary>
       <div class="changes">
         <div class="change-group">
           <h3>Music</h3>
@@ -94,15 +138,8 @@
             <li><b>A quieter lock.</b> The screen fades straight to black, and the tap that unlocks no longer presses what's underneath.</li>
           </ul>
         </div>
-
-        <div class="change-group wip">
-          <h3>In progress</h3>
-          <ul>
-            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
-            <li><b>Optional storage encryption.</b> Planned and prototyped on a PC. Nothing on the phone yet.</li>
-          </ul>
-        </div>
       </div>
+      </details>
 
       <details class="earlier">
         <summary>Earlier: 20 to 22 December</summary>
@@ -253,6 +290,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261223c"></script>
+<script src="app.js?v=20261224j"></script>
 </body>
 </html>

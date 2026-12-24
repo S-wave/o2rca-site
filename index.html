@@ -23,7 +23,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261223c" />
+<script src="colours.js?v=20261224j"></script>
+<link rel="stylesheet" href="styles.css?v=20261224j" />
 </head>
 <body>
 
@@ -41,6 +42,7 @@
       <a href="news.html">New</a>
     </nav>
     <div class="nav-actions">
+      <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
       <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
       <a class="btn btn-sm" href="mailto:o2rca.xyz@gmail.com">Contact</a>
     </div>
@@ -64,13 +66,14 @@
           <a class="btn" href="capabilities.html">See what it can do</a>
           <a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Follow the build</a>
         </div>
-        <p class="hero-note">Every screenshot on this site was drawn by the phone itself. The music, Bluetooth and Buds screens show made-up songs and devices.</p>
+        <p class="hero-note">Every screenshot on this site was drawn by the phone itself. The music, map, chat, Bluetooth and Buds screens show made-up content.</p>
       </div>
 
       <div class="hero-stage" aria-label="O²RCA on the Galaxy S9+">
         <div class="phone phone-hero" data-cycle>
           <img src="shots/apps.webp" alt="The O²RCA app list: black and white Metro tiles" width="720" height="1480" class="on" />
           <img src="shots/home.webp" alt="The O²RCA home screen: clock and date" width="720" height="1480" />
+          <img src="shots/map-go.webp" alt="Turn-by-turn navigation on a black map" width="720" height="1480" />
           <img src="shots/player.webp" alt="The music player, coloured by a made-up album cover" width="720" height="1480" />
           <img src="shots/buds.webp" alt="The Buds page: battery, noise control and equalizer" width="720" height="1480" />
           <img src="shots/terminal.webp" alt="The terminal running top" width="720" height="1480" />
@@ -90,7 +93,27 @@
     </div>
   </section>
 
-  <section class="section section-alt" id="explore">
+  <section class="section section-alt" id="colours">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">New · 24 December</p>
+        <h2>Two colours. Your two.</h2>
+        <p class="lead">O²RCA draws everything as colour A on colour B. Pick a pair and the shell and its Linux apps change with it. Try it here: this whole site follows, with the same pairs as the phone.</p>
+      </div>
+      <div data-colour-box hidden>
+        <div class="pairs" data-pairs role="group" aria-label="Pairs of colours"></div>
+        <div class="own-colours">
+          <label><input type="color" id="colour-a" value="#ffffff" />Colour A</label>
+          <label><input type="color" id="colour-b" value="#000000" />Colour B</label>
+          <button type="button" class="btn btn-ghost" id="colour-swap">Swap</button>
+          <button type="button" class="btn btn-ghost" id="colour-reset">Back to black and white</button>
+        </div>
+      </div>
+      <p class="fine">The screenshots stay in the colours they were taken in. Your choice is kept in this browser only.</p>
+    </div>
+  </section>
+
+  <section class="section" id="explore">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Look inside</p>
@@ -115,13 +138,13 @@
         </a>
         <a class="door" href="news.html">
           <span class="door-pic"><img src="shots/ym-lyrics.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 34%" /></span>
-          <span class="door-text"><b>What's new</b>Latest changes, 23 December.</span>
+          <span class="door-text"><b>What's new</b>Latest changes, 24 December.</span>
         </a>
       </div>
     </div>
   </section>
 
-  <section class="section disguise" id="face">
+  <section class="section section-alt disguise" id="face">
     <div class="wrap">
       <div class="section-head center">
         <p class="eyebrow">The idea</p>
@@ -145,7 +168,7 @@
     </div>
   </section>
 
-  <section class="section section-alt community">
+  <section class="section community">
     <div class="wrap community-inner">
       <div>
         <h2>Follow the build.</h2>
@@ -179,6 +202,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261223c"></script>
+<script src="app.js?v=20261224j"></script>
 </body>
 </html>

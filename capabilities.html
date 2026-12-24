@@ -20,7 +20,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<link rel="stylesheet" href="styles.css?v=20261223c" />
+<script src="colours.js?v=20261224j"></script>
+<link rel="stylesheet" href="styles.css?v=20261224j" />
 </head>
 <body>
 
@@ -38,6 +39,7 @@
       <a href="news.html">New</a>
     </nav>
     <div class="nav-actions">
+      <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
       <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
       <a class="btn btn-sm" href="mailto:o2rca.xyz@gmail.com">Contact</a>
     </div>
@@ -50,11 +52,12 @@
     <div class="wrap">
       <p class="eyebrow">Capabilities</p>
       <h1>What it can do.</h1>
-      <p class="lead">Everything O²RCA does on the Galaxy S9+, and how far along each part is.</p>
+      <p class="lead">Everything O²RCA does on the Galaxy S9+, and how far along each part is. The screens show sample content.</p>
       <nav class="jump" aria-label="On this page">
         <a href="#phone">Phone</a>
         <a href="#screen-and-shell">Screen and shell</a>
         <a href="#music-and-bluetooth">Music and Bluetooth</a>
+        <a href="#apps">Maps, web and chat</a>
         <a href="#radios">Radios</a>
         <a href="#files-and-linux">Files and Linux</a>
         <a href="#desktop">Desktop</a>
@@ -78,6 +81,22 @@
         <li><h3>Modem after a call</h3><p>It has gone quiet after calls, and texts then stopped until the phone restarted. It didn't after the latest call, but one call doesn't prove it fixed.</p><span class="state is-bad">Known problem</span></li>
       </ul>
     </div>
+    <div class="wrap cap-shots">
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/dialer.webp" alt="The dialer keypad" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Dialer</b>Calls over the phone's own modem.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/messages-one.webp" alt="A conversation in Messages, with sample texts" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>A conversation</b>Send, receive, call back.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/messages.webp" alt="The Messages app; conversations pixelated" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Messages</b>All conversations. Ours are pixelated.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
   <section class="section cap-section" id="screen-and-shell">
@@ -87,11 +106,54 @@
         <li><h3><a href="phone.html#home">Metro home screen</a></h3><p>Live tiles, folders, a full app list, and tiles you can move.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#home">Status bar and recent apps</a></h3><p>A bar on every screen. Bixby shows what's open, with live previews.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#home">Pull-down panel</a></h3><p>Toggles, brightness, volume, quick actions and notifications.</p><span class="state is-test">Being tested</span></li>
-        <li><h3>Lock screen</h3><p>Clock, date, battery and a passcode. It becomes the album cover while music plays.</p><span class="state is-on">Works</span></li>
+        <li><h3>Lock screen</h3><p>Clock, date, battery and a passcode. It becomes the album cover while music plays, with shuffle, and a heart and lyrics for Yandex Music.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="./#colours">Two colours</a></h3><p>Twelve pairs or your own two, for the shell and its Linux apps.</p><span class="state is-on">Works</span></li>
+        <li><h3>Any screen size</h3><p>The shell takes the shape of the screen it's on. Its pages were drawn and checked at ten sizes; the S9+ is the only real phone so far.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Emojis</h3><p>1,923 of them as line drawings, in the shell's own style.</p><span class="state is-on">Works</span></li>
         <li><h3>Auto-brightness</h3><p>Follows the room and remembers your corrections. In O²RCA, not in the desktop.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#charging">Charging while off</a></h3><p>Its own screen, one square for each per cent.</p><span class="state is-on">Works</span></li>
         <li><h3>9 V fast charging</h3><p>It charges at 5 V today.</p><span class="state is-no">Not yet</span></li>
       </ul>
+    </div>
+    <div class="wrap cap-shots">
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/apps.webp" alt="The app list: Metro tiles" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Home screen</b>Live tiles you can move.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/panel.webp" alt="The pull-down panel; notifications pixelated" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Pull-down panel</b>Toggles, sliders and notifications.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/tiles.webp" alt="Choosing the panel's tiles" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Your own tiles</b>Pick what the panel shows.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/recents.webp" alt="Recent apps with a live preview" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Recent apps</b>Live previews, one press away.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/lock.webp" alt="The lock screen: clock, date and battery" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Lock screen</b>A clock, the date, the battery.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/keyboard.webp" alt="The keyboard, open in a chat" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Keyboard</b>No dead gaps between the keys.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/emojis.webp" alt="A page of line-drawn emojis" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Emojis</b>1,923 line drawings.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/phone-settings.webp" alt="Phone settings: buttons, Home press and keyboard" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Phone settings</b>What each button does, and how hard to press for Home.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/charging.webp" alt="The charging screen at 63 per cent" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Charging while off</b>One square for each per cent.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -107,9 +169,87 @@
         <li><h3><a href="phone.html#music">Bluetooth keyboards, mice and game pads</a></h3><p>The page can pair them. We haven't tried real ones yet.</p><span class="state is-test">Being tested</span></li>
       </ul>
     </div>
+    <div class="wrap cap-shots">
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/player.webp" alt="The music player with a made-up song" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Player</b>Colours from the cover.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/music-lock.webp" alt="The lock screen while music plays" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>On the lock screen</b>Taken before shuffle, heart and lyrics were added.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-home.webp" alt="The Yandex Music start page" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Yandex Music</b>My Wave, likes and playlists.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-lyrics.webp" alt="Lyrics filling in as the song plays" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Lyrics</b>They follow the song.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/ym-artist.webp" alt="An artist page" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Artists</b>Songs, albums and similar artists.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/buds.webp" alt="The Buds page: battery, noise control and equalizer" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Galaxy Buds</b>Battery, noise control, equalizer.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/bt-page.webp" alt="The Bluetooth page with made-up device names" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Bluetooth</b>Pair and manage devices.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section class="section cap-section" id="radios">
+  <section class="section cap-section" id="apps">
+    <div class="wrap cap-grid">
+      <h2>Maps, web and chat</h2>
+      <ul class="caps">
+        <li><h3><a href="#apps">Maps</a></h3><p>An unofficial client for Yandex Maps: search, and routes by car, on foot, by bike or by transit. Regions saved for offline use come from OpenStreetMap.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>GPS position</h3><p>The receiver hears satellites. We haven't got a first position from it yet.</p><span class="state is-no">Not yet</span></li>
+        <li><h3>Web browser</h3><p>Our own, built on Qt WebEngine. It runs as one of the Linux apps.</p><span class="state is-test">Being tested</span></li>
+        <li><h3><a href="#apps">Discord</a></h3><p>An unofficial client for chats and reactions, no voice. Not made or endorsed by Discord, which doesn't allow such clients and may disable accounts that use them.</p><span class="state is-test">Being tested</span></li>
+      </ul>
+    </div>
+    <div class="wrap cap-shots">
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/map.webp" alt="The map: white streets on black" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Map</b>Black, with only the streets.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/map-search.webp" alt="Search results for museums, with sample places" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Search</b>Places, ratings and opening hours.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/map-route.webp" alt="A route with its turns listed" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Routes</b>Car, bike, walk or transit.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/map-go.webp" alt="Navigation: 180 m to the next turn" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Navigation</b>The next turn, large.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/discord-chat.webp" alt="A made-up chat about orcas, with a photo and reactions" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Discord: a chat</b>Reactions, pictures and links.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/discord.webp" alt="A server's page with made-up numbers" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Discord: a server</b>Its people, channels and facts.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/discord-people.webp" alt="The people of a made-up server" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Discord: people</b>Who is there, by role.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">Maps: not made or endorsed by Yandex; map by Yandex, with sample places. We can't show our own position yet.</p>
+      <p class="fine disclaimer"><b>About the Discord app.</b> It is an unofficial client, not made or endorsed by Discord. Discord doesn't allow such clients and may disable accounts that use them, so use it at your own risk.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt cap-section" id="radios">
     <div class="wrap cap-grid">
       <h2>Radios</h2>
       <ul class="caps">
@@ -121,9 +261,25 @@
         <li><h3>NFC</h3><p>The driver for the phone's NFC chip is outlined. The intercom key and the Flipper tile's NFC wait for it.</p><span class="state is-no">Not yet</span></li>
       </ul>
     </div>
+    <div class="wrap cap-shots">
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/wifitools.webp" alt="Wi-Fi tools: networks and the signal to follow" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Find a device</b>Follow the signal to it.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/wifi.webp" alt="The Wi-Fi lab's list of networks" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Wi-Fi lab</b>Everything in range, by signal.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/bluetooth.webp" alt="The Bluetooth lab" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Bluetooth lab</b>BLE scanning.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section class="section section-alt cap-section" id="files-and-linux">
+  <section class="section cap-section" id="files-and-linux">
     <div class="wrap cap-grid">
       <h2>Files and Linux</h2>
       <ul class="caps">
@@ -134,9 +290,33 @@
         <li><h3>Storage encryption</h3><p>Optional. Prototyped on a PC, nothing on the phone yet.</p><span class="state is-no">Not yet</span></li>
       </ul>
     </div>
+    <div class="wrap cap-shots">
+      <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/files.webp" alt="The file manager in a folder of test media" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Files</b>Browse, move and open.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/files-menu.webp" alt="The file manager's actions" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Create and edit</b>New files, folders and text.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/linux-apps.webp" alt="The Linux apps list" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Linux apps</b>Fitted to the phone's screen.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/terminal.webp" alt="The terminal running top" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Terminal</b>nano, vim, htop and ssh.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/bootdrive.webp" alt="Boot Drive with an ISO ready" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Boot Drive</b>The phone as a USB drive.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section class="section cap-section" id="desktop">
+  <section class="section section-alt cap-section" id="desktop">
     <div class="wrap cap-grid">
       <h2>Desktop</h2>
       <ul class="caps">
@@ -147,9 +327,21 @@
         <li><h3>Wireless to a TV</h3><p>Miracast to TVs doesn't connect yet.</p><span class="state is-no">Not yet</span></li>
       </ul>
     </div>
+    <div class="wrap cap-shots">
+      <div class="tool-rail wide-rail" data-rail>
+        <figure class="tool">
+          <div class="screen"><img src="shots/desktop.webp" alt="KDE Plasma on a monitor, run by the phone" loading="lazy" width="1600" height="778" /></div>
+          <figcaption><b>Plasma on a monitor</b>Over USB-C, from the same phone.</figcaption>
+        </figure>
+        <figure class="tool">
+          <div class="phone"><img src="shots/desktop-phone.webp" alt="KDE Plasma on the phone's own screen" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Plasma on the phone</b>The full desktop, on the small screen.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section class="section section-alt cap-section" id="limits">
+  <section class="section cap-section" id="limits">
     <div class="wrap cap-grid">
       <h2>What it can't do</h2>
       <div class="cap-text">
@@ -160,7 +352,7 @@
     </div>
   </section>
 
-  <section class="section" id="system">
+  <section class="section section-alt" id="system">
     <div class="wrap narrow">
       <p class="eyebrow">Under the hood</p>
       <h2>A whole OS, not an app.</h2>
@@ -197,6 +389,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261223c"></script>
+<script src="app.js?v=20261224j"></script>
 </body>
 </html>

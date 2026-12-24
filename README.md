@@ -5,7 +5,10 @@ running today on the Samsung Galaxy S9+. Every screenshot in `shots/` is a real 
 captured from the phone (shell frames via the shell's own frame dump, desktop frames via
 Spectacle). Nearby networks' names are pixelated.
 The music, Yandex Music, Bluetooth and Buds pictures are drawn on the phone by the shell's own code, with
-made-up songs, covers and devices. The charging animation (`shots/charging.*`) is drawn by the phone's own charging program, run on
+made-up songs, covers and devices. So are the map, Discord, keyboard, emoji,
+panel tiles, phone settings and conversation pictures; those were drawn on the phone in amber and turned back to white on black on a PC.
+The three Discord pictures and the photo in the keyboard picture were then filled with new demo people, messages and photos on a PC, in the same layout.
+The names in the Linux apps list are neutral samples, also filled in on a PC. The charging animation (`shots/charging.*`) is drawn by the phone's own charging program, run on
 a PC with sample numbers.
 
 Plain HTML/CSS/JS — no build step, no dependencies. Typography is the device's own system
@@ -38,6 +41,7 @@ Pages to serve files as-is. Enable Pages on the `main` branch (root) in the repo
 | `phone.html`, `tools.html`, `desktop.html` | One subject each |
 | `news.html` | What changed, newest first |
 | `styles.css` | All styling (monochrome "metro" theme) |
+| `colours.js` | Colour A on colour B: the picker on the main page, kept for every page |
 | `app.js` | Scroll-reveal, old `/#section` links, hero screenshot cross-fade, no dependencies |
 | `fonts/` | Orca + Exo 2 (with their OFL / Befonts licenses) |
 | `shots/` | Real screenshots from the S9+ (WebP), plus `og.png` for link previews |
@@ -47,3 +51,19 @@ Pages to serve files as-is. Enable Pages on the `main` branch (root) in the repo
 
 - **Exo 2** — SIL Open Font License (`fonts/Exo2-OFL.txt`)
 - **Orca** by Ross Lowder — see `fonts/Orca-Befonts-License.txt`
+
+## Demo photos
+
+The orcas and dolphins in the Discord and keyboard pictures come from Wikimedia Commons:
+
+- [Orcinus orca NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Orcinus_orca_NOAA_Photo_Library.jpg), Public domain
+- [Orcinus orca NOAA](https://commons.wikimedia.org/wiki/File:Orcinus_orca_NOAA.jpg), Public domain
+- [Anim1110 - Flickr - NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Anim1110_-_Flickr_-_NOAA_Photo_Library.jpg), Public domain
+- [Anim1102 - Flickr - NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Anim1102_-_Flickr_-_NOAA_Photo_Library.jpg), Public domain
+- [Post0055 - Flickr - NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Post0055_-_Flickr_-_NOAA_Photo_Library.jpg), Public domain
+- [Sardine run spectacle along the Wild Coast as dolphin pods leap through powerful waves](https://commons.wikimedia.org/wiki/File:Sardine_run_spectacle_along_the_Wild_Coast_as_dolphin_pods_leap_through_powerful_waves.jpg), CC0
+- [Sardine run spectacle along the Wild Coast as dolphin pods leap through powerful rolling waves](https://commons.wikimedia.org/wiki/File:Sardine_run_spectacle_along_the_Wild_Coast_as_dolphin_pods_leap_through_powerful_rolling_waves.jpg), CC0
+- [Anim1764](https://commons.wikimedia.org/wiki/File:Anim1764.jpg), Public domain
+- [Anim1763 - Flickr - NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Anim1763_-_Flickr_-_NOAA_Photo_Library.jpg), Public domain
+- [Anim1801 - Flickr - NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Anim1801_-_Flickr_-_NOAA_Photo_Library.jpg), Public domain
+- [Anim1772 - Flickr - NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Anim1772_-_Flickr_-_NOAA_Photo_Library.jpg), Public domain
