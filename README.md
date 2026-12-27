@@ -8,7 +8,8 @@ The music, Yandex Music, Bluetooth and Buds pictures are drawn on the phone by t
 made-up songs, covers and devices. So are the map, Discord, keyboard, emoji,
 panel tiles, phone settings and conversation pictures; those were drawn on the phone in amber and turned back to white on black on a PC.
 The three Discord pictures and the photo in the keyboard picture were then filled with new demo people, messages and photos on a PC, in the same layout.
-The names in the Linux apps list are neutral samples, also filled in on a PC. The charging animation (`shots/charging.*`) is drawn by the phone's own charging program, run on
+The names in the Linux apps list are neutral samples, also filled in on a PC. The setup film and pictures (`shots/wizard*`) and `shots/mimic.webp` are drawn by the shell's own code on a PC, with made-up networks;
+`shots/gnome-phone.webp` is GNOME with the phone's theme and size, also on a PC. The charging animation (`shots/charging.*`) is drawn by the phone's own charging program, run on
 a PC with sample numbers.
 
 Plain HTML/CSS/JS — no build step, no dependencies. Typography is the device's own system
@@ -39,6 +40,8 @@ Pages to serve files as-is. Enable Pages on the `main` branch (root) in the repo
 | `index.html` | The main page: what it is, and doors to the rest |
 | `capabilities.html` | Everything it can do, with the state of each part |
 | `phone.html`, `tools.html`, `desktop.html` | One subject each |
+| `studio.html` | O²RCA Studio, our IDE |
+| `test.html` | The first test: what a tester needs, gives up and does |
 | `news.html` | What changed, newest first |
 | `styles.css` | All styling (monochrome "metro" theme) |
 | `colours.js` | Colour A on colour B: the picker on the main page, kept for every page |

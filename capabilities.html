@@ -20,8 +20,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<script src="colours.js?v=20261224l"></script>
-<link rel="stylesheet" href="styles.css?v=20261224l" />
+<script src="colours.js?v=20261228f"></script>
+<link rel="stylesheet" href="styles.css?v=20261228f" />
 </head>
 <body>
 
@@ -36,7 +36,9 @@
       <a href="phone.html">Phone</a>
       <a href="tools.html">Tools</a>
       <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
       <a href="news.html">New</a>
+      <a href="test.html">Test</a>
     </nav>
     <div class="nav-actions">
       <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
@@ -52,7 +54,7 @@
     <div class="wrap">
       <p class="eyebrow">Capabilities</p>
       <h1>What it can do.</h1>
-      <p class="lead">Everything O²RCA does on the Galaxy S9+, and how far along each part is. The screens show sample content.</p>
+      <p class="lead">Everything O²RCA does on the Galaxy S9+, and how far along each part is. The screens show sample content, and some were drawn by the phone's own code on a PC.</p>
       <nav class="jump" aria-label="On this page">
         <a href="#phone">Phone</a>
         <a href="#screen-and-shell">Screen and shell</a>
@@ -103,6 +105,8 @@
     <div class="wrap cap-grid">
       <h2>Screen and shell</h2>
       <ul class="caps">
+        <li><h3>Installer</h3><p>The system is one zip, installed from TWRP over whatever was on the phone. It checks the phone and itself before it erases anything. A second, optional zip adds more security tools during setup. <a href="./#zips">What is in each</a></p><span class="state is-on">Works</span></li>
+        <li><h3>Setup wizard</h3><p>Colours, Wi-Fi, city, sizes, gestures and passwords, with Orcinus.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#home">Metro home screen</a></h3><p>Live tiles, folders, a full app list, and tiles you can move.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#home">Status bar and recent apps</a></h3><p>A bar on every screen. Bixby shows what's open, with live previews.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#home">Pull-down panel</a></h3><p>Toggles, brightness, volume, quick actions and notifications.</p><span class="state is-test">Being tested</span></li>
@@ -112,11 +116,16 @@
         <li><h3>Emojis</h3><p>1,923 of them as line drawings, in the shell's own style.</p><span class="state is-on">Works</span></li>
         <li><h3>Auto-brightness</h3><p>Follows the room and remembers your corrections. In O²RCA, not in the desktop.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#charging">Charging while off</a></h3><p>Its own screen, one square for each per cent.</p><span class="state is-on">Works</span></li>
+        <li><h3>Deep sleep</h3><p>One real sleep worked. It stays off until many in a row do, so the battery runs down sooner than it should.</p><span class="state is-no">Not yet</span></li>
         <li><h3>9 V fast charging</h3><p>It charges at 5 V today.</p><span class="state is-no">Not yet</span></li>
       </ul>
     </div>
     <div class="wrap cap-shots">
       <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/wizard-colours.webp" alt="The colour step of the setup, in the pair called deep sea" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Setup</b>Orcinus and twelve pairs of colours.</figcaption>
+        </figure>
         <figure class="tool">
           <div class="phone"><img src="shots/apps.webp" alt="The app list: Metro tiles" loading="lazy" width="720" height="1480" /></div>
           <figcaption><b>Home screen</b>Live tiles you can move.</figcaption>
@@ -162,9 +171,9 @@
       <h2>Music and Bluetooth</h2>
       <ul class="caps">
         <li><h3><a href="phone.html#music">Music player</a></h3><p>Covers and titles from the file's tags, playing in the background, with controls on the lock and start screens.</p><span class="state is-on">Works</span></li>
-        <li><h3><a href="phone.html#music">Yandex Music</a></h3><p>An unofficial native app: lyrics, My Wave, search, artist and album pages, downloads. Full songs need Yandex Plus.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#music">Yandex Music</a></h3><p>An unofficial native app: lyrics, My Wave, search, artist and album pages, downloads. You sign in on Yandex's page; full songs and downloads need Yandex Plus. Not made or endorsed by Yandex.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#music">Bluetooth headphones</a></h3><p>Sound moves to them when they connect, with one volume slider.</p><span class="state is-on">Works</span></li>
-        <li><h3><a href="phone.html#music">Galaxy Buds controls</a></h3><p>Battery, noise control, equalizer, touch and call options, find my buds. Tested with Buds2 Pro only.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="phone.html#music">Galaxy Buds controls</a></h3><p>Battery, noise control, equalizer, touch and call options, find my buds. Tested with Buds2 Pro only. Not made or endorsed by Samsung.</p><span class="state is-on">Works</span></li>
         <li><h3>Headphone buttons</h3><p>Play, pause, next and previous.</p><span class="state is-test">Being tested</span></li>
         <li><h3><a href="phone.html#music">Bluetooth keyboards, mice and game pads</a></h3><p>The page can pair them. We haven't tried real ones yet.</p><span class="state is-test">Being tested</span></li>
       </ul>
@@ -283,15 +292,24 @@
     <div class="wrap cap-grid">
       <h2>Files and Linux</h2>
       <ul class="caps">
+        <li><h3>Mimic</h3><p>One cable, and the phone is what the computer lacks: internet, a keyboard and trackpad, or a USB stick from 4 to 128 GB.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Files over the cable</h3><p>MTP, both ways, for the phone and its memory card.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Memory card</h3><p>The S9+'s own slot, for reading and writing.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#files">File manager</a></h3><p>Create, move, trash, edit text, and open photos, music and video, decoded in hardware.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#files">Linux apps</a></h3><p>Installed Linux apps, each fitted to the phone's screen.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="studio.html">Apps of your own</a></h3><p>Made on a PC in O²RCA Studio, our own IDE, and drawn by the shell. They have full rights on the phone, so only put code there that you trust. Studio isn't out yet.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="tools.html#terminal">Terminal</a></h3><p>xterm-compatible: nano, vim, htop and ssh work.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#files">Boot Drive</a></h3><p>The phone as a bootable USB drive for an ISO. We haven't booted a computer from this page yet.</p><span class="state is-test">Being tested</span></li>
+        <li><h3><a href="./#zips">Security tools</a></h3><p>39 in the system and 114 more in the second zip. We haven't tried every one. The ones in Radio need a receiver on the USB port.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Storage encryption</h3><p>Optional. Prototyped on a PC, nothing on the phone yet.</p><span class="state is-no">Not yet</span></li>
       </ul>
     </div>
     <div class="wrap cap-shots">
       <div class="tool-rail" data-rail>
+        <figure class="tool">
+          <div class="phone"><img src="shots/mimic.webp" alt="Mimic: switches for internet, keyboard and trackpad, files, a stick to write on, a live stick and an image as a drive" loading="lazy" width="720" height="1480" /></div>
+          <figcaption><b>Mimic</b>What the phone is for the computer it is plugged into.</figcaption>
+        </figure>
         <figure class="tool">
           <div class="phone"><img src="shots/files.webp" alt="The file manager in a folder of test media" loading="lazy" width="720" height="1480" /></div>
           <figcaption><b>Files</b>Browse, move and open.</figcaption>
@@ -320,7 +338,9 @@
     <div class="wrap cap-grid">
       <h2>Desktop</h2>
       <ul class="caps">
-        <li><h3><a href="desktop.html">KDE Plasma</a></h3><p>On a monitor over USB-C, or on the phone's own screen.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="desktop.html">KDE Plasma</a></h3><p>On a monitor over USB-C.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="desktop.html">GNOME</a></h3><p>On the phone's own screen, where a finger has to be enough.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Two locks</h3><p>The phone locks when you enter or leave the desktop, and the desktop locks by itself.</p><span class="state is-test">Being tested</span></li>
         <li><h3><a href="desktop.html">Trackpad and keyboard</a></h3><p>The phone becomes both for the big screen.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="desktop.html">Desktop in a browser</a></h3><p>Over the USB cable: 1080p, 60 fps, keyboard and mouse.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="desktop.html">Wireless to a PC</a></h3><p>Miracast to a computer running O²RCA's receiver.</p><span class="state is-on">Works</span></li>
@@ -334,7 +354,7 @@
           <figcaption><b>Plasma on a monitor</b>Over USB-C, from the same phone.</figcaption>
         </figure>
         <figure class="tool">
-          <div class="phone"><img src="shots/desktop-phone.webp" alt="KDE Plasma on the phone's own screen" loading="lazy" width="720" height="1480" /></div>
+          <div class="phone"><img src="shots/gnome-phone.webp" alt="GNOME on the phone's own screen: the folder with the security tools" loading="lazy" width="720" height="1480" /></div>
           <figcaption><b>Plasma on the phone</b>The full desktop, on the small screen.</figcaption>
         </figure>
       </div>
@@ -382,13 +402,15 @@
       <a href="phone.html">Phone</a>
       <a href="tools.html">Tools</a>
       <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
       <a href="news.html">What's new</a>
+      <a href="test.html">First test</a>
       <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
       <a href="mailto:o2rca.xyz@gmail.com">o2rca.xyz@gmail.com</a>
     </nav>
   </div>
 </footer>
 
-<script src="app.js?v=20261224l"></script>
+<script src="app.js?v=20261228f"></script>
 </body>
 </html>

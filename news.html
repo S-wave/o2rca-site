@@ -20,8 +20,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<script src="colours.js?v=20261224l"></script>
-<link rel="stylesheet" href="styles.css?v=20261224l" />
+<script src="colours.js?v=20261228f"></script>
+<link rel="stylesheet" href="styles.css?v=20261228f" />
 </head>
 <body>
 
@@ -36,7 +36,9 @@
       <a href="phone.html">Phone</a>
       <a href="tools.html">Tools</a>
       <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
       <a href="news.html" aria-current="page">New</a>
+      <a href="test.html">Test</a>
     </nav>
     <div class="nav-actions">
       <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
@@ -51,11 +53,65 @@
   <section class="section first" id="new">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Latest update · 24 December</p>
+        <p class="eyebrow">Latest update · 28 December</p>
         <h1>What changed.</h1>
-        <p class="lead">Everything below runs on the S9+ today, unless it says otherwise.</p>
+        <p class="lead">How far along each part is: <a href="capabilities.html">Capabilities</a>.</p>
       </div>
 
+      <div class="changes">
+        <div class="change-group">
+          <h3>Installing</h3>
+          <ul>
+            <li><b>Two zips.</b> The first installs O²RCA from TWRP on a Galaxy S9+, over Android or anything else. The second is optional and adds security tools. <a class="more" href="./#installer">See the first start</a></li>
+            <li><b>A box to open.</b> You tear the seal, Orcinus the orca asks his questions, and at the end you peel the film off.</li>
+            <li><b>A first test.</b> For a few people with the right phone. <a class="more" href="test.html">Ask to join</a></li>
+            <li><b>Pods.</b> Versions are named the way orca families are: A1, A2 and so on for us, B1 for testers.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Phone and computer</h3>
+          <ul>
+            <li><b>Mimic.</b> One cable, and the phone is what the computer lacks: internet, a keyboard and trackpad, a drive or a USB stick. <a class="more" href="capabilities.html#files-and-linux">See it</a></li>
+            <li><b>Files, both ways.</b> MTP for the phone and its memory card.</li>
+            <li><b>A stick of your size.</b> 4 to 128 GB, made on the phone, for the computer to write on.</li>
+            <li><b>A touchpad with gestures.</b> Full screen, for a monitor or for the computer on the cable, with a new keyboard beside it.</li>
+            <li><b>Keyboards and mice.</b> The shell takes them, over USB or Bluetooth.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Studio</h3>
+          <ul>
+            <li><b>Our own IDE.</b> Draw an app, write what it does in C, and put it on the phone as a tile. <a class="more" href="studio.html">See Studio</a></li>
+            <li><b>Orcinus for everyone.</b> The orca from the setup is a part for any app, with ten faces.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Every day</h3>
+          <ul>
+            <li><b>Taps that count.</b> Quick taps were lost, and tiles froze when you swiped back and forth. Both are fixed.</li>
+            <li><b>The memory card.</b> The slot works, for reading and writing.</li>
+            <li><b>A volume bar with steps.</b> Tap a step, or hold the button and it speeds up.</li>
+            <li><b>Our own sounds.</b> Glass and neon, made for the shell.</li>
+            <li><b>Locked from the start.</b> The phone starts on its lock screen, and locks when you go to the desktop or come back.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Under the hood</h3>
+          <ul>
+            <li><b>Frozen starts.</b> Some starts stopped after half a minute. The cause was a processor driver, and the new kernel fixes it.</li>
+            <li><b>GNOME on the phone, Plasma on a monitor.</b> Each where it is easier to use.</li>
+            <li><b>A plain start.</b> The logo, then the system. No animation.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <details class="earlier">
+        <summary>Earlier: 24 December</summary>
       <div class="changes">
         <div class="change-group">
           <h3>Look</h3>
@@ -74,27 +130,21 @@
             <li><b>A new keyboard.</b> No dead gaps between keys, and three suggestions as you type. <a class="more" href="capabilities.html#screen-and-shell">See it</a></li>
             <li><b>A Home button you press.</b> A hard press low in the middle of the screen goes home.</li>
             <li><b>Screenshots.</b> Power and volume down. They land in Pictures.</li>
-            <li><b>The panel, over anything.</b> It now pulls down over Linux apps too, and you choose its tiles. Still being tested.</li>
+            <li><b>The panel, over anything.</b> It now pulls down over Linux apps too, and you choose its tiles.</li>
           </ul>
         </div>
 
         <div class="change-group">
-          <h3>New apps, being tested</h3>
+          <h3>New apps</h3>
           <ul>
-            <li><b>Maps.</b> An unofficial client for Yandex Maps, with search, routes and transit. Offline regions come from OpenStreetMap. No GPS position yet. <a class="more" href="capabilities.html#apps">See it</a></li>
+            <li><b>Maps.</b> An unofficial client for Yandex Maps, with search, routes and transit. Offline regions come from OpenStreetMap. <a class="more" href="capabilities.html#apps">See it</a></li>
             <li><b>Web.</b> Our own browser, built on Qt WebEngine.</li>
-            <li><b>Discord.</b> An unofficial client for chats, reactions and profiles, not made or endorsed by Discord. Discord doesn't allow such clients and may disable accounts that use them. <a class="more" href="capabilities.html#apps">See it</a></li>
+            <li><b>Discord.</b> An unofficial client for chats, reactions and profiles. <a class="more" href="capabilities.html#apps">See it</a></li>
           </ul>
         </div>
 
-        <div class="change-group wip">
-          <h3>In progress</h3>
-          <ul>
-            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
-            <li><b>Optional storage encryption.</b> Planned and prototyped on a PC. Nothing on the phone yet.</li>
-          </ul>
-        </div>
       </div>
+      </details>
 
       <details class="earlier">
         <summary>Earlier: 23 December</summary>
@@ -147,9 +197,8 @@
         <div class="change-group">
           <h3>Messages and calls</h3>
           <ul>
-            <li><b>A Messages app.</b> O²RCA's own SMS app and live tile, over the phone's own modem. Texts arrive and display properly, Armenian and Cyrillic included. Sending was still being tested. (Since then, it works too.)</li>
+            <li><b>A Messages app.</b> O²RCA's own SMS app and live tile, over the phone's own modem. Texts arrive and display properly, Armenian and Cyrillic included.</li>
             <li><b>Better calls.</b> Hold works. The ringtone stops when the call ends, and a volume button silences it. Calls that connected without sound are fixed.</li>
-            <li><b>Known problem.</b> After a call, the modem can go quiet. O²RCA notices and restarts it, but texts can stop until the phone restarts. Not fixed yet.</li>
           </ul>
         </div>
 
@@ -157,7 +206,7 @@
           <h3>The shell</h3>
           <ul>
             <li><b>A status bar, always there.</b> Time, Bluetooth, Wi-Fi, signal and battery at the top of every screen.</li>
-            <li><b>A pull-down panel.</b> Toggles for Wi-Fi, Bluetooth, mobile data, flashlight and rotation, brightness and volume, quick run, terminal, screenshot, lock, and your notifications. New, and still being tested.</li>
+            <li><b>A pull-down panel.</b> Toggles for Wi-Fi, Bluetooth, mobile data, flashlight and rotation, brightness and volume, quick run, terminal, screenshot, lock, and your notifications.</li>
             <li><b>Recent apps.</b> Bixby shows what's open, with live previews.</li>
             <li><b>Linux apps on the phone.</b> A tile that lists every installed Linux app and runs it fitted to the phone's screen.</li>
           </ul>
@@ -168,7 +217,7 @@
           <ul>
             <li><b>A file manager.</b> Create files and folders, edit text, select and move, open photos, music and video, with hardware video decoding.</li>
             <li><b>A file picker for everything.</b> Other pages and programs can ask for a file or folder through it.</li>
-            <li><b>Boot Drive.</b> The phone acts as a bootable USB drive for an ISO, and shows up on a computer as O²RCA. New: we have not booted a computer from it yet.</li>
+            <li><b>Boot Drive.</b> The phone acts as a bootable USB drive for an ISO, and shows up on a computer as O²RCA.</li>
           </ul>
         </div>
 
@@ -176,7 +225,7 @@
           <h3>Desktop and casting</h3>
           <ul>
             <li><b>Desktop in a browser.</b> Plug the phone into a computer and the Plasma desktop opens in its browser, at 1080p and 60 fps, with keyboard and mouse.</li>
-            <li><b>Wireless desktop to a PC.</b> Miracast from the Desktop tile to a computer running O²RCA's receiver works. TVs don't connect yet.</li>
+            <li><b>Wireless desktop to a PC.</b> Miracast from the Desktop tile to a computer running O²RCA's receiver works.</li>
           </ul>
         </div>
 
@@ -190,13 +239,6 @@
           </ul>
         </div>
 
-        <div class="change-group wip">
-          <h3>In progress</h3>
-          <ul>
-            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
-            <li><b>Optional storage encryption.</b> Planned and prototyped on a PC. Nothing on the phone yet.</li>
-          </ul>
-        </div>
       </div>
       </details>
 
@@ -251,13 +293,6 @@
           </ul>
         </div>
 
-        <div class="change-group wip">
-          <h3>In progress</h3>
-          <ul>
-            <li><b>Wireless desktop over Miracast.</b> Wi-Fi Direct and hardware 1080p H.264 encoding work. (Since then, casting to a PC works too.)</li>
-            <li><b>NFC intercom key.</b> The driver for the phone's NFC chip is outlined. It does not work yet.</li>
-          </ul>
-        </div>
       </div>
       </details>
     </div>
@@ -283,13 +318,15 @@
       <a href="phone.html">Phone</a>
       <a href="tools.html">Tools</a>
       <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
       <a href="news.html">What's new</a>
+      <a href="test.html">First test</a>
       <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
       <a href="mailto:o2rca.xyz@gmail.com">o2rca.xyz@gmail.com</a>
     </nav>
   </div>
 </footer>
 
-<script src="app.js?v=20261224l"></script>
+<script src="app.js?v=20261228f"></script>
 </body>
 </html>

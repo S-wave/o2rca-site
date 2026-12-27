@@ -353,6 +353,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
    ============================================================ */
 @media (max-width: 459px) {
   .brand .wordmark { display: none; }
+  .nav-links { gap: 8px; font-size: 13px; }   /* seven pages in one row */
 }
 
 /* ============================================================
@@ -534,3 +535,58 @@ h1 { font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; font-size: cla
 .cap-shots .wide-rail { grid-auto-columns: auto; align-items: end; justify-content: start; }
 .wide-rail .tool:first-child { width: min(78vw, 760px); }
 .wide-rail .tool:last-child { width: 180px; }
+
+/* what is in each zip: a table on wide screens, two columns under each heading on phones */
+.zips { scroll-margin-top: 90px; width: 100%; margin: 48px 0 20px; border-collapse: collapse; text-align: left; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+.zips caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.zips th, .zips td { padding: 16px 20px; vertical-align: top; font-weight: 400; border-bottom: 1px solid var(--line); }
+.zips tbody th { width: 17%; padding-left: 0; color: var(--ink); font-weight: 500; }
+.zips thead th { width: 41.5%; padding-top: 28px; padding-bottom: 28px; border: 1px solid var(--ink); }
+.zips thead th:nth-child(2) { background: var(--ink); color: var(--bg); }
+.zips thead th:nth-child(3) { color: var(--ink); }
+.zips thead .zip-corner { border: 0; }
+.zip-no { float: right; font-family: var(--display); font-size: 64px; line-height: 1; }
+.zip-name { display: block; font-size: 26px; line-height: 1.2; font-weight: 500; }
+.zip-size { display: block; margin-top: 6px; font-size: 15px; opacity: .75; }
+.zips td { border-left: 1px solid var(--line); }
+.zips td:last-child { border-right: 1px solid var(--line); }
+.zips .zip-empty { vertical-align: middle; text-align: center; color: var(--ink-3); background: repeating-linear-gradient(135deg, var(--line) 0 1px, transparent 1px 12px); }
+.zip-empty span { padding: 6px 14px; background: var(--bg); }
+.zips .zip-total th, .zips .zip-total td { padding-top: 40px; vertical-align: bottom; border-bottom-color: var(--ink); }
+.zips .zip-total b { font-family: var(--display); font-weight: 400; font-size: 44px; line-height: 1; color: var(--ink); }
+.zip-count { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+.zip-count b { min-width: 1.4em; color: var(--ink); font-size: 20px; line-height: 1.2; font-weight: 500; font-variant-numeric: tabular-nums; }
+.zip-count i { --s: 10px; width: calc(var(--n) * var(--s)); max-width: 100%; height: calc(var(--s) - 3px); color: var(--ink); background: repeating-linear-gradient(90deg, currentColor 0 calc(var(--s) - 3px), transparent 0 var(--s)); }
+.zip-none { color: var(--ink-3); }
+.zips details { display: inline; }
+.zips summary { display: inline-block; padding: 4px 0; color: var(--ink); cursor: pointer; list-style: none; white-space: nowrap; text-decoration: underline; text-decoration-color: var(--edge-3); text-underline-offset: 4px; }
+.zips summary::-webkit-details-marker { display: none; }
+.zips summary::after { content: " +"; }
+.zips details[open] summary::after { content: " \2212"; }
+@media (hover: hover) {
+  .zip-tools tr:not(.zip-total):hover :is(th, td, b, i, summary) { color: var(--bg); }
+  .zip-tools tr:not(.zip-total):hover { background: var(--ink); }
+  .zip-tools tr:not(.zip-total):hover th { padding-left: 20px; }
+}
+@media (max-width: 760px) {
+  .zips, .zips thead, .zips tbody { display: block; }
+  .zips tr { display: grid; grid-template-columns: 1fr 1fr; }
+  .zips th, .zips td, .zips tbody th, .zips thead th { width: auto; min-width: 0; padding: 12px; }
+  .zips tbody th { grid-column: 1 / -1; padding: 20px 0 4px; border: 0; }
+  .zips tbody td { padding: 0 12px 20px 0; border-left: 0; font-size: 14px; }
+  .zips td:last-child { border-right: 0; padding-right: 0; }
+  .zips .zip-wide { grid-column: 1 / -1; }
+  .zips .zip-empty, .zips .zip-corner { display: none; }
+  .zips thead th { padding: 16px 12px; }
+  .zip-no { float: none; display: block; font-size: 40px; margin-bottom: 14px; }
+  .zip-name { font-size: 20px; }
+  .zip-size { font-size: 14px; }
+  .zips .zip-total th { padding-top: 40px; }
+  .zips .zip-total td { padding-top: 8px; }
+  .zips .zip-total b { font-size: 32px; }
+  .zips { scroll-margin-top: 130px; }
+  .zips tbody:not(.zip-tools) th::after { content: "zip 1"; float: right; color: var(--ink-3); font-size: 14px; font-weight: 400; }
+  .zip-count { display: block; }
+  .zip-count i { --s: 5px; display: block; margin: 4px 0 8px; height: 5px; background: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 0 5px); }
+  .zip-tools tr:not(.zip-total):hover th { padding-left: 0; }
+}

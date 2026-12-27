@@ -23,8 +23,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
-<script src="colours.js?v=20261224l"></script>
-<link rel="stylesheet" href="styles.css?v=20261224l" />
+<script src="colours.js?v=20261228f"></script>
+<link rel="stylesheet" href="styles.css?v=20261228f" />
 </head>
 <body>
 
@@ -39,7 +39,9 @@
       <a href="phone.html">Phone</a>
       <a href="tools.html">Tools</a>
       <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
       <a href="news.html">New</a>
+      <a href="test.html">Test</a>
     </nav>
     <div class="nav-actions">
       <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
@@ -64,9 +66,8 @@
         </p>
         <div class="hero-cta">
           <a class="btn" href="capabilities.html">See what it can do</a>
-          <a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Follow the build</a>
+          <a class="btn btn-ghost" href="test.html">Test it</a>
         </div>
-        <p class="hero-note">The screenshots come from the phone. The music, map, chat, app list, Bluetooth and Buds screens show sample content.</p>
       </div>
 
       <div class="hero-stage" aria-label="O²RCA on the Galaxy S9+">
@@ -78,7 +79,7 @@
           <img src="shots/buds.webp" alt="The Buds page: battery, noise control and equalizer" width="720" height="1480" />
           <img src="shots/terminal.webp" alt="The terminal running top" width="720" height="1480" />
           <img src="shots/lock.webp" alt="The O²RCA lock screen with a large clock" width="720" height="1480" />
-          <img src="shots/desktop-phone.webp" alt="KDE Plasma running on the phone screen" width="720" height="1480" />
+          <img src="shots/mimic.webp" alt="Mimic: what the phone is for the computer it is plugged into" width="720" height="1480" />
         </div>
       </div>
     </div>
@@ -93,10 +94,65 @@
     </div>
   </section>
 
+  <section class="section" id="installer">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">New · 28 December</p>
+        <h2>Two zips. One is enough.</h2>
+        <p class="lead">The first is O²RCA itself: TWRP puts it on a Galaxy S9+, whatever was on it before. The second adds 114 more security tools, if you want them. Then you open the box, and Orcinus, the orca inside, takes you through the rest.</p>
+      </div>
+      <table class="zips" id="zips" role="table">
+        <caption>What each zip brings</caption>
+        <thead role="rowgroup">
+          <tr role="row">
+            <td role="cell" class="zip-corner"></td>
+            <th role="columnheader" scope="col"><span class="zip-no">1</span><span class="zip-name">O²RCA</span><span class="zip-size">3.4 GB · the whole system</span></th>
+            <th role="columnheader" scope="col"><span class="zip-no">2</span><span class="zip-name">More tools</span><span class="zip-size">2.3 GB · optional</span></th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row"><th role="rowheader" scope="row">Interface</th><td role="cell" class="zip-wide">Home and lock screen, pull-down panel, keyboard, settings, our own sounds and 1,923 emojis</td><td role="cell" class="zip-empty" rowspan="7"><span>Only tools in this one.</span></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Our apps</th><td role="cell" class="zip-wide">Phone, Messages, Music, Yandex Music, Maps, Discord, Files, browser, terminal</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Radios</th><td role="cell" class="zip-wide">Wi-Fi lab, monitor mode, Find a device, Bluetooth lab, the Flipper tile</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">On a cable</th><td role="cell" class="zip-wide">Mimic and Boot Drive</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Desktops</th><td role="cell" class="zip-wide">GNOME for the phone's screen, KDE Plasma for a monitor, Firefox, Chromium</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">For code</th><td role="cell" class="zip-wide">Python, C, C++, Java, Node.js, Ruby, Git</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">First start</th><td role="cell" class="zip-wide">The box, the film to peel off, and Orcinus</td></tr>
+        </tbody>
+        <tbody role="rowgroup" class="zip-tools">
+          <tr role="row" class="zip-total"><th role="rowheader" scope="row">Security tools</th><td role="cell"><b>39</b></td><td role="cell"><b>+114</b></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Recon</th><td role="cell"><span class="zip-count"><b>4</b><i style="--n:4" aria-hidden="true"></i></span>Nmap, Masscan, arp-scan, SSLScan</td><td role="cell"><span class="zip-count"><b>29</b><i style="--n:29" aria-hidden="true"></i></span>Amass, Sherlock, Maigret, RustScan, SpiderFoot <details><summary>and 24 more</summary>DNSenum, enum4linux-ng, Fierce, gau, h8mail, holehe, hping, httpx, ike-scan, Metagoofil, naabu, nbtscan, Netdiscover, onesixtyone, PhoneInfoga, Photon, Recon-ng, SMBMap, smtp-user-enum, SSLyze, Subfinder, THC IPv6, wafw00f, WhatWeb</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Web</th><td role="cell"><span class="zip-count"><b>5</b><i style="--n:5" aria-hidden="true"></i></span>sqlmap, Nikto, Gobuster, OWASP ZAP, WPScan</td><td role="cell"><span class="zip-count"><b>18</b><i style="--n:18" aria-hidden="true"></i></span>Nuclei, ffuf, Feroxbuster, dirsearch <details><summary>and 14 more</summary>Arjun, BeEF, Commix, Dalfox, DIRB, gowitness, JoomScan, jwt_tool, NoSQLMap, SIPp, SIPVicious, SSRFmap, swaks, XSSer</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Crack</th><td role="cell"><span class="zip-count"><b>4</b><i style="--n:4" aria-hidden="true"></i></span>Hashcat, Hydra, Medusa, Ncrack</td><td role="cell"><span class="zip-count"><b>5</b><i style="--n:5" aria-hidden="true"></i></span>hashID, Hash Identifier, Kerbrute, CeWL, Crunch</td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Wi-Fi</th><td role="cell"><span class="zip-count"><b>10</b><i style="--n:10" aria-hidden="true"></i></span>Aircrack-ng, Kismet, Bettercap, Wifite <details><summary>and 6 more</summary>Bully, hcxdumptool, hcxtools, macchanger, MDK4, Reaver</details></td><td role="cell"><span class="zip-count"><b>6</b><i style="--n:6" aria-hidden="true"></i></span>airgeddon, EAPHammer, Pixiewps <details><summary>and 3 more</summary>coWPAtty, crackle (Bluetooth), hostapd-mana</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Sniffing</th><td role="cell"><span class="zip-count"><b>5</b><i style="--n:5" aria-hidden="true"></i></span>Wireshark, Ettercap, mitmproxy, tcpdump, dsniff</td><td role="cell"><span class="zip-count"><b>6</b><i style="--n:6" aria-hidden="true"></i></span>Termshark, ngrep, p0f, Responder <details><summary>and 2 more</summary>mitm6, netsniff-ng</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Exploits</th><td role="cell"><span class="zip-count"><b>1</b><i style="--n:1" aria-hidden="true"></i></span>SearchSploit</td><td role="cell"><span class="zip-count"><b>8</b><i style="--n:8" aria-hidden="true"></i></span>pwntools, ROPgadget, Certipy <details><summary>and 5 more</summary>Coercer, CrackMapExec, Evil-WinRM, Sliver, Social-Engineer Toolkit</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Analysis</th><td role="cell"><span class="zip-count"><b>7</b><i style="--n:7" aria-hidden="true"></i></span>radare2, JADX, Binwalk, Volatility 3 <details><summary>and 3 more</summary>Foremost, GDB, Rizin</details></td><td role="cell"><span class="zip-count"><b>16</b><i style="--n:16" aria-hidden="true"></i></span>Frida, Autopsy, Cutter, ImHex <details><summary>and 12 more</summary>Apktool, checksec, ExifTool, Firmwalker, Jefferson, Mobile Verification Toolkit, objection, oletools, pwndbg, Stegseek, TestDisk, The Sleuth Kit</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Tunnels</th><td role="cell"><span class="zip-count"><b>3</b><i style="--n:3" aria-hidden="true"></i></span>Tor, OpenVPN, ProxyChains</td><td role="cell"><span class="zip-count"><b>5</b><i style="--n:5" aria-hidden="true"></i></span>KeePassXC, OnionShare, Chisel <details><summary>and 2 more</summary>age, mat2</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Radio</th><td role="cell" class="zip-none"><span aria-label="none">–</span></td><td role="cell"><span class="zip-count"><b>7</b><i style="--n:7" aria-hidden="true"></i></span>Gqrx, SDR++, rtl_433, HackRF <details><summary>and 3 more</summary>dump1090 (planes), inspectrum, multimon-ng</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Chips</th><td role="cell" class="zip-none"><span aria-label="none">–</span></td><td role="cell"><span class="zip-count"><b>8</b><i style="--n:8" aria-hidden="true"></i></span>flashrom, OpenOCD, PulseView, can-utils <details><summary>and 4 more</summary>AVRDUDE, esptool, minicom, sigrok</details></td></tr>
+          <tr role="row"><th role="rowheader" scope="row">Defence</th><td role="cell" class="zip-none"><span aria-label="none">–</span></td><td role="cell"><span class="zip-count"><b>6</b><i style="--n:6" aria-hidden="true"></i></span>ClamAV, Suricata, Lynis <details><summary>and 3 more</summary>chkrootkit, Gitleaks, rkhunter</details></td></tr>
+        </tbody>
+      </table>
+      <p class="fine center">One square is one tool. Open "more" for the other names.</p>
+      <div class="split">
+        <figure class="split-side">
+          <div class="phone"><video controls muted playsinline preload="none" poster="shots/wizard-seal.webp" width="720" height="1480" aria-label="The whole setup: a finger tears the seal, Orcinus asks about colours, Wi-Fi, city, sizes, gestures and passwords, and a film is peeled off the new home screen"><source src="shots/wizard.mp4" type="video/mp4" /></video></div>
+          <figcaption><span class="tag">The whole setup</span>80 seconds, no sound.</figcaption>
+        </figure>
+        <figure class="split-side">
+          <div class="phone"><img src="shots/wizard.webp" alt="Orcinus, a line-drawn orca, says: Off and on again. This time it is a plan." loading="lazy" width="720" height="1480" /></div>
+          <figcaption><span class="tag">Orcinus</span>He talks. You choose colours, Wi-Fi, sizes, sounds and passwords. No account.</figcaption>
+        </figure>
+      </div>
+      <p class="center" style="margin-top: 40px"><a class="btn" href="test.html">Ask to test it</a></p>
+    </div>
+  </section>
+
   <section class="section section-alt" id="colours">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">New · 24 December</p>
+        <p class="eyebrow">Colours</p>
         <h2>Two colours. Your two.</h2>
         <p class="lead">O²RCA draws everything as colour A on colour B. Pick a pair and the shell and its Linux apps change with it. Try it here: this whole site follows, with the same pairs as the phone.</p>
       </div>
@@ -138,7 +194,15 @@
         </a>
         <a class="door" href="news.html">
           <span class="door-pic"><img src="shots/ym-lyrics.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 34%" /></span>
-          <span class="door-text"><b>What's new</b>Latest changes, 24 December.</span>
+          <span class="door-text"><b>What's new</b>Latest changes, 28 December.</span>
+        </a>
+        <a class="door wide" href="studio.html">
+          <span class="door-pic"><img src="shots/studio-design.webp" alt="" loading="lazy" width="1600" height="1000" style="object-position: 40% 0%" /></span>
+          <span class="door-text"><b>Studio</b>Our own IDE. Draw an app, write it in C, put it on the phone.</span>
+        </a>
+        <a class="door" href="test.html">
+          <span class="door-pic"><img src="shots/wizard-seal.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 20%" /></span>
+          <span class="door-text"><b>First test</b>By invitation, for a few people with an S9+.</span>
         </a>
       </div>
     </div>
@@ -195,13 +259,15 @@
       <a href="phone.html">Phone</a>
       <a href="tools.html">Tools</a>
       <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
       <a href="news.html">What's new</a>
+      <a href="test.html">First test</a>
       <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
       <a href="mailto:o2rca.xyz@gmail.com">o2rca.xyz@gmail.com</a>
     </nav>
   </div>
 </footer>
 
-<script src="app.js?v=20261224l"></script>
+<script src="app.js?v=20261228f"></script>
 </body>
 </html>

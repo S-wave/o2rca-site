@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#050505" />
+<title>First test · O²RCA</title>
+<meta name="description" content="The first test of O²RCA for a few people with a Galaxy S9+: what you need, what you give up, and how to ask." />
+<meta property="og:title" content="First test · O²RCA" />
+<meta property="og:description" content="The first test of O²RCA for a few people with a Galaxy S9+: what you need, what you give up, and how to ask." />
+<meta property="og:image" content="https://o2rca.xyz/shots/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://o2rca.xyz/test.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://o2rca.xyz/test.html" />
+<meta property="og:site_name" content="O²RCA" />
+<meta property="og:image:alt" content="O²RCA running on a Samsung Galaxy S9+" />
+<link rel="icon" type="image/svg+xml" href="icon.svg?v=2" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
+<link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
+<script src="colours.js?v=20261228f"></script>
+<link rel="stylesheet" href="styles.css?v=20261228f" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg?v=2" alt="" width="32" height="35" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <nav class="nav-links" aria-label="Pages">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="phone.html">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
+      <a href="news.html">New</a>
+      <a href="test.html" aria-current="page">Test</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
+      <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a class="btn btn-sm" href="mailto:o2rca.xyz@gmail.com">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">First test · by invitation</p>
+      <h1>Try it on your S9+.</h1>
+      <p class="lead">So far O²RCA has run on one phone: ours. Now we'd like to see it on a few others. It is an early version, it erases the phone, and some things don't work. All of that is written down here, before you ask.</p>
+      <div class="hero-cta" style="margin-top: 28px"><a class="btn" href="mailto:o2rca.xyz@gmail.com?subject=First%20test&amp;body=I%20would%20like%20to%20test%20O%C2%B2RCA.%0A%0A1.%20Model%20of%20the%20phone%20%28Android%27s%20settings%2C%20%22About%20phone%22%29%3A%0A2.%20What%20runs%20on%20it%20now%2C%20and%20is%20TWRP%20on%20it%20already%3A%0A3.%20Have%20you%20installed%20a%20ROM%20before%2C%20and%20gone%20back%20to%20Samsung%27s%20software%3A%0A4.%20Which%20other%20phone%20do%20you%20use%20every%20day%3A%0A5.%20What%20would%20you%20try%20first%3A%0A%0APlease%20send%20no%20IMEI%2C%20serial%20number%20or%20phone%20number.%0A">Ask to test it</a><a class="btn btn-ghost" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Ask on Discord</a></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="need">
+    <div class="wrap">
+      <div class="changes">
+        <div class="change-group">
+          <h3>What you need</h3>
+          <ul>
+            <li><b>The right phone.</b> A Galaxy S9+, model SM-G965F, the one with the Exynos chip. The installer stops on every other model, and changes nothing there.</li>
+            <li><b>A second phone.</b> For your real calls, above all emergency calls. We have never tested those.</li>
+            <li><b>An unlocked bootloader, and TWRP.</b> Unlocking erases the phone. Samsung Pay and Secure Folder stop working for good, even if you go back to Samsung&#39;s software.</li>
+            <li><b>A memory card or a cable.</b> The system is a zip of 3.4 GB. The second zip, 2.3 GB, adds security tools, and you can leave it out. <a href="./#zips">What is in each</a></li>
+            <li><b>Nothing left on it.</b> Installing erases everything, and so does every new test version.</li>
+          </ul>
+        </div>
+
+        <div class="change-group wip">
+          <h3>What doesn&#39;t work</h3>
+          <ul>
+            <li><b>Android apps.</b> There are none. It runs Linux apps.</li>
+            <li><b>After a call.</b> The modem has gone quiet, and texts stopped until a restart.</li>
+            <li><b>Battery.</b> The phone doesn&#39;t sleep deeply yet, so it runs down sooner than with Android. It charges slowly, at 5 V.</li>
+            <li><b>Encryption.</b> The storage isn&#39;t encrypted. Whoever holds the phone can read it, so keep nothing private on it.</li>
+            <li><b>Parts of the phone.</b> NFC, fingerprint and iris don&#39;t work. There is no camera app of ours. GPS has not given us a position yet.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>How it goes</h3>
+          <ul>
+            <li><b>You ask.</b> With the model, and what is on the phone now. No IMEI or serial number.</li>
+            <li><b>We answer.</b> A few people at a time. If you are in, you get both zips and a guide.</li>
+            <li><b>You use it.</b> Try what you like. When something fails, a small program writes a report without names, numbers or networks. You read it, then you send it. Nothing is sent by itself.</li>
+            <li><b>You leave when you want.</b> Install another ROM from TWRP, or Samsung&#39;s software with a computer.</li>
+          </ul>
+        </div>
+
+        <div class="change-group">
+          <h3>Fair play</h3>
+          <ul>
+            <li><b>Your own networks.</b> The radio tools are for networks and devices that are yours, or whose owner said yes.</li>
+            <li><b>At your own risk.</b> Unlocking and installing can go wrong. We will help as well as we can, but we can&#39;t replace a phone.</li>
+            <li><b>Free.</b> The test costs nothing, and nobody is paid for it.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section next">
+    <div class="wrap">
+      <a class="next-link" href="capabilities.html"><span class="eyebrow">Next page</span><b>Capabilities</b><span>Everything it can do, and what isn't ready yet.</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg?v=2" alt="" width="22" height="24" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <p>A hand-written OS for the phone in your pocket.</p>
+    <nav class="footer-links" aria-label="Pages and contact">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="phone.html">Phone</a>
+      <a href="tools.html">Tools</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="studio.html">Studio</a>
+      <a href="news.html">What's new</a>
+      <a href="test.html">First test</a>
+      <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a href="mailto:o2rca.xyz@gmail.com">o2rca.xyz@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js?v=20261228f"></script>
+</body>
+</html>
