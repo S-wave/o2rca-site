@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
 <link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
 <script src="colours.js?v=20261228f"></script>
-<link rel="stylesheet" href="styles.css?v=20261228f" />
+<link rel="stylesheet" href="styles.css?v=20261229a" />
 </head>
 <body>
 
@@ -297,7 +297,7 @@
         <li><h3>Memory card</h3><p>The S9+'s own slot, for reading and writing.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#files">File manager</a></h3><p>Create, move, trash, edit text, and open photos, music and video, decoded in hardware.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#files">Linux apps</a></h3><p>Installed Linux apps, each fitted to the phone's screen.</p><span class="state is-on">Works</span></li>
-        <li><h3><a href="studio.html">Apps of your own</a></h3><p>Made on a PC in O²RCA Studio, our own IDE, and drawn by the shell. They have full rights on the phone, so only put code there that you trust. Studio isn't out yet.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="studio.html">Apps of your own</a></h3><p>Made on a PC in O²RCA Studio, our own IDE, and drawn by the shell. They have full rights on the phone, so only put code there that you trust. Written in C or C#. The C# runs without .NET, so NuGet packages don't work.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="tools.html#terminal">Terminal</a></h3><p>xterm-compatible: nano, vim, htop and ssh work.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone.html#files">Boot Drive</a></h3><p>The phone as a bootable USB drive for an ISO. We haven't booted a computer from this page yet.</p><span class="state is-test">Being tested</span></li>
         <li><h3><a href="./#zips">Security tools</a></h3><p>39 in the system and 114 more in the second zip. We haven't tried every one. The ones in Radio need a receiver on the USB port.</p><span class="state is-test">Being tested</span></li>
@@ -378,7 +378,7 @@
       <h2>A whole OS, not an app.</h2>
       <p class="lead">O²RCA replaces the phone's stock software. Power on, and its own interface comes up, written in C and drawn with OpenGL ES straight to the display.</p>
       <p>Underneath sits a mainline Linux base with the open Panfrost GPU driver. O²RCA talks to the hardware through the same services a desktop uses: DRM for the display, PipeWire for sound, oFono for the modem. That is what lets a full desktop share the phone with the O²RCA interface.</p>
-      <p>The hard parts are done by hand: a monitor-mode patch for the phone's Wi-Fi driver, a watchdog that wakes a stalled panel, a hardware combo that always restarts the shell, a kernel fix that stops the GPU reading stale data out of the CPU's caches.</p>
+      <p>The hard parts are our own: a monitor-mode patch for the phone's Wi-Fi driver, a watchdog that wakes a stalled panel, a hardware combo that always restarts the shell, a kernel fix that stops the GPU reading stale data out of the CPU's caches.</p>
     </div>
   </section>
 
@@ -396,7 +396,7 @@
       <img class="mark" src="logo.svg?v=2" alt="" width="22" height="24" />
       <span class="wordmark">O<sup>2</sup>RCA</span>
     </a>
-    <p>A hand-written OS for the phone in your pocket.</p>
+    <p>It's Arch btw :3</p>
     <nav class="footer-links" aria-label="Pages and contact">
       <a href="capabilities.html">Capabilities</a>
       <a href="phone.html">Phone</a>

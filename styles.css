@@ -316,6 +316,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .desk-gallery { display: grid; gap: 48px; margin-top: 110px; align-items: center; }
 .desk-gallery figure { margin: 0; }
 .desk-gallery .phone { max-width: 240px; }
+.desk-gallery.two-codes { margin-top: 72px; align-items: start; }
 .desk-gallery figcaption { margin: 20px auto 0; max-width: 420px; text-align: center; color: var(--ink-2); font-size: 15px; }
 .desk-gallery figcaption b { display: block; color: var(--ink); font-weight: 500; font-size: 18px; margin-bottom: 4px; }
 .screen { border: 8px solid #151515; border-radius: 10px; box-shadow: 0 0 0 1px #2c2c2b, 0 30px 80px -30px rgba(0,0,0,.95); background: #000; }
@@ -366,6 +367,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
   .split { grid-template-columns: 1fr 1fr; }
   .desk-points { grid-template-columns: repeat(3, 1fr); gap: 32px; }
   .desk-gallery { grid-template-columns: 1fr 2fr; gap: 56px; }
+  .desk-gallery.two-codes { grid-template-columns: 1fr 1fr; gap: 40px; }
   .changes { grid-template-columns: 1fr 1fr; column-gap: 56px; row-gap: 44px; }
   .feature-list { grid-template-columns: 1fr 1fr; column-gap: 40px; }
   .status-grid { grid-template-columns: 1fr 1fr; column-gap: 40px; }
