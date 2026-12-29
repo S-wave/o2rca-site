@@ -15,14 +15,14 @@
 - Display: auto-brightness, and a slider that covers the panel's full range.
 - Charging: its own charging screen when the phone charges switched off (a hundred squares, one per per cent), run from the boot image. It charges at 5 V with up to 3 A (15 W) from a USB-C charger; Samsung's own 9 V chargers give up to 10 W for now.
 - Terminal: xterm-compatible, runs nano, vim and htop.
-- Installing: two zips. The first (3.4 GB) is the system and is installed from TWRP on a Galaxy S9+ (SM-G965F); the second (2.3 GB) is optional and adds 114 security tools during setup to the 39 in the system. After the install comes a setup wizard with a line-drawn orca, Orcinus. A first test for a few people, by invitation: https://o2rca.xyz/test.html
+- Installing: two zips. The first (3.4 GB) is the system and is installed from TWRP on a Galaxy S9+ (SM-G965F); the second (2.3 GB) is optional and adds 114 security tools during setup to the 39 in the system. After the install comes a setup wizard with a line-drawn orca, Orcinus. A first test for a few people, by invitation: https://o2rca.xyz/test
 - Mimic: over one USB cable the phone is internet, a keyboard and trackpad, a drive, a USB stick (4 to 128 GB) or its own files over MTP for a computer (being tested).
 - Desktop mode: KDE Plasma on an external monitor, GNOME on the phone (being tested), with the phone as trackpad and keyboard, plus Arch (BlackArch) security tooling. It also opens in a computer's browser over USB (1080p, 60 fps), and casts over Miracast to a PC running O²RCA's receiver (TVs not yet).
-- O²RCA Studio: our own IDE for a Linux PC, in the manner of Windows Forms. Draw a form from 43 parts, write C or C# (classes, generics, LINQ, exceptions, async/await; translated to plain C, no .NET and no NuGet), run it on the PC or on the phone, set breakpoints, and give the app a tile. Apps are drawn by the phone's shell. Free, MIT licence, source at https://github.com/S-wave/o2rca-studio . Page: https://o2rca.xyz/studio.html
+- O²RCA Studio: our own IDE for a Linux PC, in the manner of Windows Forms. Draw a form from 43 parts, write C or C# (classes, generics, LINQ, exceptions, async/await; translated to plain C, no .NET and no NuGet), run it on the PC or on the phone, set breakpoints, and give the app a tile. Apps are drawn by the phone's shell. Free, MIT licence, source at https://github.com/S-wave/o2rca-studio . Page: https://o2rca.xyz/studio
 - Under the hood: GPU glitches fixed (the GPU read stale data from CPU caches; fixed in the shell and kernel #12), slow deep sound fixed (audio DSP clock floor), USB connection kept (kernel #11).
 - In progress: NFC intercom key (card emulation), optional storage encryption (prototype only), Miracast to TVs.
 - No ads, no app store, no accounts.
 
 Site: https://o2rca.xyz/
-Pages: https://o2rca.xyz/test.html, https://o2rca.xyz/capabilities.html, https://o2rca.xyz/phone.html, https://o2rca.xyz/tools.html, https://o2rca.xyz/desktop.html, https://o2rca.xyz/studio.html, https://o2rca.xyz/news.html
-Community: https://discord.com/invite/KraFxSAY
+Pages: https://o2rca.xyz/test, https://o2rca.xyz/capabilities, https://o2rca.xyz/phone, https://o2rca.xyz/tools, https://o2rca.xyz/desktop, https://o2rca.xyz/studio, https://o2rca.xyz/news
+Community: https://discord.com/widget?id=1582377158905561100

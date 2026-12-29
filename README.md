@@ -21,9 +21,17 @@ Fonts and relative paths need to be served over HTTP (opening `index.html` direc
 load it without CSS/fonts):
 
 ```bash
-python3 -m http.server 8777
+python3 -c "
+import http.server as h, os
+class S(h.SimpleHTTPRequestHandler):
+    def translate_path(s, p):
+        p = super().translate_path(p); return p + '.html' if os.path.isfile(p + '.html') else p
+h.ThreadingHTTPServer(('127.0.0.1', 8777), S).serve_forever()"
 # then open http://127.0.0.1:8777/
 ```
+
+Links are written without `.html` (`o2rca.xyz/test`): GitHub Pages adds it, and so does this little server.
+The long addresses keep working.
 
 The header and footer are repeated in every page: change them in all of them, and raise `?v=` in all of
 them when `styles.css` or `app.js` changes.

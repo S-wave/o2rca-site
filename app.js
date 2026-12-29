@@ -20,10 +20,10 @@
 
   // The site used to be one long page: old links such as /#music go to the page that has it now.
   if (document.getElementById("explore")) {
-    var moved = { "new": "news.html", home: "phone.html#home", calls: "phone.html#calls", files: "phone.html#files",
-      charging: "phone.html#charging", music: "phone.html#music", yandex: "phone.html#music", buds: "phone.html#music",
-      tools: "tools.html#tools", flipper: "tools.html#flipper", terminal: "tools.html#terminal", desktop: "desktop.html",
-      system: "capabilities.html#system", status: "capabilities.html" };
+    var moved = { "new": "news", home: "phone#home", calls: "phone#calls", files: "phone#files",
+      charging: "phone#charging", music: "phone#music", yandex: "phone#music", buds: "phone#music",
+      tools: "tools#tools", flipper: "tools#flipper", terminal: "tools#terminal", desktop: "desktop",
+      system: "capabilities#system", status: "capabilities" };
     var to = moved[location.hash.slice(1)];
     if (to) location.replace(to);
   }
