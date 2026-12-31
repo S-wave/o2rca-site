@@ -4,10 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#050505" />
-<title>O²RCA (O2RCA): a Linux phone OS with a full desktop</title>
-<meta name="description" content="O²RCA is an independent Linux OS for the Galaxy S9+. Calls, texts and music in your pocket, a full desktop when you plug in a monitor, and Wi-Fi and Bluetooth tools that need no dongle." />
+<title>O²RCA (O2RCA): a Linux phone OS for the Samsung Galaxy S9+</title>
+<meta name="description" content="O²RCA is an independent Linux OS for the Samsung Galaxy S9+. It replaces Android: a phone in your pocket, a full desktop on a monitor, and Wi-Fi tools without a dongle." />
 <meta property="og:title" content="O²RCA" />
-<meta property="og:description" content="Not Android. Its own OS, with a Linux desktop for your monitor. For the Galaxy S9+." />
+<meta property="og:description" content="Not Android. Its own OS, with a Linux desktop for your monitor. For the Samsung Galaxy S9+." />
 <meta property="og:image" content="https://o2rca.xyz/shots/og.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://o2rca.xyz/" />
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="O²RCA" />
 <meta property="og:image:alt" content="O²RCA running on a Samsung Galaxy S9+" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"O²RCA","alternateName":["O2RCA","ORCA OS","O2RCA OS"],"url":"https://o2rca.xyz/","applicationCategory":"OperatingSystem","operatingSystem":"Linux","description":"An independent Linux phone OS with a Metro-style interface. On the outside it is a calm black-and-white phone; on a monitor it is a full desktop, and its Wi-Fi and Bluetooth tools use the phone's own chips, without a dongle. Runs on the Samsung Galaxy S9+ with a mainline kernel, with phone calls, its own Messages app, a music player, an unofficial Yandex Music app, Galaxy Buds controls, Wi-Fi monitor mode, client hunting, a Bluetooth lab, a file manager, Boot Drive, Linux apps, a full terminal and a KDE Plasma desktop mode that also casts to a browser or over Miracast.","image":"https://o2rca.xyz/shots/og.png","screenshot":["https://o2rca.xyz/shots/home.webp","https://o2rca.xyz/shots/apps.webp","https://o2rca.xyz/shots/panel.webp","https://o2rca.xyz/shots/messages.webp","https://o2rca.xyz/shots/files.webp","https://o2rca.xyz/shots/wifi.webp","https://o2rca.xyz/shots/desktop.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://discord.com/widget?id=1582377158905561100"]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://o2rca.xyz/#site","url":"https://o2rca.xyz/","name":"O²RCA","alternateName":["O2RCA","o2rca.xyz"],"inLanguage":"en","about":{"@id":"https://o2rca.xyz/#os"}},{"@type":"SoftwareApplication","@id":"https://o2rca.xyz/#os","name":"O²RCA","alternateName":["O2RCA","O2RCA OS","ORCA OS"],"url":"https://o2rca.xyz/","applicationCategory":"OperatingSystem","operatingSystem":"Linux","description":"An independent Linux operating system for the Samsung Galaxy S9+ (SM-G965F). It replaces Android and has its own Metro-style interface and apps: calls, texts, camera, music, maps, files and a terminal. On a monitor it is a full KDE Plasma desktop. Its Wi-Fi monitor mode, client hunting and Bluetooth tools use the phone's own chips, without a dongle.","availableOnDevice":"Samsung Galaxy S9+ (SM-G965F, Exynos 9810)","processorRequirements":"Samsung Exynos 9810","softwareRequirements":"Samsung Galaxy S9+, model SM-G965F, with an unlocked bootloader and TWRP","fileSize":"3.4 GB","softwareVersion":"A42","dateModified":"2026-12-31","downloadUrl":"https://o2rca.xyz/download","releaseNotes":"https://o2rca.xyz/download#update","softwareHelp":{"@type":"CreativeWork","url":"https://o2rca.xyz/about"},"image":"https://o2rca.xyz/shots/og.png","screenshot":["https://o2rca.xyz/shots/home.webp","https://o2rca.xyz/shots/apps.webp","https://o2rca.xyz/shots/panel.webp","https://o2rca.xyz/shots/messages.webp","https://o2rca.xyz/shots/files.webp","https://o2rca.xyz/shots/wifi.webp","https://o2rca.xyz/shots/desktop.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://github.com/S-wave/o2rca-site","https://discord.com/widget?id=1582377158905561100"]}]}
 </script>
 <link rel="icon" type="image/svg+xml" href="icon.svg?v=2" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
@@ -59,7 +59,7 @@
         <h1 class="hero-title"><span class="wordmark">O<sup>2</sup>RCA</span></h1>
         <p class="hero-tagline">Not Android. Its own OS.<br /><span class="dim">With a Linux desktop for your monitor.</span></p>
         <p class="hero-sub">
-          An independent Linux OS for the Galaxy S9+, with its own interface and its own apps for
+          An independent Linux OS for the Samsung Galaxy S9+, with its own interface and its own apps for
           calls, texts, music and maps. Its <span style="white-space:nowrap">Wi-Fi</span> and Bluetooth tools
           need no dongle. One zip installs it.
         </p>
@@ -193,7 +193,7 @@
         </a>
         <a class="door" href="news">
           <span class="door-pic"><img src="shots/ym-lyrics.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 34%" /></span>
-          <span class="door-text"><b>What's new</b>Latest changes, 28 December.</span>
+          <span class="door-text"><b>What's new</b>What changed, newest first.</span>
         </a>
         <a class="door wide" href="studio">
           <span class="door-pic"><img src="shots/studio-design.webp" alt="" loading="lazy" width="1600" height="1000" style="object-position: 40% 0%" /></span>
@@ -215,6 +215,7 @@
         <p class="lead">
           A Flipper Zero looks like a little pet. O²RCA looks like a plain phone.
           The everyday phone is the cover, and the tools sit one tap underneath it.
+          <a class="more" href="about">What it is, in short</a>
         </p>
       </div>
 
@@ -254,6 +255,7 @@
     </a>
     <p>It's Arch btw :3</p>
     <nav class="footer-links" aria-label="Pages and contact">
+      <a href="about">About</a>
       <a href="capabilities">Capabilities</a>
       <a href="phone">Phone</a>
       <a href="tools">Tools</a>

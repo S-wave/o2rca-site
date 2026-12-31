@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#050505" />
+<title>About O²RCA (O2RCA): what it is and which phone it runs on</title>
+<meta name="description" content="What O²RCA is: an independent Linux OS for the Samsung Galaxy S9+ (SM-G965F). What it is built on, what it is not, and answers to common questions." />
+<meta property="og:title" content="About O²RCA (O2RCA): what it is and which phone it runs on" />
+<meta property="og:description" content="What O²RCA is: an independent Linux OS for the Samsung Galaxy S9+ (SM-G965F). What it is built on, what it is not, and answers to common questions." />
+<meta property="og:image" content="https://o2rca.xyz/shots/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://o2rca.xyz/about" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://o2rca.xyz/about" />
+<meta property="og:site_name" content="O²RCA" />
+<meta property="og:image:alt" content="O²RCA running on a Samsung Galaxy S9+" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","url":"https://o2rca.xyz/about","mainEntity":[{"@type":"Question","name":"Which phones does O²RCA run on?","acceptedAnswer":{"@type":"Answer","text":"One: the Samsung Galaxy S9+ with the Exynos chip, model SM-G965F. The installer stops on every other phone and changes nothing there."}},{"@type":"Question","name":"Is there an O²RCA for the Galaxy A51?","acceptedAnswer":{"@type":"Answer","text":"No. The first prototype ran on an A51 in December 2026, and older pages still name it. The S9+ took its place in the same month, and every version there is to download is for the S9+."}},{"@type":"Question","name":"Is it Android, or an Android ROM?","acceptedAnswer":{"@type":"Answer","text":"No. It is a Linux system that takes Android's place on the phone. Android apps don't run on it. Linux apps do, and so do its own."}},{"@type":"Question","name":"Is it an app or a launcher?","acceptedAnswer":{"@type":"Answer","text":"No. It is the whole system. The phone starts with it, and the interface draws straight to the display."}},{"@type":"Question","name":"What is it built on?","acceptedAnswer":{"@type":"Answer","text":"On ztOS by Zerone Laboratories, which brought Arch Linux ARM to the S9+. The kernel is mainline Linux with drivers and patches for this phone. The interface, the phone's apps and the installer are O²RCA's own."}},{"@type":"Question","name":"Is it still a phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Calls, texts and mobile data go over the S9+'s own modem."}},{"@type":"Question","name":"Do the tools need a dongle or a second board?","acceptedAnswer":{"@type":"Answer","text":"No. Wi-Fi monitor mode, client hunting and the Bluetooth lab use the chips inside the S9+."}},{"@type":"Question","name":"Is it a Flipper Zero?","acceptedAnswer":{"@type":"Answer","text":"No. One of its tiles runs the Flipper's firmware in an emulator, connected to the phone's USB and Bluetooth."}},{"@type":"Question","name":"What happens on a monitor?","acceptedAnswer":{"@type":"Answer","text":"KDE Plasma opens over USB-C, a full Linux desktop, and the phone becomes its trackpad and keyboard."}},{"@type":"Question","name":"How do I install it?","acceptedAnswer":{"@type":"Answer","text":"One zip, from TWRP, on an S9+ with an unlocked bootloader. Installing erases the phone. The steps are on the download page."}},{"@type":"Question","name":"How do updates arrive?","acceptedAnswer":{"@type":"Answer","text":"From the phone itself: Settings, Update. They are about 6 MB, they are signed, and files, settings and passwords stay. Older versions stay available too."}},{"@type":"Question","name":"Is the source open?","acceptedAnswer":{"@type":"Answer","text":"The kernel, the boot loader and the drivers are on the download page. O²RCA Studio, the IDE for making apps, is on GitHub under the MIT licence."}},{"@type":"Question","name":"Who is behind it?","acceptedAnswer":{"@type":"Answer","text":"An independent project. It is not made or endorsed by Samsung, Google, Zerone Laboratories, Arch Linux ARM or Flipper Devices."}}]}
+</script>
+<link rel="icon" type="image/svg+xml" href="icon.svg?v=2" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
+<link rel="preload" href="fonts/orca-variable.woff" as="font" type="font/woff" crossorigin />
+<script src="colours.js?v=20261228f"></script>
+<link rel="stylesheet" href="styles.css?v=20261231c" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg?v=2" alt="" width="32" height="35" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <nav class="nav-links" aria-label="Pages">
+      <a href="capabilities">Capabilities</a>
+      <a href="phone">Phone</a>
+      <a href="tools">Tools</a>
+      <a href="desktop">Desktop</a>
+      <a href="studio">Studio</a>
+      <a href="news">New</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="two-tone" href="./#colours" aria-label="Change the colours" title="Colours"></a>
+      <a class="btn btn-ghost btn-sm" href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a class="btn btn-sm" href="download">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h1>What it is.</h1>
+      <p class="lead">O²RCA, also written O2RCA, is an independent Linux operating system for one phone, the Samsung Galaxy S9+. In the pocket it is a phone with an interface of its own. On a monitor it is a full Linux desktop.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="facts">
+    <div class="wrap narrow">
+      <h2>In short</h2>
+      <dl class="feature-list">
+        <div><dt>Phone</dt><dd>Samsung Galaxy S9+, model SM-G965F, with the Exynos 9810 chip.</dd></div>
+        <div><dt>System</dt><dd>Linux: Arch Linux ARM underneath, with a mainline 7.1 kernel. It replaces Android.</dd></div>
+        <div><dt>Interface</dt><dd>Its own, written in C and drawn by the GPU: home screen, lock screen, keyboard, settings and apps.</dd></div>
+        <div><dt>Desktops</dt><dd>KDE Plasma on a monitor, GNOME on the phone's own screen.</dd></div>
+        <div><dt>Newest version</dt><dd>Alpha A42, 31 December 2026.</dd></div>
+        <div><dt>Price</dt><dd>Free. No account, no ads.</dd></div>
+        <div><dt>The name</dt><dd>Orcinus orca, the killer whale: two words that begin with O, so O². Where the small 2 can't be typed, it is O2RCA. It has nothing to do with the O2 phone network.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="questions">
+    <div class="wrap narrow">
+      <h2>Questions</h2>
+      <dl class="feature-list">
+        <div><dt>Which phones does O²RCA run on?</dt><dd>One: the Samsung Galaxy S9+ with the Exynos chip, model SM-G965F. The installer stops on every other phone and changes nothing there.</dd></div>
+        <div><dt>Is there an O²RCA for the Galaxy A51?</dt><dd>No. The first prototype ran on an A51 in December 2026, and older pages still name it. The S9+ took its place in the same month, and every version there is to download is for the S9+.</dd></div>
+        <div><dt>Is it Android, or an Android ROM?</dt><dd>No. It is a Linux system that takes Android's place on the phone. Android apps don't run on it. Linux apps do, and so do its own.</dd></div>
+        <div><dt>Is it an app or a launcher?</dt><dd>No. It is the whole system. The phone starts with it, and the interface draws straight to the display.</dd></div>
+        <div><dt>What is it built on?</dt><dd>On ztOS by Zerone Laboratories, which brought Arch Linux ARM to the S9+. The kernel is mainline Linux with drivers and patches for this phone. The interface, the phone's apps and the installer are O²RCA's own.</dd></div>
+        <div><dt>Is it still a phone?</dt><dd>Yes. Calls, texts and mobile data go over the S9+'s own modem. <a class="more" href="capabilities">Part by part</a></dd></div>
+        <div><dt>Do the tools need a dongle or a second board?</dt><dd>No. Wi-Fi monitor mode, client hunting and the Bluetooth lab use the chips inside the S9+.</dd></div>
+        <div><dt>Is it a Flipper Zero?</dt><dd>No. One of its tiles runs the Flipper's firmware in an emulator, connected to the phone's USB and Bluetooth.</dd></div>
+        <div><dt>What happens on a monitor?</dt><dd>KDE Plasma opens over USB-C, a full Linux desktop, and the phone becomes its trackpad and keyboard. <a class="more" href="desktop">See it</a></dd></div>
+        <div><dt>How do I install it?</dt><dd>One zip, from TWRP, on an S9+ with an unlocked bootloader. Installing erases the phone. <a class="more" href="download#install">The steps</a></dd></div>
+        <div><dt>How do updates arrive?</dt><dd>From the phone itself: Settings, Update. They are about 6 MB, they are signed, and files, settings and passwords stay. Older versions stay available too.</dd></div>
+        <div><dt>Is the source open?</dt><dd>The kernel, the boot loader and the drivers are on the download page. O²RCA Studio, the IDE for making apps, is <a class="more" href="https://github.com/S-wave/o2rca-studio" target="_blank" rel="noopener">on GitHub</a> under the MIT licence.</dd></div>
+        <div><dt>Who is behind it?</dt><dd>An independent project. It is not made or endorsed by Samsung, Google, Zerone Laboratories, Arch Linux ARM or Flipper Devices.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section next">
+    <div class="wrap">
+      <a class="next-link" href="capabilities"><span class="eyebrow">Next page</span><b>Capabilities</b><span>Everything it can do, and what isn't ready yet.</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="./" aria-label="O²RCA home">
+      <img class="mark" src="logo.svg?v=2" alt="" width="22" height="24" />
+      <span class="wordmark">O<sup>2</sup>RCA</span>
+    </a>
+    <p>It's Arch btw :3</p>
+    <nav class="footer-links" aria-label="Pages and contact">
+      <a href="about">About</a>
+      <a href="capabilities">Capabilities</a>
+      <a href="phone">Phone</a>
+      <a href="tools">Tools</a>
+      <a href="desktop">Desktop</a>
+      <a href="studio">Studio</a>
+      <a href="news">What's new</a>
+      <a href="download">Download</a>
+      <a href="https://discord.com/widget?id=1582377158905561100&amp;theme=dark" data-discord target="_blank" rel="noopener">Discord</a>
+      <a href="mailto:o2rca.xyz@gmail.com">o2rca.xyz@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js?v=20261230f"></script>
+</body>
+</html>

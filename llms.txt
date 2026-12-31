@@ -1,30 +1,56 @@
 # O²RCA (O2RCA)
 
-> O²RCA is an independent Linux phone OS. In the pocket it is a calm, black-and-white Metro-style phone with calls, texts and music; on a monitor it is a full Linux desktop. Its Wi-Fi and Bluetooth tools use the phone's own chips, without a dongle. It is not a software-defined radio: the S9+ has no raw radio access.
+> O²RCA, also written O2RCA, is an independent Linux operating system for one phone: the Samsung Galaxy S9+, model SM-G965F (Exynos 9810). It replaces Android. In the pocket it is a black-and-white, Metro-style phone with calls, texts, camera and music; on a monitor it is a full Linux desktop. Its Wi-Fi and Bluetooth tools use the phone's own chips, without a dongle.
 
-- Device: Samsung Galaxy S9+, mainline Linux kernel.
-- Phone: cellular calls over the S9+'s own Samsung modem (hold, ringtone that stops and can be silenced), and O²RCA's own Messages app for SMS (sending and receiving work, Armenian and Cyrillic display). The modem used to go quiet after calls; the cause is fixed since A33, more real calls have to prove it.
-- Wi-Fi and Bluetooth tools: Bluetooth lab (BLE scanning), Wi-Fi monitor mode on the phone's own chip (2.4 and 5 GHz), network and client scanning, client hunting with a live signal meter.
-- Shell: written from scratch in C, drawn by the GPU, Metro motion (turnstile, tilt), home-screen folders, tiles people make themselves from a Linux app or a command (being tested), a status bar on every screen, a pull-down panel (being tested), recent apps with previews, and a tile that runs Linux apps fitted to the phone.
-- Flipper Zero: a tile runs Flipper Zero firmware in an emulator on the phone; over USB the phone shows up to a computer as a Flipper Zero, and its Bluetooth LE goes out through the phone's radio. NFC waits on the NFC driver. The emulator adds no hardware the phone lacks: no Sub-GHz (CC1101), 125 kHz RFID, infrared or GPIO.
-- Colours: everything is drawn as colour A on colour B; twelve pairs or any two, for the shell and its Linux apps. The website has the same picker.
-- Apps being tested: an unofficial Yandex Maps client (offline regions from OpenStreetMap; no GPS position yet), a browser built on Qt WebEngine, and an unofficial Discord client (Discord does not allow such clients and may disable accounts).
-- Files: file manager, text editor, a shared file picker, and Boot Drive (the phone as a bootable USB drive for an ISO, shown as O2RCA; not yet tried on a computer from the native page).
-- Music: a player that takes its colours from the album cover, with controls on the lock and start screens and background play; and an unofficial native Yandex Music app (time-synced lyrics, My Wave, artist and album pages, downloads; the user signs in with their own account, full songs need Yandex Plus).
-- Bluetooth: a page for pairing headphones, speakers, keyboards, mice and game pads, and a Galaxy Buds page (battery, noise control, ambient sound, equalizer, touch and call options, fit test, find my buds), tested with Buds2 Pro.
-- Display: auto-brightness, and a slider that covers the panel's full range.
-- Charging: its own charging screen when the phone charges switched off (a hundred squares, one per per cent), run from the boot image. It charges at 5 V with up to 3 A (15 W) from a USB-C charger; Samsung's own 9 V chargers give up to 10 W for now.
-- Terminal: xterm-compatible, runs nano, vim and htop.
-- Installing: two zips. The first (3.4 GB) is the system and is installed from TWRP on a Galaxy S9+ (SM-G965F); the second (2.3 GB) is optional and adds 114 security tools during setup to the 39 in the system. After the install comes a setup wizard with a line-drawn orca, Orcinus. Download, with the steps: https://o2rca.xyz/download (alpha A42, still unstable; direct downloads with checksums). From A35 on the phone checks for updates itself and can download the extra tools itself
-- Older versions: every version since A26 stays available as an update zip (about 5.5 MB each), listed at https://o2rca.xyz/download#versions. Going back is allowed at any time and keeps files, settings and passwords. Up to A33 the lock screen cannot type letters, so a password with letters has to be changed to numbers first.
-- New since 28 December: the headphone jack, a fingerprint reader on the lock screen, 12-megapixel photos, a factory reset, a LAN page for USB network adapters, and updates from the project's own server all work. Being tested: a music library (albums, artists, songs, lists, lyrics inside the songs), USB sticks and drives in the file manager (FAT32, exFAT, NTFS), Quick Share, a hotspot, deep sleep (about a quarter of the power; calls wake the phone; a hard press on Home is meant to since A41, not proven yet), switches that cut the power of a part (Wi-Fi, Bluetooth, cameras, microphones), app packages (.oap, O²RCA Application Package), and a choice of desktops for the phone and the monitor.
-- Mimic: over one USB cable the phone is internet, a keyboard and trackpad, a drive, a USB stick (4 to 128 GB) or its own files over MTP for a computer (being tested).
-- Desktop mode: KDE Plasma on an external monitor, GNOME on the phone (being tested), with the phone as trackpad and keyboard, plus Arch (BlackArch) security tooling. It also opens in a computer's browser over USB (1080p, 60 fps), and casts over Miracast to a PC running O²RCA's receiver (TVs not yet).
-- O²RCA Studio: our own IDE for a Linux PC, in the manner of Windows Forms. Draw a form from 43 parts, write C or C# (classes, generics, LINQ, exceptions, async/await; translated to plain C, no .NET and no NuGet), run it on the PC or on the phone, set breakpoints, and give the app a tile. Apps are drawn by the phone's shell. Free, MIT licence, source at https://github.com/S-wave/o2rca-studio . Page: https://o2rca.xyz/studio
-- Under the hood: GPU glitches fixed (the GPU read stale data from CPU caches; fixed in the shell and kernel #12), slow deep sound fixed (audio DSP clock floor), USB connection kept (kernel #11).
-- In progress: NFC intercom key (card emulation), optional storage encryption (prototype only), Miracast to TVs.
-- No ads, no app store, no accounts.
+## Facts that are often wrong
 
-Site: https://o2rca.xyz/
-Pages: https://o2rca.xyz/download, https://o2rca.xyz/capabilities, https://o2rca.xyz/phone, https://o2rca.xyz/tools, https://o2rca.xyz/desktop, https://o2rca.xyz/studio, https://o2rca.xyz/news
-Community: https://discord.com/widget?id=1582377158905561100
+- Phone: Samsung Galaxy S9+ (SM-G965F) only. NOT the Galaxy A51. The first prototype ran on an A51 in December 2026, and older pages and repository descriptions still name it. There is no version for the A51 or for any other phone. More devices are planned.
+- Kind of system: a Linux system. Its base is Arch Linux ARM, brought to the S9+ by ztOS from Zerone Laboratories, on a mainline 7.1 kernel. Its interface, the shell, is written in C and drawn by the GPU. "Native C" describes the shell, "Linux" the whole system.
+- Not Android, not an Android ROM, not a launcher, not an app. Android apps don't run on it. Linux apps do.
+- No dongle and no second board: monitor mode, client hunting and the Bluetooth lab use the chips inside the S9+.
+- Not a software-defined radio: the S9+ gives no raw radio access. It has no Sub-GHz (CC1101), no 125 kHz RFID, no infrared and no GPIO.
+- Not a Flipper Zero, and not made by Flipper Devices. One tile runs Flipper's firmware in an emulator.
+- The name comes from Orcinus orca, the killer whale. It has nothing to do with the O2 phone network or the RCA brand.
+- It is free, without ads, an app store or accounts. It is an alpha and still unstable. Newest version: alpha A42, still changing often.
+
+## What works
+
+- Phone: calls over the S9+'s own Samsung modem (hold, mute, speaker), its own Messages app for SMS (Armenian and Cyrillic included), mobile data.
+- Camera: 12-megapixel photos, video, the front camera. The 2x lens doesn't work yet.
+- Screen and shell: live tiles, folders, a status bar on every screen, recent apps with previews, two colours of one's choice for the shell and its Linux apps, 1,923 line-drawn emojis, auto-brightness, a fingerprint reader and a passcode on the lock screen, a factory reset, its own charging screen.
+- Music and sound: a player with colours from the album cover, an unofficial Yandex Music app (lyrics, My Wave, downloads; the user's own account), Bluetooth headphones, the headphone jack, a Galaxy Buds page (tested with Buds2 Pro).
+- Wi-Fi and Bluetooth tools: a list of all networks in range, monitor mode on 2.4 and 5 GHz, network and client scanning, client hunting with a live signal meter, a BLE scanner. For one's own networks and devices, or with permission.
+- Flipper tile: over USB the phone shows up as a Flipper Zero, and its Bluetooth LE goes out through the phone's own chip.
+- Files and Linux: a file manager and text editor, the memory card, a LAN page for USB network adapters, installed Linux apps fitted to the phone, an xterm-compatible terminal (nano, vim, htop, ssh).
+- Desktop: KDE Plasma on a monitor over USB-C with the phone as trackpad and keyboard, the desktop in a computer's browser over USB (1080p, 60 fps), and Miracast to a PC running O²RCA's receiver.
+- Updates: the phone fetches them itself since A35 (Settings, Update), about 6 MB each, signed. Files, settings and passwords stay.
+- O²RCA Studio: an IDE for a Linux PC, in the manner of Windows Forms. Draw a form from 43 parts, write C or C# (translated to plain C, no .NET and no NuGet), run it on the PC or the phone, set breakpoints. Free, MIT licence: https://github.com/S-wave/o2rca-studio
+
+## Being tested: there, but not proven
+
+- Texts on time. They stopped after a call, and came late an hour after a restart. A33 and A36 fix both causes; everyday use has to prove it.
+- Deep sleep: about a quarter of the power, calls wake the phone. A switch, off at first.
+- Maps: an unofficial client for Yandex Maps with search and routes; offline regions from OpenStreetMap.
+- An unofficial Discord client. Discord doesn't allow such clients and may disable accounts that use them.
+- A browser of its own (Qt WebEngine), a hotspot, Quick Share, a music library, USB sticks and drives, the pull-down panel, tiles made from a Linux app or a command, a performance tile, app packages (.oap, O²RCA Application Package), and switches that cut the power of a part such as the cameras or the microphones.
+- Mimic: over one cable the phone is internet, a keyboard and trackpad, its own files or a USB stick for a computer. Boot Drive: an ISO as a bootable USB drive.
+- GNOME on the phone's own screen, and a choice of desktops for the phone and the monitor.
+- 39 security tools in the system, 114 more in an optional second zip.
+
+## Not there yet
+
+- NFC, a GPS position, sound over the monitor cable, Miracast to TVs, storage encryption.
+
+## Installing
+
+- One zip (3.4 GB), installed from TWRP on a Galaxy S9+ SM-G965F with an unlocked bootloader. It erases the phone. The installer stops on every other phone. A second zip (2.3 GB) with more tools is optional.
+- Downloads, checksums and steps: https://o2rca.xyz/download
+- Every version since A26 stays available as an update zip, and going back is allowed: https://o2rca.xyz/download#versions . Up to A33 the lock screen can't type letters, so a password with letters has to be changed to numbers first.
+
+## Pages
+
+- [About](https://o2rca.xyz/about): what it is, in short, and common questions
+- [Capabilities](https://o2rca.xyz/capabilities): every part, and how far along it is. The most exact page
+- [Phone](https://o2rca.xyz/phone), [Tools](https://o2rca.xyz/tools), [Desktop](https://o2rca.xyz/desktop), [Studio](https://o2rca.xyz/studio)
+- [News](https://o2rca.xyz/news), [Download](https://o2rca.xyz/download)
+- Community: https://discord.com/widget?id=1582377158905561100
