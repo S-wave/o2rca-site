@@ -30,7 +30,7 @@ h.ThreadingHTTPServer(('127.0.0.1', 8777), S).serve_forever()"
 # then open http://127.0.0.1:8777/
 ```
 
-Links are written without `.html` (`o2rca.xyz/test`): GitHub Pages adds it, and so does this little server.
+Links are written without `.html` (`o2rca.xyz/download`): GitHub Pages adds it, and so does this little server.
 The long addresses keep working.
 
 The header and footer are repeated in every page: change them in all of them, and raise `?v=` in all of

@@ -3,7 +3,7 @@
 > O²RCA is an independent Linux phone OS. On the outside it is a calm, black-and-white Metro-style phone. Underneath, it turns the phone's own radios and ports into a pocket radio and security instrument, the way a Flipper Zero hides its tools behind a friendly face.
 
 - Device: Samsung Galaxy S9+, mainline Linux kernel.
-- Phone: cellular calls over the S9+'s own Samsung modem (hold, ringtone that stops and can be silenced), and O²RCA's own Messages app for SMS (sending and receiving work, Armenian and Cyrillic display). Known problem: the modem has gone quiet after calls; it did not after the latest one, not proven fixed.
+- Phone: cellular calls over the S9+'s own Samsung modem (hold, ringtone that stops and can be silenced), and O²RCA's own Messages app for SMS (sending and receiving work, Armenian and Cyrillic display). The modem used to go quiet after calls; the cause is fixed since A33, more real calls have to prove it.
 - Radio tools: Bluetooth lab (BLE scanning), Wi-Fi monitor mode on the phone's own chip (2.4 and 5 GHz), network and client scanning, client hunting with a live signal meter.
 - Shell: written from scratch in C, drawn by the GPU, Metro motion (turnstile, tilt), home-screen folders, a status bar on every screen, a pull-down panel (being tested), recent apps with previews, and a tile that runs Linux apps fitted to the phone.
 - Flipper Zero: a tile runs Flipper Zero firmware in an emulator on the phone; over USB the phone shows up to a computer as a Flipper Zero, and its Bluetooth LE goes out through the phone's radio. NFC waits on the NFC driver. The emulator adds no hardware the phone lacks: no Sub-GHz (CC1101), 125 kHz RFID, infrared or GPIO.
@@ -15,7 +15,7 @@
 - Display: auto-brightness, and a slider that covers the panel's full range.
 - Charging: its own charging screen when the phone charges switched off (a hundred squares, one per per cent), run from the boot image. It charges at 5 V with up to 3 A (15 W) from a USB-C charger; Samsung's own 9 V chargers give up to 10 W for now.
 - Terminal: xterm-compatible, runs nano, vim and htop.
-- Installing: two zips. The first (3.4 GB) is the system and is installed from TWRP on a Galaxy S9+ (SM-G965F); the second (2.3 GB) is optional and adds 114 security tools during setup to the 39 in the system. After the install comes a setup wizard with a line-drawn orca, Orcinus. A first test for a few people, by invitation: https://o2rca.xyz/test
+- Installing: two zips. The first (3.4 GB) is the system and is installed from TWRP on a Galaxy S9+ (SM-G965F); the second (2.3 GB) is optional and adds 114 security tools during setup to the 39 in the system. After the install comes a setup wizard with a line-drawn orca, Orcinus. Download, with the steps: https://o2rca.xyz/download (alpha A34, still unstable; direct downloads with checksums)
 - Mimic: over one USB cable the phone is internet, a keyboard and trackpad, a drive, a USB stick (4 to 128 GB) or its own files over MTP for a computer (being tested).
 - Desktop mode: KDE Plasma on an external monitor, GNOME on the phone (being tested), with the phone as trackpad and keyboard, plus Arch (BlackArch) security tooling. It also opens in a computer's browser over USB (1080p, 60 fps), and casts over Miracast to a PC running O²RCA's receiver (TVs not yet).
 - O²RCA Studio: our own IDE for a Linux PC, in the manner of Windows Forms. Draw a form from 43 parts, write C or C# (classes, generics, LINQ, exceptions, async/await; translated to plain C, no .NET and no NuGet), run it on the PC or on the phone, set breakpoints, and give the app a tile. Apps are drawn by the phone's shell. Free, MIT licence, source at https://github.com/S-wave/o2rca-studio . Page: https://o2rca.xyz/studio
@@ -24,5 +24,5 @@
 - No ads, no app store, no accounts.
 
 Site: https://o2rca.xyz/
-Pages: https://o2rca.xyz/test, https://o2rca.xyz/capabilities, https://o2rca.xyz/phone, https://o2rca.xyz/tools, https://o2rca.xyz/desktop, https://o2rca.xyz/studio, https://o2rca.xyz/news
+Pages: https://o2rca.xyz/download, https://o2rca.xyz/capabilities, https://o2rca.xyz/phone, https://o2rca.xyz/tools, https://o2rca.xyz/desktop, https://o2rca.xyz/studio, https://o2rca.xyz/news
 Community: https://discord.com/widget?id=1582377158905561100

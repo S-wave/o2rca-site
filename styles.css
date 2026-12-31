@@ -592,3 +592,32 @@ h1 { font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; font-size: cla
   .zip-count i { --s: 5px; display: block; margin: 4px 0 8px; height: 5px; background: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 0 5px); }
   .zip-tools tr:not(.zip-total):hover th { padding-left: 0; }
 }
+
+/* the download page */
+.warn { max-width: 40em; margin-top: 28px; padding: 16px 20px; border: 1px solid var(--ink); border-radius: 3px; color: var(--ink-2); font-size: 16px; line-height: 1.5; }
+.warn b { display: block; color: var(--ink); font-weight: 500; font-size: 18px; }
+.gets { list-style: none; display: grid; gap: 14px; margin: 28px 0 0; padding: 0; }
+.get { display: flex; flex-direction: column; gap: 10px; padding: 20px 20px 12px; border: 1px solid var(--line); border-radius: 3px; background: var(--card); }
+.get .tag { color: var(--ink-3); }
+.get-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; }
+.get h2 { margin: 0; font-size: 24px; }
+.get-top b { font-family: var(--display); font-weight: 400; font-size: 20px; color: var(--ink); }
+.get > p:not(.tag) { margin: 0 0 6px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+.get .btn { width: 100%; margin-top: auto; }
+.page-head .fine { display: grid; gap: 8px; max-width: 52em; margin-top: 24px; }
+.page-head .fine p { font-size: inherit; color: inherit; }
+.sum summary { display: inline-block; cursor: pointer; font-size: 14px; color: var(--ink-3); list-style: none; padding: 4px 0; }
+.sum summary::-webkit-details-marker { display: none; }
+.sum summary::before { content: "+ "; color: var(--ink); }
+.sum[open] summary::before { content: "− "; }
+.sum summary:hover { color: var(--ink); }
+.sum code { display: block; margin-top: 6px; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+code { font: 14px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); }
+.steps { counter-reset: step; list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 62px minmax(0, 1fr); padding: 18px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); font-size: 16px; line-height: 1.55; }
+.steps li::before { content: counter(step); font-family: var(--display); font-size: 26px; line-height: 28px; color: var(--ink); }
+.steps b { display: block; color: var(--ink); font-weight: 500; font-size: 18px; margin-bottom: 2px; }
+@media (min-width: 860px) {
+  .gets { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .steps-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+}
