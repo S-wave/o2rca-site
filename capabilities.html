@@ -19,9 +19,9 @@
 <link rel="icon" type="image/svg+xml" href="icon.svg?v=2" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
-<link rel="preload" href="fonts/orca.otf" as="font" type="font/otf" crossorigin />
+<link rel="preload" href="fonts/orca-variable.woff" as="font" type="font/woff" crossorigin />
 <script src="colours.js?v=20261228f"></script>
-<link rel="stylesheet" href="styles.css?v=20261231b" />
+<link rel="stylesheet" href="styles.css?v=20261231c" />
 </head>
 <body>
 
@@ -79,8 +79,9 @@
         <li><h3><a href="phone#calls">Receiving texts</a></h3><p>In O²RCA's own Messages app, Armenian and Cyrillic included.</p><span class="state is-on">Works</span></li>
         <li><h3>Sending texts</h3><p>From the same app.</p><span class="state is-on">Works</span></li>
         <li><h3>Mobile data</h3><p>Through the same modem.</p><span class="state is-on">Works</span></li>
+        <li><h3>Hotspot</h3><p>The phone opens a network of its own and shares its internet.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Camera</h3><p>Photos with all 12 megapixels, video, and the front camera, in our own app. The 2x lens doesn't work yet.</p><span class="state is-on">Works</span></li>
-        <li><h3>Modem after a call</h3><p>It went quiet after calls, and texts then stopped until the phone restarted. A33 fixes the cause; more real calls have to prove it.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Texts on time</h3><p>They stopped after a call, and an hour after a restart they came late, because the phone had fallen out of the network. A33 and A36 fix both causes; a few normal days have to prove it.</p><span class="state is-test">Being tested</span></li>
       </ul>
     </div>
     <div class="wrap cap-shots">
@@ -106,18 +107,25 @@
       <h2>Screen and shell</h2>
       <ul class="caps">
         <li><h3>Installer</h3><p>The system is one zip, installed from TWRP over whatever was on the phone. It checks the phone and itself before it erases anything. A second, optional zip adds more security tools during setup. <a href="./#zips">What is in each</a></p><span class="state is-on">Works</span></li>
+        <li><h3>Updates</h3><p>Settings, Update: the phone fetches a new version from our server, about 6 MB, checks its signature and puts it in within seconds. Files, settings and passwords stay.</p><span class="state is-on">Works</span></li>
+        <li><h3>Going back</h3><p>Every version since A26 stays <a class="more" href="download#versions">available</a>. One tap returns to the version before the last update.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Factory reset</h3><p>From Settings. It brings back a fresh system from a copy on the phone.</p><span class="state is-on">Works</span></li>
         <li><h3>Setup wizard</h3><p>Colours, Wi-Fi, city, sizes, gestures and passwords, with Orcinus.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone#home">Metro home screen</a></h3><p>Live tiles, folders, a full app list, and tiles you can move.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone#home">Status bar and recent apps</a></h3><p>A bar on every screen. Bixby shows what's open, with live previews.</p><span class="state is-on">Works</span></li>
+        <li><h3>Back</h3><p>The same swipe from the left edge on every page. It leads to where you came from, in Linux apps and GNOME too.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Screenshots</h3><p>Power and volume down, into Pictures. In the shell; those of GNOME and KDE are being tested.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone#home">Pull-down panel</a></h3><p>Toggles, brightness, volume, quick actions and notifications.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Lock screen</h3><p>Clock, date, battery and a passcode. It becomes the album cover while music plays, with shuffle, and a heart and lyrics for Yandex Music.</p><span class="state is-on">Works</span></li>
         <li><h3>Fingerprint reader</h3><p>The one on the back opens the lock screen. The passcode always works too.</p><span class="state is-on">Works</span></li>
-        <li><h3><a href="./#colours">Two colours</a></h3><p>Twelve pairs or your own two, for the shell and its Linux apps.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="./#colours">Two colours</a></h3><p>Twelve pairs or your own two, for the shell and its Linux apps. Or let the album cover choose them while music plays.</p><span class="state is-on">Works</span></li>
         <li><h3>Any screen size</h3><p>The shell takes the shape of the screen it's on. Its pages were drawn and checked at ten sizes; the S9+ is the only real phone so far.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Emojis</h3><p>1,923 of them as line drawings, in the shell's own style.</p><span class="state is-on">Works</span></li>
         <li><h3>Auto-brightness</h3><p>Follows the room and remembers your corrections. In O²RCA, not in the desktop.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone#charging">Charging while off</a></h3><p>Its own screen, one square for each per cent.</p><span class="state is-on">Works</span></li>
-        <li><h3>Deep sleep</h3><p>The phone slept and woke fifteen times out of fifteen, and calls wake it. It is a switch in Settings, off at first.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Cut hardware</h3><p>Switches that take the power away from a part, such as Wi-Fi, Bluetooth, the cameras or the microphones. A warning shows if one comes back by itself.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Buttons</h3><p>Power and Bixby can change places, with everything they do.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Deep sleep</h3><p>With the screen dark almost everything stops, and the phone needs about a quarter of the power. Calls wake it. It is a switch in Settings, off at first.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Fast charging</h3><p>Up to 15 W from a USB-C charger that gives 3 A. Samsung's own 9 V chargers give up to 10 W for now.</p><span class="state is-on">Works</span></li>
       </ul>
     </div>
@@ -172,9 +180,11 @@
       <h2>Music and Bluetooth</h2>
       <ul class="caps">
         <li><h3><a href="phone#music">Music player</a></h3><p>Covers and titles from the file's tags, playing in the background, with controls on the lock and start screens.</p><span class="state is-on">Works</span></li>
+        <li><h3>Music library</h3><p>Albums, artists, songs and lists from the Music folder and the memory card, with search, likes, a queue, and lyrics that are inside the songs.</p><span class="state is-test">Being tested</span></li>
         <li><h3><a href="phone#music">Yandex Music</a></h3><p>An unofficial native app: lyrics, My Wave, search, artist and album pages, downloads. You sign in on Yandex's page; full songs and downloads need Yandex Plus. Not made or endorsed by Yandex.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone#music">Bluetooth headphones</a></h3><p>Sound moves to them when they connect, with one volume slider.</p><span class="state is-on">Works</span></li>
         <li><h3>Headphone jack</h3><p>Sound moves there when you plug something in. The microphone and buttons of a headset don't work yet.</p><span class="state is-on">Works</span></li>
+        <li><h3>Sound over the monitor cable</h3><p>Written, but not in a version yet.</p><span class="state is-no">Not yet</span></li>
         <li><h3><a href="phone#music">Galaxy Buds controls</a></h3><p>Battery, noise control, equalizer, touch and call options, find my buds. Tested with Buds2 Pro only. Not made or endorsed by Samsung.</p><span class="state is-on">Works</span></li>
         <li><h3>Headphone buttons</h3><p>Play, pause, next and previous.</p><span class="state is-test">Being tested</span></li>
         <li><h3><a href="phone#music">Bluetooth keyboards, mice and game pads</a></h3><p>The page can pair them. We haven't tried real ones yet.</p><span class="state is-test">Being tested</span></li>
@@ -221,7 +231,7 @@
         <li><h3><a href="#apps">Maps</a></h3><p>An unofficial client for Yandex Maps: search, and routes by car, on foot, by bike or by transit. Regions saved for offline use come from OpenStreetMap.</p><span class="state is-test">Being tested</span></li>
         <li><h3>GPS position</h3><p>The receiver hears satellites. We haven't got a first position from it yet.</p><span class="state is-no">Not yet</span></li>
         <li><h3>Web browser</h3><p>Our own, built on Qt WebEngine. It runs as one of the Linux apps.</p><span class="state is-test">Being tested</span></li>
-        <li><h3><a href="#apps">Discord</a></h3><p>An unofficial client for chats and reactions, no voice. Not made or endorsed by Discord, which doesn't allow such clients and may disable accounts that use them.</p><span class="state is-test">Being tested</span></li>
+        <li><h3><a href="#apps">Discord</a></h3><p>An unofficial client for chats, reactions, stickers and GIFs, no voice. Not made or endorsed by Discord, which doesn't allow such clients and may disable accounts that use them.</p><span class="state is-test">Being tested</span></li>
       </ul>
     </div>
     <div class="wrap cap-shots">
@@ -297,12 +307,15 @@
         <li><h3>Mimic</h3><p>One cable, and the phone is what the computer lacks: internet, a keyboard and trackpad, or a USB stick from 4 to 128 GB.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Files over the cable</h3><p>MTP, both ways, for the phone and its memory card.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Memory card</h3><p>The S9+'s own slot, for reading and writing.</p><span class="state is-on">Works</span></li>
-        <li><h3><a href="phone#files">File manager</a></h3><p>Create, move, trash, edit text, and open photos, music and video, decoded in hardware.</p><span class="state is-on">Works</span></li>
+        <li><h3>USB drives</h3><p>Sticks and disks stand at the top of Files. FAT32, exFAT and NTFS; those of older Macs can be read.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>LAN</h3><p>A network cable through a USB-C adapter. It connects by itself, and the phone can share its internet with a computer on it.</p><span class="state is-on">Works</span></li>
+        <li><h3>Quick Share</h3><p>Files to and from Android phones and computers nearby, or through a network of the phone's own.</p><span class="state is-test">Being tested</span></li>
+        <li><h3><a href="phone#files">File manager</a></h3><p>Create, move, trash, edit text, unpack zip, 7z, rar and tar, and open photos, music and video, decoded in hardware.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone#files">Linux apps</a></h3><p>Installed Linux apps, each fitted to the phone's screen.</p><span class="state is-on">Works</span></li>
-        <li><h3><a href="studio">Apps of your own</a></h3><p>Made on a PC in O²RCA Studio, our own IDE, and drawn by the shell. They have full rights on the phone, so only put code there that you trust. Written in C or C#. The C# runs without .NET, so NuGet packages don't work.</p><span class="state is-on">Works</span></li>
+        <li><h3><a href="studio">Apps of your own</a></h3><p>Made on a PC in O²RCA Studio, our own IDE, and drawn by the shell. As an .oap file they can go to other phones. They have full rights on the phone, so only put code there that you trust. Written in C or C#. The C# runs without .NET, so NuGet packages don't work.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="tools#terminal">Terminal</a></h3><p>xterm-compatible: nano, vim, htop and ssh work.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="phone#files">Boot Drive</a></h3><p>The phone as a bootable USB drive for an ISO. We haven't booted a computer from this page yet.</p><span class="state is-test">Being tested</span></li>
-        <li><h3><a href="./#zips">Security tools</a></h3><p>39 in the system and 114 more in the second zip. We haven't tried every one. The ones in Radio need a receiver on the USB port.</p><span class="state is-test">Being tested</span></li>
+        <li><h3><a href="./#zips">Security tools</a></h3><p>39 in the system and 114 more in the second zip, which the phone can also download itself. We haven't tried every one. The ones in Radio need a receiver on the USB port.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Storage encryption</h3><p>Optional. Prototyped on a PC, nothing on the phone yet.</p><span class="state is-no">Not yet</span></li>
       </ul>
     </div>
@@ -342,6 +355,7 @@
       <ul class="caps">
         <li><h3><a href="desktop">KDE Plasma</a></h3><p>On a monitor over USB-C.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="desktop">GNOME</a></h3><p>On the phone's own screen, where a finger has to be enough.</p><span class="state is-test">Being tested</span></li>
+        <li><h3>Your choice</h3><p>Settings lists every desktop that is installed, one for the phone and one for the monitor. Install another, and it is in the list.</p><span class="state is-test">Being tested</span></li>
         <li><h3>Two locks</h3><p>The phone locks when you enter or leave the desktop, and the desktop locks by itself.</p><span class="state is-test">Being tested</span></li>
         <li><h3><a href="desktop">Trackpad and keyboard</a></h3><p>The phone becomes both for the big screen.</p><span class="state is-on">Works</span></li>
         <li><h3><a href="desktop">Desktop in a browser</a></h3><p>Over the USB cable: 1080p, 60 fps, keyboard and mouse.</p><span class="state is-on">Works</span></li>

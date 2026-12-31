@@ -1,11 +1,12 @@
 /* ============================================================
    O²RCA site
-   Monochrome. Orca for the wordmark only, Exo 2 for everything else.
+   Monochrome. Orca, the header font of the phone, for the wordmark, page titles and numbers; Exo 2 for everything else.
+   Orca has a width from 40% to 100%: only its straight bars get shorter, as on the phone.
    Fonts are the phone's own, self-hosted from fonts/.
    Phone-first: base styles are for small screens, media queries scale up.
    ============================================================ */
 
-@font-face { font-family: "Orca"; src: url("fonts/orca.otf") format("opentype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Orca"; src: url("fonts/orca-variable.woff") format("woff"); font-weight: 400; font-stretch: 40% 100%; font-display: swap; }
 @font-face { font-family: "Exo 2"; src: url("fonts/Exo2-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Exo 2"; src: url("fonts/Exo2-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
 
@@ -270,7 +271,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 /* facts strip */
 .facts { list-style: none; margin: 64px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
 .facts li { padding: 22px 16px 22px 0; border-bottom: 1px solid var(--line); }
-.facts b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(26px, 6vw, 40px); line-height: 1.1; margin-bottom: 6px; text-transform: uppercase; }
+.facts b { display: block; font-family: var(--display); font-weight: 400; font-stretch: 65%; font-size: clamp(26px, 6vw, 40px); line-height: 1.1; margin-bottom: 6px; text-transform: uppercase; }
 .facts span { color: var(--ink-2); font-size: 14px; display: block; line-height: 1.45; }
 
 .center { text-align: center; margin-left: auto; margin-right: auto; max-width: 760px; }
@@ -432,7 +433,11 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 @media (max-width: 859px) { section[id] { scroll-margin-top: 48px; } }
 
 /* ---------- several pages ---------- */
-h1 { font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; font-size: clamp(34px, 8vw, 60px); margin-bottom: 20px; }
+h1 { font-family: var(--display); font-weight: 400; font-stretch: 50%; line-height: 1.2; letter-spacing: 0; font-size: clamp(27px, 7vw, 50px); margin-bottom: 20px; }
+h1 .wordmark { font-stretch: 100%; }
+.hero-title .wordmark { animation: widen 1.1s .15s cubic-bezier(.2, .8, .2, 1) backwards; }
+@keyframes widen { from { font-stretch: 40%; } }
+@media (prefers-reduced-motion: reduce) { .hero-title .wordmark { animation: none; } }
 .page-head { padding: 56px 0 48px; }
 .page-head .lead { max-width: 36em; }
 .section.first { border-top: 0; padding-top: 56px; }
@@ -601,7 +606,7 @@ h1 { font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; font-size: cla
 .get .tag { color: var(--ink-3); }
 .get-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; }
 .get h2 { margin: 0; font-size: 24px; }
-.get-top b { font-family: var(--display); font-weight: 400; font-size: 20px; color: var(--ink); }
+.get-top b { font-family: var(--display); font-weight: 400; font-stretch: 60%; font-size: 20px; color: var(--ink); }
 .get > p:not(.tag) { margin: 0 0 6px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
 .get .btn { width: 100%; margin-top: auto; }
 .page-head .fine { display: grid; gap: 8px; max-width: 52em; margin-top: 24px; }
@@ -616,7 +621,7 @@ h1 { font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; font-size: cla
 .olds-say { max-width: 44em; margin: 12px 0 0; color: var(--ink-2); }
 .olds { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--line); }
 .olds li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
-.olds b { font-family: var(--display); font-weight: 400; font-size: 20px; color: var(--ink); }
+.olds b { font-family: var(--display); font-weight: 400; font-stretch: 60%; font-size: 20px; color: var(--ink); }
 .olds div { grid-row: 2; grid-column: 1 / -1; }
 .olds p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
 @media (min-width: 700px) {
@@ -626,7 +631,7 @@ h1 { font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; font-size: cla
 code { font: 14px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); }
 .steps { counter-reset: step; list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--line); }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 62px minmax(0, 1fr); padding: 18px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); font-size: 16px; line-height: 1.55; }
-.steps li::before { content: counter(step); font-family: var(--display); font-size: 26px; line-height: 28px; color: var(--ink); }
+.steps li::before { content: counter(step); font-family: var(--display); font-stretch: 65%; font-size: 26px; line-height: 28px; color: var(--ink); }
 .steps b { display: block; color: var(--ink); font-weight: 500; font-size: 18px; margin-bottom: 2px; }
 @media (min-width: 860px) {
   .gets { grid-template-columns: repeat(3, minmax(0, 1fr)); }
