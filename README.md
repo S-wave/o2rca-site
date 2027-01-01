@@ -52,6 +52,7 @@ Pages to serve files as-is. Enable Pages on the `main` branch (root) in the repo
 | `phone.html`, `tools.html`, `desktop.html` | One subject each |
 | `studio.html` | O²RCA Studio, our IDE |
 | `porting.html` | The whole source, and how to bring O²RCA to another phone |
+| `discord.html` | `o2rca.xyz/discord`: goes to today's invite; printed on the phone and in the source, so never remove it |
 | `test.html` | The first test: what a tester needs, gives up and does |
 | `news.html` | What changed, newest first |
 | `styles.css` | All styling (monochrome "metro" theme) |
