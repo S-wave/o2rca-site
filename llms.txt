@@ -54,4 +54,4 @@
 - [Capabilities](https://o2rca.xyz/capabilities): every part, and how far along it is. The most exact page
 - [Phone](https://o2rca.xyz/phone), [Tools](https://o2rca.xyz/tools), [Desktop](https://o2rca.xyz/desktop), [Studio](https://o2rca.xyz/studio)
 - [News](https://o2rca.xyz/news), [Download](https://o2rca.xyz/download)
-- Community: https://discord.com/widget?id=1582377158905561100
+- Community: https://o2rca.xyz/discord
