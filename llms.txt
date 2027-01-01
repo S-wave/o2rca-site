@@ -11,13 +11,13 @@
 - Not a software-defined radio: the S9+ gives no raw radio access. It has no Sub-GHz (CC1101), no 125 kHz RFID, no infrared and no GPIO.
 - Not a Flipper Zero, and not made by Flipper Devices. One tile runs Flipper's firmware in an emulator.
 - The name comes from Orcinus orca, the killer whale. It has nothing to do with the O2 phone network or the RCA brand.
-- It is free, without ads, an app store or accounts. It is an alpha and still unstable. Newest version: alpha A48, still changing often.
+- It is free, without ads, an app store or accounts. It is an alpha and still unstable. Newest version: alpha A49, still changing often.
 
 ## What works
 
 - Phone: calls over the S9+'s own Samsung modem (hold, mute, speaker), emergency calls (since A47 also from the lock screen), its own Messages app for SMS (they arrive right away, also after calls and while the phone sleeps), mobile data.
 - Camera: 12-megapixel photos, video, the front camera. The 2x lens doesn't work yet.
-- Screen and shell: live tiles, folders, a pull-down panel, a status bar on every screen, recent apps with previews, two colours of one's choice for the shell and its Linux apps (since A45 also for the start logo and download mode), 1,923 line-drawn emojis, auto-brightness, a fingerprint reader and a passcode on the lock screen, a factory reset, its own charging screen.
+- Screen and shell: live tiles, folders (since A49 also tiles of any size and place, stacks of apps in one tile, and tiles that show the song, a download or who wrote), a pull-down panel, a status bar on every screen, recent apps with previews, two colours of one's choice for the shell and its Linux apps (since A45 also for the start logo and download mode), 1,923 line-drawn emojis, auto-brightness, a fingerprint reader and a passcode on the lock screen, a factory reset, its own charging screen.
 - Deep sleep: about a quarter of the power, calls and texts wake the phone. A switch, off at first.
 - Music and sound: a player with colours from the album cover, an unofficial Yandex Music app (lyrics, My Wave, downloads; the user's own account), Bluetooth headphones, the headphone jack, a Galaxy Buds page (tested with Buds2 Pro).
 - Wi-Fi and Bluetooth tools: a list of all networks in range, monitor mode on 2.4 and 5 GHz, network and client scanning, client hunting with a live signal meter, a BLE scanner. For one's own networks and devices, or with permission.
