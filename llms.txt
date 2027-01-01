@@ -17,7 +17,8 @@
 
 - Phone: calls over the S9+'s own Samsung modem (hold, mute, speaker), emergency calls (since A47 also from the lock screen), its own Messages app for SMS (they arrive right away, also after calls and while the phone sleeps), mobile data.
 - Camera: 12-megapixel photos, video, the front camera. The 2x lens doesn't work yet.
-- Screen and shell: live tiles, folders, a status bar on every screen, recent apps with previews, two colours of one's choice for the shell and its Linux apps (since A45 also for the start logo and download mode), 1,923 line-drawn emojis, auto-brightness, a fingerprint reader and a passcode on the lock screen, a factory reset, its own charging screen.
+- Screen and shell: live tiles, folders, a pull-down panel, a status bar on every screen, recent apps with previews, two colours of one's choice for the shell and its Linux apps (since A45 also for the start logo and download mode), 1,923 line-drawn emojis, auto-brightness, a fingerprint reader and a passcode on the lock screen, a factory reset, its own charging screen.
+- Deep sleep: about a quarter of the power, calls and texts wake the phone. A switch, off at first.
 - Music and sound: a player with colours from the album cover, an unofficial Yandex Music app (lyrics, My Wave, downloads; the user's own account), Bluetooth headphones, the headphone jack, a Galaxy Buds page (tested with Buds2 Pro).
 - Wi-Fi and Bluetooth tools: a list of all networks in range, monitor mode on 2.4 and 5 GHz, network and client scanning, client hunting with a live signal meter, a BLE scanner. For one's own networks and devices, or with permission.
 - Flipper tile: over USB the phone shows up as a Flipper Zero, and its Bluetooth LE goes out through the phone's own chip.
@@ -29,10 +30,9 @@
 
 ## Being tested: there, but not proven
 
-- Deep sleep: about a quarter of the power, calls and texts wake the phone. A switch, off at first.
 - Maps: an unofficial client for Yandex Maps with search and routes; offline regions from OpenStreetMap. Since A48 it can show a rough position from Wi-Fi networks and cell towers, after asking (being tested).
 - An unofficial Discord client. Discord doesn't allow such clients and may disable accounts that use them.
-- A browser of its own (Qt WebEngine), a hotspot, Quick Share, a music library, USB sticks and drives, the pull-down panel, tiles made from a Linux app or a command, a performance tile, app packages (.oap, O²RCA Application Package), and switches that cut the power of a part such as the cameras or the microphones.
+- A browser of its own (Qt WebEngine), a hotspot, Quick Share, a music library, USB sticks and drives, tiles made from a Linux app or a command, a performance tile, app packages (.oap, O²RCA Application Package), and switches that cut the power of a part such as the cameras or the microphones.
 - Mimic: over one cable the phone is internet, a keyboard and trackpad, its own files or a USB stick for a computer. Boot Drive: an ISO as a bootable USB drive.
 - GNOME on the phone's own screen, and a choice of desktops for the phone and the monitor.
 - 39 security tools in the system, 114 more in an optional second zip.
