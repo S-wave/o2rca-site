@@ -11,7 +11,7 @@
 - Not a software-defined radio: the S9+ gives no raw radio access. It has no Sub-GHz (CC1101), no 125 kHz RFID, no infrared and no GPIO.
 - Not a Flipper Zero, and not made by Flipper Devices. One tile runs Flipper's firmware in an emulator.
 - The name comes from Orcinus orca, the killer whale. It has nothing to do with the O2 phone network or the RCA brand.
-- It is free, without ads, an app store or accounts. It is an alpha and still unstable. Newest version: alpha A45, still changing often.
+- It is free, without ads, an app store or accounts. It is an alpha and still unstable. Newest version: alpha A46, still changing often.
 
 ## What works
 
