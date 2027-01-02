@@ -172,7 +172,7 @@ h3 { font-size: 18px; font-weight: 500; line-height: 1.3; }
 .tile strong { font-family: var(--display); font-weight: 400; font-stretch: 50%; font-size: 22px; line-height: 1.1; text-transform: lowercase; white-space: nowrap; }
 .tile { touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; overflow: hidden; }
 .tile img { pointer-events: none; }
-@media (hover: hover) { .tile:hover { box-shadow: inset 0 0 0 1px var(--ink); } }
+@media (hover: hover) { .tile:hover::after { content: ""; position: absolute; inset: 0; border: 1px solid var(--ink); pointer-events: none; } }   /* over the picture too */
 .tile:active, .tile.is-full { background: var(--ink); color: var(--bg); }
 .tile.is-full:active { background: var(--bg); color: var(--ink); }
 /* a page on its way in (motion.js); should the script never come, it shows by itself */
