@@ -2,22 +2,6 @@
 (function () {
   "use strict";
 
-  // Scroll-reveal for section content (the hero stays visible from the first paint).
-  var targets = [];
-  document.querySelectorAll(".section > .wrap").forEach(function (el) { targets.push(el); });
-  targets.forEach(function (el) { el.setAttribute("data-reveal", ""); });
-
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
-    targets.forEach(function (el) { io.observe(el); });
-  } else {
-    targets.forEach(function (el) { el.classList.add("in"); });
-  }
-
   // The site used to be one long page: old links such as /#music go to the page that has it now.
   if (document.getElementById("explore")) {
     var moved = { "new": "news", home: "phone#home", calls: "phone#calls", files: "phone#files",
@@ -28,29 +12,7 @@
     if (to) location.replace(to);
   }
 
-  // Hero phone: cross-fade through real screenshots (skipped for reduced motion).
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  document.querySelectorAll("[data-cycle]").forEach(function (box) {
-    var imgs = box.querySelectorAll("img");
-    if (imgs.length < 2 || reduce) return;
-    var i = 0;
-    setInterval(function () {
-      if (document.hidden) return;
-      imgs[i].classList.remove("on");
-      i = (i + 1) % imgs.length;
-      imgs[i].classList.add("on");
-    }, 3200);
-  });
-
-  // The charging animation plays only while it is on the screen; with reduced motion it stays a picture.
-  document.querySelectorAll("video[data-charge]").forEach(function (v) {
-    if (reduce) { v.controls = true; return; }
-    var play = function () { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); };
-    if (!("IntersectionObserver" in window)) { play(); return; }
-    new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) play(); else v.pause(); });
-    }, { threshold: 0.25 }).observe(v);
-  });
 
   // Screenshots open large: click or Enter, then arrows, swipe or keys to move between them.
   var frames = Array.prototype.slice.call(document.querySelectorAll(".phone, .monitor, .screen"));

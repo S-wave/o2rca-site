@@ -21,7 +21,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
 <link rel="preload" href="fonts/orca-variable.woff" as="font" type="font/woff" crossorigin />
 <script src="colours.js?v=20261228f"></script>
-<link rel="stylesheet" href="styles.css?v=20270101c" />
+<script src="motion.js?v=20270102h"></script>
+<link rel="stylesheet" href="styles.css?v=20270102h" />
 </head>
 <body>
 
@@ -53,63 +54,125 @@
   <section class="section first" id="new">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Latest update · 31 December</p>
+        <p class="eyebrow">Latest update · <i class="day">2 January</i></p>
         <h1>What changed.</h1>
         <p class="lead">How far along each part is: <a href="capabilities">Capabilities</a>.</p>
       </div>
 
       <div class="changes">
+        <!--versions-->
         <div class="change-group">
-          <h3>Versions</h3>
+          <h3>Alpha A52</h3>
           <ul>
-            <li><b>A download page.</b> The system, the extra tools and the update, each with its own button. <a class="more" href="download">Download</a></li>
-            <li><b>The phone updates itself.</b> Settings, Update: it asks our server, downloads about 6 MB and puts them in. The extra tools come the same way.</li>
-            <li><b>Any older version, too.</b> They all stay, and going back keeps your files. <a class="more" href="download#versions">Choose one</a></li>
+            <li><b>Linux apps run smoothly.</b> The graphics chip draws them now, so scrolling no longer stutters and the processor stays free.</li>
+            <li><b>The keyboard when you want it.</b> In a Linux app, press Bixby and volume down, and again to put it away.</li>
+            <li><b>Brightness that behaves.</b> The screen no longer gets stuck in the dark, and every change of the light glides. The update brings a new kernel for it.</li>
           </ul>
         </div>
-
         <div class="change-group">
-          <h3>Phone</h3>
+          <h3>Alpha A49</h3>
           <ul>
-            <li><b>Texts on time.</b> They stopped after a call and came late an hour after a restart. Both causes are found and fixed.</li>
-            <li><b>Deep sleep.</b> With the screen dark the phone needs about a quarter of the power, and calls still wake it. A switch, off at first.</li>
-            <li><b>Fingerprint.</b> The reader on the back opens the lock screen.</li>
-            <li><b>A real camera.</b> Photos with all 12 megapixels, in an app of our own.</li>
-            <li><b>Back.</b> One swipe from the left edge, the same on every page, and it leads to where you came from.</li>
+            <li><b>Hold a tile.</b> The apps screen looks as it always did, until you do that.</li>
+            <li><b>Tiles show what is going on.</b> The song with its cover, a download, who wrote to you, and a clock if you want one.</li>
+            <li><b>Icons that look like the real thing.</b> The Flipper, Discord, Quick Share, and a chest with teeth for Mimic.</li>
           </ul>
         </div>
-
         <div class="change-group">
-          <h3>Music and sound</h3>
+          <h3>Alpha A48</h3>
           <ul>
-            <li><b>A library.</b> Albums, artists, songs and lists, from the phone and the memory card.</li>
-            <li><b>Colours from the cover.</b> The whole phone takes them while the song plays, if you like.</li>
-            <li><b>The headphone jack.</b> Plug in and the sound moves there; pull the plug and it pauses.</li>
+            <li><b>Maps finds you without GPS too.</b> By the Wi-Fi networks and cell towers around, in seconds and indoors, if you say yes to it.</li>
+            <li><b>GPS knows where the satellites are.</b> It gets a list of them when you open Maps, instead of searching the whole sky.</li>
+            <li><b>The search shows itself.</b> The screen stays on, and Maps says how many satellites it hears.</li>
           </ul>
         </div>
-
         <div class="change-group">
-          <h3>Things you plug in or send</h3>
+          <h3>Alpha A47</h3>
           <ul>
-            <li><b>USB drives.</b> A stick stands at the top of Files, NTFS included.</li>
-            <li><b>LAN.</b> A network cable through a USB-C adapter.</li>
-            <li><b>Quick Share.</b> Files to and from Android phones and computers nearby.</li>
-            <li><b>App packages.</b> An app made in Studio is one .oap file now, and Files installs it.</li>
+            <li><b>Emergency calls from the lock screen.</b> A keypad that dials emergency numbers and nothing else, with the phone still locked.</li>
+            <li><b>Maps switches the GPS on.</b> Nothing did until now, so it never found a position. The first one can take some minutes outside.</li>
           </ul>
         </div>
-
         <div class="change-group">
-          <h3>Control</h3>
+          <h3>Alpha A46</h3>
           <ul>
-            <li><b>Tiles of your own.</b> The + in the app menu makes one from a Linux app or a command.</li>
-            <li><b>Performance.</b> A tile in the pull-down panel: saving power, balanced or full speed.</li>
-            <li><b>Cut hardware.</b> Switches that take the power away from a part, such as the cameras or the microphones.</li>
-            <li><b>Factory reset.</b> A fresh system, from a copy on the phone.</li>
-            <li><b>Your choice of desktop.</b> One for the phone, one for the monitor, out of all that are installed.</li>
+            <li><b>The Discord has an address of its own.</b> o2rca.xyz/discord always leads in.</li>
+            <li><b>Shorter warnings before the system starts.</b> They say what is wrong and what to do.</li>
+            <li><b>Quick Share's code in light colours.</b> It came out inverted there, and some cameras didn't take it.</li>
           </ul>
         </div>
+        <div class="change-group">
+          <h3>Alpha A45</h3>
+          <ul>
+            <li><b>Start screens in your colours.</b> The logo, charging, download mode and the warnings follow Settings &gt; colours.</li>
+            <li><b>Orcinus at every start.</b> He comes up out of a sea in your background colour.</li>
+            <li><b>Our own charging screen from the first second.</b> Samsung's ring is gone from a phone that is plugged in while off.</li>
+          </ul>
+        </div>
+        <div class="change-group">
+          <h3>Alpha A44</h3>
+          <ul>
+            <li><b>A new sense of touch.</b> Ticks, thumps, swells and growls, and calls, texts and notes each have their own rhythm.</li>
+            <li><b>It looks for new versions by itself, and tells you once.</b> The switch is in Settings &gt; Update.</li>
+            <li><b>The motor for your own apps.</b> Everything it can do, in O²RCA Studio.</li>
+          </ul>
+        </div>
+      <!--/versions--></div>
 
-      </div>
+      <details class="earlier">
+        <summary>Earlier: 31 December</summary>
+        <div class="changes">
+          <div class="change-group">
+            <h3>Versions</h3>
+            <ul>
+              <li><b>A download page.</b> The system, the extra tools and the update, each with its own button. <a class="more" href="download">Download</a></li>
+              <li><b>The phone updates itself.</b> Settings, Update: it asks our server, downloads about 6 MB and puts them in. The extra tools come the same way.</li>
+              <li><b>Any older version, too.</b> They all stay, and going back keeps your files. <a class="more" href="download#versions">Choose one</a></li>
+            </ul>
+          </div>
+
+          <div class="change-group">
+            <h3>Phone</h3>
+            <ul>
+              <li><b>Texts on time.</b> They stopped after a call and came late an hour after a restart. Both causes are found and fixed.</li>
+              <li><b>Deep sleep.</b> With the screen dark the phone needs about a quarter of the power, and calls still wake it. A switch, off at first.</li>
+              <li><b>Fingerprint.</b> The reader on the back opens the lock screen.</li>
+              <li><b>A real camera.</b> Photos with all 12 megapixels, in an app of our own.</li>
+              <li><b>Back.</b> One swipe from the left edge, the same on every page, and it leads to where you came from.</li>
+            </ul>
+          </div>
+
+          <div class="change-group">
+            <h3>Music and sound</h3>
+            <ul>
+              <li><b>A library.</b> Albums, artists, songs and lists, from the phone and the memory card.</li>
+              <li><b>Colours from the cover.</b> The whole phone takes them while the song plays, if you like.</li>
+              <li><b>The headphone jack.</b> Plug in and the sound moves there; pull the plug and it pauses.</li>
+            </ul>
+          </div>
+
+          <div class="change-group">
+            <h3>Things you plug in or send</h3>
+            <ul>
+              <li><b>USB drives.</b> A stick stands at the top of Files, NTFS included.</li>
+              <li><b>LAN.</b> A network cable through a USB-C adapter.</li>
+              <li><b>Quick Share.</b> Files to and from Android phones and computers nearby.</li>
+              <li><b>App packages.</b> An app made in Studio is one .oap file now, and Files installs it.</li>
+            </ul>
+          </div>
+
+          <div class="change-group">
+            <h3>Control</h3>
+            <ul>
+              <li><b>Tiles of your own.</b> The + in the app menu makes one from a Linux app or a command.</li>
+              <li><b>Performance.</b> A tile in the pull-down panel: saving power, balanced or full speed.</li>
+              <li><b>Cut hardware.</b> Switches that take the power away from a part, such as the cameras or the microphones.</li>
+              <li><b>Factory reset.</b> A fresh system, from a copy on the phone.</li>
+              <li><b>Your choice of desktop.</b> One for the phone, one for the monitor, out of all that are installed.</li>
+            </ul>
+          </div>
+
+        </div>
+      </details>
 
       <details class="earlier">
         <summary>Earlier: 28 December</summary>
@@ -386,6 +449,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261230f"></script>
+<script src="app.js?v=20270102h"></script>
 </body>
 </html>

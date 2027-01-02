@@ -24,7 +24,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
 <link rel="preload" href="fonts/orca-variable.woff" as="font" type="font/woff" crossorigin />
 <script src="colours.js?v=20261228f"></script>
-<link rel="stylesheet" href="styles.css?v=20270101c" />
+<script src="motion.js?v=20270102h"></script>
+<link rel="stylesheet" href="styles.css?v=20270102h" />
 </head>
 <body>
 
@@ -54,50 +55,32 @@
 <main id="top">
 
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">Independent mobile OS · Galaxy S9+</p>
-        <h1 class="hero-title"><span class="wordmark">O<sup>2</sup>RCA</span></h1>
-        <p class="hero-tagline">Not Android. Its own OS.<br /><span class="dim">With a Linux desktop for your monitor.</span></p>
-        <p class="hero-sub">
-          An independent Linux OS for the Samsung Galaxy S9+, with its own interface and its own apps for
-          calls, texts, music and maps. Its <span style="white-space:nowrap">Wi-Fi</span> and Bluetooth tools
-          need no dongle. One zip installs it.
-        </p>
-        <div class="hero-cta">
-          <a class="btn" href="download">Download</a>
-          <a class="btn btn-ghost" href="capabilities">See what it can do</a>
-        </div>
-      </div>
-
-      <div class="hero-stage" aria-label="O²RCA on the Galaxy S9+">
-        <div class="phone phone-hero" data-cycle>
-          <img src="shots/apps.webp" alt="The O²RCA app list: black and white Metro tiles" width="720" height="1480" class="on" />
-          <img src="shots/home.webp" alt="The O²RCA home screen: clock and date" width="720" height="1480" />
-          <img src="shots/map-go.webp" alt="Turn-by-turn navigation on a black map" width="720" height="1480" />
-          <img src="shots/player.webp" alt="The music player, coloured by a made-up album cover" width="720" height="1480" />
-          <img src="shots/buds.webp" alt="The Buds page: battery, noise control and equalizer" width="720" height="1480" />
-          <img src="shots/terminal.webp" alt="The terminal running top" width="720" height="1480" />
-          <img src="shots/lock.webp" alt="The O²RCA lock screen with a large clock" width="720" height="1480" />
-          <img src="shots/mimic.webp" alt="Mimic: what the phone is for the computer it is plugged into" width="720" height="1480" />
-        </div>
-      </div>
-    </div>
-
     <div class="wrap">
-      <ul class="facts">
-        <li><b>C</b><span>Shell written from scratch, drawn by the GPU</span></li>
-        <li><b>0</b><span>Accounts or sign-ins needed to use it</span></li>
-        <li><b>2.4 + 5</b><span>GHz monitor mode on the phone's own Wi-Fi chip</span></li>
-        <li><b>1 tile</b><span>From the phone to a full Linux desktop</span></li>
-      </ul>
+      <h1 class="hero-title"><span class="wordmark">O<sup>2</sup>RCA</span></h1>
+      <div class="hero-say">
+        <p class="hero-tagline">Not Android. Its own OS.<br />With a Linux desktop for your monitor.</p>
+        <p class="hero-sub">An independent Linux OS for the Samsung Galaxy S9+, with its own apps for calls, texts, music
+          and maps. Its <span style="white-space:nowrap">Wi-Fi</span> and Bluetooth tools need no dongle. One zip installs it.</p>
+      </div>
+
+      <div class="start" id="explore">
+        <nav class="tiles" aria-label="Start">
+          <a class="tile is-full" href="download"><span><b>Alpha <i class="pod">A52</i></b>For the Galaxy S9+</span><strong>download</strong></a>
+          <a class="tile has-pic" href="desktop"><img src="shots/desktop.webp" alt="KDE Plasma on a monitor, run by the phone: a terminal and a file manager" width="1600" height="778" /><strong>desktop</strong></a>
+          <a class="tile" href="phone"><span>Calls, texts, music, maps, camera.</span><strong>phone</strong></a>
+          <a class="tile" href="tools"><span><b>39</b>security tools inside. 114 more if you want.</span><strong>tools</strong></a>
+          <a class="tile" href="studio"><span>Draw an app, write it in C or C#, put it on the phone.</span><strong>studio</strong></a>
+          <a class="tile" href="news"><span><b><i class="pod">A52</i></b><i class="pod-news">Linux apps run smoothly.</i></span><strong>new</strong></a>
+          <a class="tile is-last" href="capabilities"><span>Everything it can do, and what isn&#39;t ready yet.</span><strong>capabilities</strong></a>
+        </nav>
+        <div class="phone phone-start"><img src="shots/apps.webp" alt="The apps screen of O²RCA on a Galaxy S9+: outlined tiles, some of them live" width="720" height="1480" /></div>
+      </div>
     </div>
   </section>
 
   <section class="section" id="installer">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Installing</p>
         <h2>Two zips. One is enough.</h2>
         <p class="lead">The first is O²RCA itself: TWRP puts it on a Galaxy S9+, whatever was on it before. The second adds 114 more security tools, if you want them. Then you open the box, and Orcinus, the orca inside, takes you through the rest.</p>
       </div>
@@ -152,7 +135,6 @@
   <section class="section section-alt" id="colours">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Colours</p>
         <h2>Two colours. Your two.</h2>
         <p class="lead">O²RCA draws everything as colour A on colour B. Pick a pair and the shell and its Linux apps change with it. Try it here: this whole site follows, with the same pairs as the phone.</p>
       </div>
@@ -169,49 +151,9 @@
     </div>
   </section>
 
-  <section class="section" id="explore">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Look inside</p>
-        <h2>What's inside.</h2>
-      </div>
-      <div class="doors">
-        <a class="door wide" href="capabilities">
-          <span class="door-pic"><img src="shots/panel.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 12%" /></span>
-          <span class="door-text"><b>Capabilities</b>Everything it can do, and what isn't ready yet.</span>
-        </a>
-        <a class="door" href="phone">
-          <span class="door-pic"><img src="shots/dialer.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 62%" /></span>
-          <span class="door-text"><b>Phone</b>Home, calls, messages, music and files.</span>
-        </a>
-        <a class="door" href="tools">
-          <span class="door-pic"><img src="shots/wifitools.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 0%" /></span>
-          <span class="door-text"><b>Tools</b>Wi-Fi, Bluetooth, Flipper Zero and a terminal.</span>
-        </a>
-        <a class="door" href="desktop">
-          <span class="door-pic"><img src="shots/desktop.webp" alt="" loading="lazy" width="1600" height="778" style="object-position: 50% 0%" /></span>
-          <span class="door-text"><b>Desktop</b>A full Linux desktop from the same phone.</span>
-        </a>
-        <a class="door" href="news">
-          <span class="door-pic"><img src="shots/ym-lyrics.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 34%" /></span>
-          <span class="door-text"><b>What's new</b>What changed, newest first.</span>
-        </a>
-        <a class="door wide" href="studio">
-          <span class="door-pic"><img src="shots/studio-design.webp" alt="" loading="lazy" width="1600" height="1000" style="object-position: 40% 0%" /></span>
-          <span class="door-text"><b>Studio</b>Our own IDE. Draw an app, write it in C or C#, put it on the phone.</span>
-        </a>
-        <a class="door" href="download">
-          <span class="door-pic"><img src="shots/wizard-seal.webp" alt="" loading="lazy" width="720" height="1480" style="object-position: 50% 20%" /></span>
-          <span class="door-text"><b>Download</b>The zips, and how to put them on an S9+.</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
   <section class="section section-alt disguise" id="face">
     <div class="wrap">
       <div class="section-head center">
-        <p class="eyebrow">The idea</p>
         <h2>A friendly face, on purpose.</h2>
         <p class="lead">
           A Flipper Zero looks like a little pet. O²RCA looks like a plain phone.
@@ -271,6 +213,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261230f"></script>
+<script src="app.js?v=20270102h"></script>
 </body>
 </html>
