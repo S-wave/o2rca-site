@@ -79,7 +79,7 @@
       if (startX === null || !e.changedTouches.length) return;
       var dx = e.changedTouches[0].clientX - startX;
       startX = null;
-      if (Math.abs(dx) > 60) show(at + (dx < 0 ? 1 : -1));
+      if (Math.abs(dx) > 60) { show(at + (dx < 0 ? 1 : -1)); if (window.o2feel) o2feel("swipe"); }
     });
     box.addEventListener("close", function () {
       document.documentElement.style.overflow = "";
