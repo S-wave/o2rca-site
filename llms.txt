@@ -11,7 +11,7 @@
 - Not a software-defined radio: the S9+ gives no raw radio access. It has no Sub-GHz (CC1101), no 125 kHz RFID, no infrared and no GPIO.
 - Not a Flipper Zero, and not made by Flipper Devices. One tile runs Flipper's firmware in an emulator.
 - The name comes from Orcinus orca, the killer whale. It has nothing to do with the O2 phone network or the RCA brand.
-- It is free, without ads, an app store or accounts. It is an alpha and still unstable. Newest version: alpha A49, still changing often.
+- It is free, without ads, an app store or accounts. It is an alpha and still unstable. Newest version: alpha A52, still changing often.
 
 ## What works
 
@@ -22,7 +22,7 @@
 - Music and sound: a player with colours from the album cover, an unofficial Yandex Music app (lyrics, My Wave, downloads; the user's own account), Bluetooth headphones, the headphone jack, a Galaxy Buds page (tested with Buds2 Pro).
 - Wi-Fi and Bluetooth tools: a list of all networks in range, monitor mode on 2.4 and 5 GHz, network and client scanning, client hunting with a live signal meter, a BLE scanner. For one's own networks and devices, or with permission.
 - Flipper tile: over USB the phone shows up as a Flipper Zero, and its Bluetooth LE goes out through the phone's own chip.
-- Files and Linux: a file manager and text editor, the memory card, a LAN page for USB network adapters, installed Linux apps fitted to the phone, an xterm-compatible terminal (nano, vim, htop, ssh).
+- Files and Linux: a file manager and text editor, the memory card, a LAN page for USB network adapters, installed Linux apps fitted to the phone (since A52 drawn by the graphics chip, with the keyboard on Bixby + volume down), an xterm-compatible terminal (nano, vim, htop, ssh).
 - Desktop: KDE Plasma on a monitor over USB-C with the phone as trackpad and keyboard, the desktop in a computer's browser over USB (1080p, 60 fps), and Miracast to a PC running O²RCA's receiver.
 - Updates: the phone fetches them itself since A35 (Settings, Update), about 6 MB each, signed. Files, settings and passwords stay. Since A44 it also looks for new versions by itself every few hours and tells the owner once; a switch turns that off.
 - Source: public since 1 January 2027, one download at https://o2rca.xyz/porting, with a guide for porting it to other phones. Programs GPL-3.0-or-later, kernel side GPL-2.0; the name, the logo and the mascot Orcinus are all rights reserved. There is no port to another phone yet.
